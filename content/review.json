@@ -1296,10 +1296,11 @@
           "AgACAgIAAxkDAAIB5msMS_hIC2ty9z_rPbZao6WS7UG6AAItKmsbzSBgSIdKzVnDtg28AQADAgADdwADPQQ"
         ]
       },
-      "status": "approved",
+      "status": "rejected",
       "created_at": "2026-11-29T15:59:52.338Z",
       "buttons_message_id": 487,
-      "decided_at": "2026-11-29T16:01:51.860Z"
+      "decided_at": "2026-11-29T16:01:51.860Z",
+      "note": "Ustoz 2026-11-29 22:13 threadda: rasmli IG postlari töxtatildi, bu ham çiqmasin."
     }
   },
   "imported": [
