@@ -207,6 +207,36 @@
         "content/agent-media/2026-11-30-2026-11-30-ig-1.jpg"
       ],
       "rev": 1
+    },
+    {
+      "id": "11-29-tgn-a",
+      "date": "2026-11-29",
+      "time": "22:23",
+      "channel": "tg_english",
+      "format": "post",
+      "caption": "The Writing results from my mocks this month say it clearly: about 78% of students had at least one spelling mistake. Enquiry, significantly, environment, the usual ones.\n\nThe computer-delivered test has no spell-check. Nothing gets underlined for you.\n\nOne habit that helps: keep the last 3 minutes only for spelling. Don't touch ideas or grammar then. Just read word by word.",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "11-30-tgn-a",
+      "date": "2026-11-30",
+      "time": "13:41",
+      "channel": "tg_english",
+      "format": "post",
+      "caption": "People ask me this almost every week: is 250 words the minimum or the target?\n\nIt's the minimum. If your Task 2 is under 250 words, you lose marks in Task Response, even if your English is good.\n\nAround 260–300 is a comfortable place to be. Writing 400 won't push your band up. It just eats the time you need to check your mistakes.\n\nHow many words do you usually end up with?",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "11-30-tgn-b",
+      "date": "2026-11-30",
+      "time": "21:47",
+      "channel": "tg_english",
+      "format": "post",
+      "caption": "Something I keep seeing in my mock Writing results: almost 2 in 3 students miss an article or a plural somewhere.\n\n\"One of the main problem is traffic.\" It should be \"One of the main problems is traffic.\" After \"one of the\", the noun is always plural.\n\nIt looks small, but these add up in your grammar score. Open your last essay and look for it.",
+      "images": [],
+      "rev": 1
     }
   ]
 }
