@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953095,
+  "last_update_id": 111953096,
   "drafts": {
     "2026-11-15 12:00": {
       "date": "2026-11-15",
@@ -1296,9 +1296,10 @@
           "AgACAgIAAxkDAAIB5msMS_hIC2ty9z_rPbZao6WS7UG6AAItKmsbzSBgSIdKzVnDtg28AQADAgADdwADPQQ"
         ]
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-11-29T15:59:52.338Z",
-      "buttons_message_id": 487
+      "buttons_message_id": 487,
+      "decided_at": "2026-11-29T16:01:51.860Z"
     }
   },
   "imported": [
