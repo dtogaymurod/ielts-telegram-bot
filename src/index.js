@@ -19,7 +19,7 @@
  *                           the evening before is published (see src/review.js)
  */
 
-import { readFileSync } from 'fs';
+import { existsSync, readFileSync } from 'fs';
 import { fileURLToPath } from 'url';
 import { sendMessage, sendLocalPhoto, validateConfig } from './telegram.js';
 import { renderPoster, renderLoneWolfPoster, renderHackPoster } from './poster.js';
@@ -35,6 +35,17 @@ const args = process.argv.slice(2);
 const isDryRun = args.includes('--dry-run');
 const isTest = args.includes('--test');
 const SLOT = '19:30';
+
+/** content/slots.json "daily_1930": false turns the 19:30 bot post off (preview and publish). */
+export function dailySlotOn() {
+  const file = new URL('../content/slots.json', import.meta.url);
+  if (!existsSync(file)) return true;
+  try {
+    return JSON.parse(readFileSync(file, 'utf-8')).daily_1930 !== false;
+  } catch {
+    return true;
+  }
+}
 
 /**
  * Send a Lone Wolf task: poster (steps) + caption (the rest) when the task
@@ -175,6 +186,7 @@ async function sendSkillPost(postText) {
  * goes out; the skill rotation only moves on when it is published.
  */
 export async function prepareDailyDraft(date) {
+  if (!dailySlotOn()) return null;
   if (isLoneWolfDay(dateAt(date))) {
     const post = peekLoneWolfPost();
     if (!post) throw new Error('Yolg‘iz bo‘ri topshiriqlari tugadi, content/lone_wolf_queue.json ga yangilarini qo‘shish kerak');
@@ -231,6 +243,11 @@ async function main() {
 
   const preview = isDryRun || isTest;
   const forcedSkill = process.env.SKILL || process.env.CONTENT_TYPE;
+
+  if (!forcedSkill && !dailySlotOn()) {
+    console.log('ℹ️ 19:30 bot post is off (content/slots.json daily_1930: false). Nothing to do.');
+    return;
+  }
 
   // Validate bot config (skip for preview/test)
   if (!preview) {
