@@ -11,6 +11,8 @@
  *                  "caption": "HTML text", "images": ["https://… or repo/path.png"],
  *                  "rev": 1 } ] }
  *
+ *   Telegram posts may also carry "video_note": "content/agent-media/x.mp4"
+ *   (square, <= 60 s; sent as a round video, caption optional and sent after it).
  *   Telegram posts may also carry "video": "content/agent-media/x.mp4" (sent
  *   instead of pictures, caption under it) and "button": { "text": "...",
  *   "url": "https://t.me/..." } (one link button under the post).
@@ -37,7 +39,7 @@ import { join, dirname, isAbsolute } from 'path';
 import { fileURLToPath } from 'url';
 import { callApi, sendLocalPhoto, sendDocument, setTargetChat } from './telegram.js';
 import { MULTILEVEL_CHANNEL_ID } from './multilevel.js';
-import { isReelPost, isReelDraft, showReel, showCameraReel, attachVoice, attachCamera, sendVideo } from './agent-reels.js';
+import { isReelPost, isReelDraft, showReel, showCameraReel, attachVoice, attachCamera, sendVideo, sendVideoNote } from './agent-reels.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -64,7 +66,7 @@ export function loadQueue() {
 export function validPost(post) {
   return Boolean(
     post && /^[\w-]{1,20}$/.test(post.id || '') && /^\d{4}-\d{2}-\d{2}$/.test(post.date || '')
-      && /^\d{2}:\d{2}$/.test(post.time || '') && CHANNELS[post.channel] && (post.caption || post.images?.length)
+      && /^\d{2}:\d{2}$/.test(post.time || '') && CHANNELS[post.channel] && (post.caption || post.images?.length || /\.mp4$/i.test(post.video_note || ''))
       && (!isReelPost(post) || /\.mp4$/i.test(post.video || '') || (post.camera === true && String(post.script || '').trim())),
   );
 }
@@ -128,6 +130,12 @@ async function render(chatId, post) {
   const images = post.images || [];
   const shortCaption = caption.length <= CAPTION_LIMIT;
   const markup = linkButton(post.button);
+  if (post.video_note) {
+    // Round video; an optional caption goes as a separate message after it
+    const sent = await sendVideoNote(chatId, localPath(post.video_note));
+    if (caption) await callApi('sendMessage', { chat_id: chatId, text: caption, parse_mode: 'HTML', disable_web_page_preview: true, ...(markup ? { reply_markup: markup } : {}) });
+    return { photos: [], video_note_id: sent.video_note?.file_id };
+  }
   if (post.video) {
     const sent = await sendVideo(chatId, localPath(post.video), shortCaption ? caption : '', markup);
     if (!shortCaption) await callApi('sendMessage', { chat_id: chatId, text: caption, parse_mode: 'HTML', disable_web_page_preview: true });
