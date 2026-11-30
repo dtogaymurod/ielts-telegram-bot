@@ -1258,6 +1258,117 @@
       "buttons_message_id": 487,
       "decided_at": "2026-11-29T16:01:51.860Z",
       "note": "Ustoz 2026-11-29 22:13 threadda: rasmli IG postlari töxtatildi, bu ham çiqmasin."
+    },
+    "2026-12-01 12:00": {
+      "date": "2026-12-01",
+      "slot": "12:00",
+      "label": "Seshanba, 01.12 · 12:00 · Oddiy vs Band 9 #4",
+      "meta": {
+        "kind": "upgrade",
+        "index": 3
+      },
+      "status": "pending",
+      "created_at": "2026-11-30T16:00:06.003Z",
+      "buttons_message_id": 490
+    },
+    "2026-12-01 18:00": {
+      "date": "2026-12-01",
+      "slot": "18:00",
+      "label": "Seshanba, 01.12 · 18:00 · 🟢 Multilevel kanal · Ikki tomonni köriş (bazada 396 ta qoldi)",
+      "meta": {
+        "multilevel_index": 18,
+        "post_id": "ml_019",
+        "photo": "AgACAgIAAxkDAAIB7GsNnYcYULDZZgABodDhkICqKNICOAACtidrG80gaEiNz36Zsvc11AEAAwIAA3cAAz0E",
+        "caption": "<b>Ikki tomonni köriş</b>\n\nIkkala tomonni körsatib, keyin öz fikringizni aytsangiz, javobingiz ança kuçli böladi 💪\n\n1. <b>On the one hand</b>, ... (bir tomondan ...)\n2. <b>On the other hand</b>, ... (boşqa tomondan ...)\n3. <b>Overall, I think</b> ... (umuman olganda, menimça ...)\n💡 Har bir fikrga bitta <b>misol</b> qöşing\n\nIzohlarda öz misolingizni yozing, tekşirib beraman 👇"
+      },
+      "status": "pending",
+      "created_at": "2026-11-30T16:00:07.687Z",
+      "buttons_message_id": 493
+    },
+    "2026-12-01 08:13 12-01-tgn-a": {
+      "date": "2026-12-01",
+      "slot": "08:13 12-01-tgn-a",
+      "label": "Seshanba, 01.12 · 08:13 12-01-tgn-a · 🤖 Agent · @dilshod_english · post",
+      "meta": {
+        "agent_id": "12-01-tgn-a",
+        "channel": "tg_english",
+        "format": "post",
+        "rev": 1,
+        "images": [],
+        "caption": "\"i strongly believe that...\"\n\nMocklarimdagi Writing javoblarida şu kiçik \"i\" juda köp uçraydi. \"Ai tools\" ham. Writing yozganlarning taxminan 39% ida katta-kiçik harf xatosi bor, gapni kiçik harf bilan boşlaş ham şunga kiradi.\n\nQoida oddiy: \"I\" doim katta harf, gapning qayerida bölmasin. \"AI\" ning ikkala harfi ham katta.\n\nTelefon buni özi tuzatadi, kompyuter tuzatmaydi. Imtihonda tez yozayotganda qöl özi kiçik \"i\" bosib ketadi. Oxirgi essayingizni oçib, faqat şuni qidirib çiqing.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-11-30T16:00:08.553Z",
+      "buttons_message_id": 496
+    },
+    "2026-12-01 13:52 12-01-tgn-b": {
+      "date": "2026-12-01",
+      "slot": "13:52 12-01-tgn-b",
+      "label": "Seshanba, 01.12 · 13:52 12-01-tgn-b · 🤖 Agent · @dilshod_english · post",
+      "meta": {
+        "agent_id": "12-01-tgn-b",
+        "channel": "tg_english",
+        "format": "post",
+        "rev": 1,
+        "images": [],
+        "caption": "Two sentences I keep seeing in my mock Writing answers:\n\n\"There has been several changes.\"\n\"The charts compares...\"\n\nSame problem in both: the verb doesn't agree with its subject. \"Changes\" is plural, so it's \"there have been several changes\". One chart? \"The chart compares\". Two charts? \"The charts compare\".\n\nAbout 3 in 10 students who wrote Writing on my platform did this at least once.\n\nBefore you finish, find the main noun in each long sentence and look at its verb. One or many?",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-11-30T16:00:09.362Z",
+      "buttons_message_id": 499
+    },
+    "2026-12-01 14:30 2026-12-01-tgml-1": {
+      "date": "2026-12-01",
+      "slot": "14:30 2026-12-01-tgml-1",
+      "label": "Seshanba, 01.12 · 14:30 2026-12-01-tgml-1 · 🤖 Agent · @dilshod_multilevel · post",
+      "meta": {
+        "agent_id": "2026-12-01-tgml-1",
+        "channel": "tg_multilevel",
+        "format": "post",
+        "rev": 1,
+        "images": [],
+        "caption": "Speaking'da hamma \"I think\" va \"because\" deydi. Xato emas, lekin bitta javobda uç marta takrorlansa, söz boyligi kambağal eşitiladi.\n\nFikr bildiriş uçun:\n<i>In my view, ...</i>\n<i>Personally, I'd say ...</i>\n<i>I'm convinced that ...</i>\n\nSabab va misol uçun:\n<i>The main reason is that ...</i>\n<i>This is mainly because ...</i>\n<i>For example, ...</i>\n\nSavol: <i>Is it better to study alone or with friends?</i>\nNamuna: <i>Personally, I'd say studying alone works better for me. The main reason is that I can focus without any noise. For example, I learn new words much faster in a quiet room.</i>\n\nMultilevel'ga tayyorlanayotgan döstingizga yuboring.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-11-30T16:00:10.164Z",
+      "buttons_message_id": 502
+    },
+    "2026-12-01 15:00 2026-12-01-tg-1": {
+      "date": "2026-12-01",
+      "slot": "15:00 2026-12-01-tg-1",
+      "label": "Seshanba, 01.12 · 15:00 2026-12-01-tg-1 · 🤖 Agent · @dilshod_english · post",
+      "meta": {
+        "agent_id": "2026-12-01-tg-1",
+        "channel": "tg_english",
+        "format": "post",
+        "rev": 1,
+        "images": [],
+        "caption": "Many students think Speaking is about speed. It isn't.\n\nYour band comes from four criteria: Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy, and Pronunciation. Each one counts the same.\n\nSpeaking fast is only part of the first one.\n\n<i>\"I am living in Tashkent since five years and I am very like it because it have many park.\"</i>\n\nNo pauses, but five mistakes in one sentence. Fluency may be fine; Grammatical Range and Accuracy will pull the band down.\n\nRecord one practice answer and count the mistakes, not the pauses.\n\nPreparing for Multilevel? Join <a href=\"https://t.me/dilshod_multilevel\">@dilshod_multilevel</a>",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-11-30T16:00:10.918Z",
+      "buttons_message_id": 505
+    },
+    "2026-12-01 22:06 12-01-tgn-c": {
+      "date": "2026-12-01",
+      "slot": "22:06 12-01-tgn-c",
+      "label": "Seshanba, 01.12 · 22:06 12-01-tgn-c · 🤖 Agent · @dilshod_english · post",
+      "meta": {
+        "agent_id": "12-01-tgn-c",
+        "channel": "tg_english",
+        "format": "post",
+        "rev": 1,
+        "images": [],
+        "caption": "\"Task 2 da \"I\" deb yozsa böladimi?\" Bu savolni köp eşitaman.\n\nHa, bemalol. Task 2 sizdan fikringizni söraydi, şuning uçun \"I believe\", \"In my opinion\" töliq normal. Muhimi, fikrni sabab va misol bilan isbotlaş.\n\nTask 1 boşqa gap. U yerda grafik yoki jarayonni tasvirlaysiz, şaxsiy fikr kerak emas. \"I think the chart is interesting\" Task 1 uçun ortiqça.\n\nSizga heç \"I\" işlatma deyişganmi?",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-11-30T16:00:11.732Z",
+      "buttons_message_id": 508
     }
   },
   "imported": [
