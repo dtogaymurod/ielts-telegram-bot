@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953102,
+  "last_update_id": 111953103,
   "drafts": {
     "2026-11-16 12:00": {
       "date": "2026-11-16",
@@ -1372,9 +1372,10 @@
         "caption": "\"Task 2 da \"I\" deb yozsa böladimi?\" Bu savolni köp eşitaman.\n\nHa, bemalol. Task 2 sizdan fikringizni söraydi, şuning uçun \"I believe\", \"In my opinion\" töliq normal. Muhimi, fikrni sabab va misol bilan isbotlaş.\n\nTask 1 boşqa gap. U yerda grafik yoki jarayonni tasvirlaysiz, şaxsiy fikr kerak emas. \"I think the chart is interesting\" Task 1 uçun ortiqça.\n\nSizga heç \"I\" işlatma deyişganmi?",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-11-30T16:00:11.732Z",
-      "buttons_message_id": 508
+      "buttons_message_id": 508,
+      "decided_at": "2026-11-30T16:08:19.740Z"
     }
   },
   "imported": [
