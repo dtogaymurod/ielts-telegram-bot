@@ -1,190 +1,6 @@
 {
-  "last_update_id": 111953096,
+  "last_update_id": 111953103,
   "drafts": {
-    "2026-11-16 12:00": {
-      "date": "2026-11-16",
-      "slot": "12:00",
-      "label": "Dushanba, 16.11 · 12:00 · Red flag / Green flag #2",
-      "meta": {
-        "kind": "redflag",
-        "index": 1
-      },
-      "status": "approved",
-      "created_at": "2026-11-15T15:59:21.535Z",
-      "buttons_message_id": 223,
-      "decided_at": "2026-11-15T16:12:39.838Z"
-    },
-    "2026-11-16 19:30": {
-      "date": "2026-11-16",
-      "slot": "19:30",
-      "label": "Dushanba, 16.11 · 19:30 · Kundalik post (READING)",
-      "meta": {
-        "type": "skill",
-        "skill": "reading",
-        "bank_index": 2,
-        "title": "T/F/NG vs Y/N/NG"
-      },
-      "status": "published",
-      "created_at": "2026-11-15T15:59:22.621Z",
-      "buttons_message_id": 226,
-      "decided_at": "2026-11-15T16:12:56.329Z",
-      "published_at": "2026-11-16T14:29:36.377Z"
-    },
-    "2026-11-16 17:00": {
-      "date": "2026-11-16",
-      "slot": "17:00",
-      "label": "Dushanba, 16.11 · 17:00 · 🎥 Dumaloq video (navbatda 37 ta)",
-      "meta": {
-        "video_id": "d-1sTJCxoTfR_bD9fV2RmkiyS5fJnVGjq36"
-      },
-      "status": "published",
-      "created_at": "2026-11-15T15:59:23.061Z",
-      "buttons_message_id": 229,
-      "extra_button_ids": [
-        256
-      ],
-      "decided_at": "2026-11-16T04:00:01.794Z",
-      "published_at": "2026-11-16T12:00:36.509Z"
-    },
-    "2026-11-16 18:00": {
-      "date": "2026-11-16",
-      "slot": "18:00",
-      "label": "Dushanba, 16.11 · 18:00 · 🟢 Multilevel kanal · Reading'da vaqt yetmayaptimi? (bazada 411 ta qoldi)",
-      "meta": {
-        "multilevel_index": 3,
-        "post_id": "ml_004",
-        "photo": "AgACAgIAAxkDAAPnavnW279g2jIus2Cj5jAsZTBzK_8AAvQkaxtIbdBLpoK4eJI4chkBAAMCAAN3AAM9BA",
-        "caption": "<b>Reading'da vaqt yetmayaptimi?</b>\n\nReading'da eng katta duşman bu vaqt ⏳\n\nBugun bitta matnni taymer bilan işlab köring va natijani izohda yozing 👇\n\n❌ Har bir sözni tarjima qilib öqiş\n✅ Avval <b>savolni</b> öqing, keyin matndan <b>kalit sözni</b> qidiring\n✅ Qiyin savolda töxtab qolmang, <b>keyinroq qayting</b>\n💡 Har kuni 1 ta matnni <b>taymer</b> bilan işlang\n\nQaysi biri siz uçun yangi böldi? Izohda yozing 👇"
-      },
-      "status": "published",
-      "created_at": "2026-11-15T15:59:24.087Z",
-      "buttons_message_id": 232,
-      "decided_at": "2026-11-15T16:13:49.888Z",
-      "published_at": "2026-11-16T13:00:41.158Z"
-    },
-    "2026-11-16 15:00 2026-11-16-tg-1": {
-      "date": "2026-11-16",
-      "slot": "15:00 2026-11-16-tg-1",
-      "label": "Dushanba, 16.11 · 15:00 2026-11-16-tg-1 · 🤖 Agent · @dilshod_english · post · 4-variant",
-      "meta": {
-        "agent_id": "2026-11-16-tg-1",
-        "channel": "tg_english",
-        "format": "post",
-        "rev": 4,
-        "images": [],
-        "caption": "<b>Do you know your band score today?</b>\n\nMany students only guess. If you guess too high, you may book the exam too early. If you guess too low, you may lose confidence for no reason.\n\nThe Mock Set gives you a clear answer: full tests in the real CD IELTS format, with a timer that never stops.\n\nThe real exam costs about 3 million soums. The Mock Set costs 29,000 soums. Check your level before you pay for the real thing.\n\n👉 <a href=\"https://t.me/tddmockbot?start=tg_post\">Get your Mock Set in the bot</a>",
-        "photos": []
-      },
-      "status": "published",
-      "created_at": "2026-11-16T06:50:39.409Z",
-      "extra_button_ids": [
-        235,
-        257,
-        247
-      ],
-      "buttons_message_id": 263,
-      "decided_at": "2026-11-16T06:56:32.012Z",
-      "published_at": "2026-11-16T10:00:29.639Z"
-    },
-    "2026-11-16 09:00 rm01q": {
-      "date": "2026-11-16",
-      "slot": "09:00 rm01q",
-      "label": "Dushanba, 16.11 · 09:00 rm01q · 📸 Agent · Instagram @dilshod.ustoz · reels",
-      "meta": {
-        "agent_id": "rm01q",
-        "channel": "ig_ustoz",
-        "format": "reels",
-        "rev": 1,
-        "images": [],
-        "video": "content/agent-media/2026-11-16-rm01q.mp4",
-        "script": "Ovoz va musiqa allaqachon videoda (thread'da yig'ilgan). Ovozli xabar yubormang, faqat ✅ bosing.",
-        "segments": [],
-        "caption": "81% of students got this one wrong in our Sunday mock. 🎧\n\nListen once, like the real exam. What would YOU write?\n\n💬 Comment your answer. Full explanation tonight at 8 PM.\n\n#ielts #ieltslistening #ieltsmock #ieltsuzbekistan #cdielts",
-        "voice_prompt_id": 239
-      },
-      "status": "published",
-      "created_at": "2026-11-15T20:14:22.125Z",
-      "buttons_message_id": 240,
-      "approved_in": "project thread, Dilshod 2026-11-16 01:19",
-      "published_at": "2026-11-16T04:00:09.650Z"
-    },
-    "2026-11-16 09:05 rm01qtg": {
-      "date": "2026-11-16",
-      "slot": "09:05 rm01qtg",
-      "label": "Dushanba, 16.11 · 09:05 rm01qtg · 🤖 Agent · @dilshod_english · post",
-      "meta": {
-        "agent_id": "rm01qtg",
-        "channel": "tg_english",
-        "format": "post",
-        "rev": 1,
-        "images": [],
-        "caption": "🎧 <b>Real mistake from our Sunday mock</b>\n\n81% of students got this one wrong.\nListening, Part 4. ONE WORD ONLY:\n\n<i>There are few systems for ______ satellites.</i>\n\nListen once, like the real exam, and vote below 👇\nFull explanation tonight at 20:00.",
-        "poll": {
-          "question": "There are few systems for ___ satellites. What's the answer?",
-          "options": [
-            "safety",
-            "tracking",
-            "space",
-            "trucking"
-          ],
-          "correct": 1,
-          "explanation": "Full breakdown tonight at 20:00 👀"
-        },
-        "photos": [],
-        "video": "content/agent-media/2026-11-16-rm01q.mp4"
-      },
-      "status": "published",
-      "created_at": "2026-11-15T20:14:25.851Z",
-      "buttons_message_id": 244,
-      "approved_in": "project thread, Dilshod 2026-11-16 01:19",
-      "published_at": "2026-11-16T04:05:49.490Z"
-    },
-    "2026-11-16 20:00 rm01a": {
-      "date": "2026-11-16",
-      "slot": "20:00 rm01a",
-      "label": "Dushanba, 16.11 · 20:00 rm01a · 📸 Agent · Instagram @dilshod.ustoz · reels",
-      "meta": {
-        "agent_id": "rm01a",
-        "channel": "ig_ustoz",
-        "format": "reels",
-        "rev": 1,
-        "images": [],
-        "video": "content/agent-media/2026-11-16-rm01a.mp4",
-        "script": "Ovoz va musiqa allaqachon videoda (thread'da yig'ilgan). Ovozli xabar yubormang, faqat ✅ bosing.",
-        "segments": [],
-        "caption": "The answer: TRACKING. Most people fell for \"safety\". Here's why 👇\n\nRule: don't write the first word that fits the gap. Wait for the paraphrase.\n\nCheck your real CD IELTS level: link in bio.\n\n#ielts #ieltslistening #ieltsmock #ieltsuzbekistan #cdielts",
-        "voice_prompt_id": 251
-      },
-      "status": "published",
-      "created_at": "2026-11-15T20:14:29.539Z",
-      "buttons_message_id": 252,
-      "approved_in": "project thread, Dilshod 2026-11-16 01:19",
-      "published_at": "2026-11-16T15:00:07.080Z"
-    },
-    "2026-11-16 20:05 rm01atg": {
-      "date": "2026-11-16",
-      "slot": "20:05 rm01atg",
-      "label": "Dushanba, 16.11 · 20:05 rm01atg · 🤖 Agent · @dilshod_english · post",
-      "meta": {
-        "agent_id": "rm01atg",
-        "channel": "tg_english",
-        "format": "post",
-        "rev": 1,
-        "images": [],
-        "caption": "✅ <b>Answer: TRACKING</b>\n\n\"safety of satellites\" fits the gap perfectly, and that's the trap.\n\nThe question says <b>few systems</b>. The speaker says <b>we don't have anything like enough proper ways</b> of tracking them. Same idea, different words.\n\nAnd watch your spelling: <i>trucking</i> ≠ <i>tracking</i>.\n\n📌 Rule: don't write the first word that fits. Wait for the paraphrase.",
-        "photos": [],
-        "button": {
-          "text": "📱 Take a CD IELTS mock",
-          "url": "https://t.me/tddmockbot?start=tg_mistakes"
-        },
-        "video": "content/agent-media/2026-11-16-rm01a.mp4"
-      },
-      "status": "published",
-      "created_at": "2026-11-15T20:14:32.571Z",
-      "buttons_message_id": 255,
-      "approved_in": "project thread, Dilshod 2026-11-16 01:19",
-      "published_at": "2026-11-16T15:05:13.900Z"
-    },
     "2026-11-17 12:00": {
       "date": "2026-11-17",
       "slot": "12:00",
@@ -1258,6 +1074,129 @@
       "buttons_message_id": 487,
       "decided_at": "2026-11-29T16:01:51.860Z",
       "note": "Ustoz 2026-11-29 22:13 threadda: rasmli IG postlari töxtatildi, bu ham çiqmasin."
+    },
+    "2026-12-01 12:00": {
+      "date": "2026-12-01",
+      "slot": "12:00",
+      "label": "Seshanba, 01.12 · 12:00 · Oddiy vs Band 9 #4",
+      "meta": {
+        "kind": "upgrade",
+        "index": 3
+      },
+      "status": "rejected",
+      "created_at": "2026-11-30T16:00:06.003Z",
+      "buttons_message_id": 490,
+      "decided_at": "2026-11-30T16:06:44.762Z"
+    },
+    "2026-12-01 18:00": {
+      "date": "2026-12-01",
+      "slot": "18:00",
+      "label": "Seshanba, 01.12 · 18:00 · 🟢 Multilevel kanal · Ikki tomonni köriş (bazada 396 ta qoldi)",
+      "meta": {
+        "multilevel_index": 18,
+        "post_id": "ml_019",
+        "photo": "AgACAgIAAxkDAAIB7GsNnYcYULDZZgABodDhkICqKNICOAACtidrG80gaEiNz36Zsvc11AEAAwIAA3cAAz0E",
+        "caption": "<b>Ikki tomonni köriş</b>\n\nIkkala tomonni körsatib, keyin öz fikringizni aytsangiz, javobingiz ança kuçli böladi 💪\n\n1. <b>On the one hand</b>, ... (bir tomondan ...)\n2. <b>On the other hand</b>, ... (boşqa tomondan ...)\n3. <b>Overall, I think</b> ... (umuman olganda, menimça ...)\n💡 Har bir fikrga bitta <b>misol</b> qöşing\n\nIzohlarda öz misolingizni yozing, tekşirib beraman 👇"
+      },
+      "status": "published",
+      "created_at": "2026-11-30T16:00:07.687Z",
+      "buttons_message_id": 493,
+      "decided_at": "2026-11-30T16:06:52.154Z",
+      "published_at": "2026-12-01T13:00:33.473Z"
+    },
+    "2026-12-01 08:13 12-01-tgn-a": {
+      "date": "2026-12-01",
+      "slot": "08:13 12-01-tgn-a",
+      "label": "Seshanba, 01.12 · 08:13 12-01-tgn-a · 🤖 Agent · @dilshod_english · post",
+      "meta": {
+        "agent_id": "12-01-tgn-a",
+        "channel": "tg_english",
+        "format": "post",
+        "rev": 1,
+        "images": [],
+        "caption": "\"i strongly believe that...\"\n\nMocklarimdagi Writing javoblarida şu kiçik \"i\" juda köp uçraydi. \"Ai tools\" ham. Writing yozganlarning taxminan 39% ida katta-kiçik harf xatosi bor, gapni kiçik harf bilan boşlaş ham şunga kiradi.\n\nQoida oddiy: \"I\" doim katta harf, gapning qayerida bölmasin. \"AI\" ning ikkala harfi ham katta.\n\nTelefon buni özi tuzatadi, kompyuter tuzatmaydi. Imtihonda tez yozayotganda qöl özi kiçik \"i\" bosib ketadi. Oxirgi essayingizni oçib, faqat şuni qidirib çiqing.",
+        "photos": []
+      },
+      "status": "published",
+      "created_at": "2026-11-30T16:00:08.553Z",
+      "buttons_message_id": 496,
+      "decided_at": "2026-11-30T16:07:23.256Z",
+      "published_at": "2026-12-01T03:13:12.755Z"
+    },
+    "2026-12-01 13:52 12-01-tgn-b": {
+      "date": "2026-12-01",
+      "slot": "13:52 12-01-tgn-b",
+      "label": "Seshanba, 01.12 · 13:52 12-01-tgn-b · 🤖 Agent · @dilshod_english · post",
+      "meta": {
+        "agent_id": "12-01-tgn-b",
+        "channel": "tg_english",
+        "format": "post",
+        "rev": 1,
+        "images": [],
+        "caption": "Two sentences I keep seeing in my mock Writing answers:\n\n\"There has been several changes.\"\n\"The charts compares...\"\n\nSame problem in both: the verb doesn't agree with its subject. \"Changes\" is plural, so it's \"there have been several changes\". One chart? \"The chart compares\". Two charts? \"The charts compare\".\n\nAbout 3 in 10 students who wrote Writing on my platform did this at least once.\n\nBefore you finish, find the main noun in each long sentence and look at its verb. One or many?",
+        "photos": []
+      },
+      "status": "published",
+      "created_at": "2026-11-30T16:00:09.362Z",
+      "buttons_message_id": 499,
+      "decided_at": "2026-11-30T16:07:37.505Z",
+      "published_at": "2026-12-01T08:52:24.040Z"
+    },
+    "2026-12-01 14:30 2026-12-01-tgml-1": {
+      "date": "2026-12-01",
+      "slot": "14:30 2026-12-01-tgml-1",
+      "label": "Seshanba, 01.12 · 14:30 2026-12-01-tgml-1 · 🤖 Agent · @dilshod_multilevel · post",
+      "meta": {
+        "agent_id": "2026-12-01-tgml-1",
+        "channel": "tg_multilevel",
+        "format": "post",
+        "rev": 1,
+        "images": [],
+        "caption": "Speaking'da hamma \"I think\" va \"because\" deydi. Xato emas, lekin bitta javobda uç marta takrorlansa, söz boyligi kambağal eşitiladi.\n\nFikr bildiriş uçun:\n<i>In my view, ...</i>\n<i>Personally, I'd say ...</i>\n<i>I'm convinced that ...</i>\n\nSabab va misol uçun:\n<i>The main reason is that ...</i>\n<i>This is mainly because ...</i>\n<i>For example, ...</i>\n\nSavol: <i>Is it better to study alone or with friends?</i>\nNamuna: <i>Personally, I'd say studying alone works better for me. The main reason is that I can focus without any noise. For example, I learn new words much faster in a quiet room.</i>\n\nMultilevel'ga tayyorlanayotgan döstingizga yuboring.",
+        "photos": []
+      },
+      "status": "published",
+      "created_at": "2026-11-30T16:00:10.164Z",
+      "buttons_message_id": 502,
+      "decided_at": "2026-11-30T16:07:54.569Z",
+      "published_at": "2026-12-01T09:30:10.432Z"
+    },
+    "2026-12-01 15:00 2026-12-01-tg-1": {
+      "date": "2026-12-01",
+      "slot": "15:00 2026-12-01-tg-1",
+      "label": "Seshanba, 01.12 · 15:00 2026-12-01-tg-1 · 🤖 Agent · @dilshod_english · post",
+      "meta": {
+        "agent_id": "2026-12-01-tg-1",
+        "channel": "tg_english",
+        "format": "post",
+        "rev": 1,
+        "images": [],
+        "caption": "Many students think Speaking is about speed. It isn't.\n\nYour band comes from four criteria: Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy, and Pronunciation. Each one counts the same.\n\nSpeaking fast is only part of the first one.\n\n<i>\"I am living in Tashkent since five years and I am very like it because it have many park.\"</i>\n\nNo pauses, but five mistakes in one sentence. Fluency may be fine; Grammatical Range and Accuracy will pull the band down.\n\nRecord one practice answer and count the mistakes, not the pauses.\n\nPreparing for Multilevel? Join <a href=\"https://t.me/dilshod_multilevel\">@dilshod_multilevel</a>",
+        "photos": []
+      },
+      "status": "published",
+      "created_at": "2026-11-30T16:00:10.918Z",
+      "buttons_message_id": 505,
+      "decided_at": "2026-11-30T16:08:07.477Z",
+      "published_at": "2026-12-01T10:00:24.006Z"
+    },
+    "2026-12-01 22:06 12-01-tgn-c": {
+      "date": "2026-12-01",
+      "slot": "22:06 12-01-tgn-c",
+      "label": "Seshanba, 01.12 · 22:06 12-01-tgn-c · 🤖 Agent · @dilshod_english · post",
+      "meta": {
+        "agent_id": "12-01-tgn-c",
+        "channel": "tg_english",
+        "format": "post",
+        "rev": 1,
+        "images": [],
+        "caption": "\"Task 2 da \"I\" deb yozsa böladimi?\" Bu savolni köp eşitaman.\n\nHa, bemalol. Task 2 sizdan fikringizni söraydi, şuning uçun \"I believe\", \"In my opinion\" töliq normal. Muhimi, fikrni sabab va misol bilan isbotlaş.\n\nTask 1 boşqa gap. U yerda grafik yoki jarayonni tasvirlaysiz, şaxsiy fikr kerak emas. \"I think the chart is interesting\" Task 1 uçun ortiqça.\n\nSizga heç \"I\" işlatma deyişganmi?",
+        "photos": []
+      },
+      "status": "approved",
+      "created_at": "2026-11-30T16:00:11.732Z",
+      "buttons_message_id": 508,
+      "decided_at": "2026-11-30T16:08:19.740Z"
     }
   },
   "imported": [
@@ -1531,6 +1470,6 @@
     }
   ],
   "multilevel": {
-    "next": 18
+    "next": 19
   }
 }
