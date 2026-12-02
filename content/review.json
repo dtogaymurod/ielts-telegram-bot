@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953118,
+  "last_update_id": 111953119,
   "drafts": {
     "2026-11-18 12:00": {
       "date": "2026-11-18",
@@ -1353,9 +1353,10 @@
         "caption": "Short answer to a question students often ask: no, capital letters don't matter in IELTS Listening.\n\nYou can write your answers in capitals or in small letters, and they are marked the same. \"LONDON\", \"London\" and \"london\" are all correct.\n\nSpelling is a different story. \"Wensday\" is wrong, even if you heard the word perfectly. Days, months and words like \"accommodation\" or \"environment\" are easy to get wrong.\n\nDo you write in capitals?",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-02T16:09:02.815Z",
-      "buttons_message_id": 552
+      "buttons_message_id": 552,
+      "decided_at": "2026-12-02T16:13:08.918Z"
     }
   },
   "imported": [
