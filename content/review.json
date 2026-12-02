@@ -1200,10 +1200,11 @@
         "caption": "Writing'da 60 daqiqa bor, lekin ikki task teng emas.\n\nTask 1 ga taxminan 20 daqiqa, Task 2 ga 40 daqiqa. Sababi: Task 2 Writing bahosiga ikki barobar köp ta'sir qiladi. Task 1 ni yarim soat silliqlab, essayni şoşilib tugatsangiz, eng qimmat qismdan yutqazasiz.\n\nAmaliy qoida: 20-daqiqada Task 1 tugamagan bölsa ham, oxirgi gapni yozing va Task 2 ga öting.\n\nSiz qaysi biridan boşlaysiz: Task 1 mi, Task 2 mi?",
         "photos": []
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-01T15:59:44.332Z",
       "buttons_message_id": 524,
-      "decided_at": "2026-12-01T16:01:24.057Z"
+      "decided_at": "2026-12-01T16:01:24.057Z",
+      "published_at": "2026-12-02T16:23:18.209Z"
     },
     "2026-12-03 12:00": {
       "date": "2026-12-03",
