@@ -1180,7 +1180,10 @@
       },
       "status": "pending",
       "created_at": "2026-12-01T15:59:43.868Z",
-      "buttons_message_id": 521
+      "buttons_message_id": 521,
+      "extra_button_ids": [
+        525
+      ]
     },
     "2026-12-02 21:23 12-02-tgn-b": {
       "date": "2026-12-02",
