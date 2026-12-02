@@ -2,19 +2,6 @@
   "_note": "Posts written by the SMM agents (repo dilshodustoz/smm-agents), already checked by the Muharrir agent. Shown at the 21:00 review with ✅ / ❌ / ✏️ (src/agent-posts.js). channel: tg_english | tg_multilevel | ig_ustoz. Telegram posts are published by the listener at their time; approved ig_ustoz posts are handed by the listener to the mock site's Instagram queue (pictures: JPEG files in content/agent-media/).",
   "posts": [
     {
-      "id": "2026-11-25-ig-reel-1",
-      "date": "2026-11-25",
-      "time": "18:00",
-      "channel": "ig_ustoz",
-      "format": "reels",
-      "script": "Half an answer, half a band.\nLook at this Task 2 question: \"Discuss both views and give your own opinion.\"\nThat is three jobs, not one.\nView one. View two. Your opinion.\nMany students write a great essay about one view and forget the rest.\nIf you skip one part, you can't get a 6 for Task Response.\nEven with perfect grammar.\nSo before you write, underline every instruction in the question.\nAfter each paragraph, ask yourself: which part does this answer?\nSave this and check your next essay.",
-      "caption": "Half an answer, half a band.\n\n\"Discuss both views and give your own opinion\" is three tasks in one question: view one, view two and your opinion.\n\nIf your essay skips one of them, Task Response can't reach a 6, even if your grammar is excellent.\n\nBefore you write, underline every instruction. After each paragraph, ask yourself: which part of the question does this answer?\n\nSave this and use it on your next Task 2.\n\nMultilevel'ga tayyorlanyapsizmi? Telegram: @dilshod_multilevel\n\n#IELTSWriting #IELTSTask2 #IELTSpreparation #CDIELTS",
-      "images": [],
-      "rev": 2,
-      "video": "content/agent-media/2026-11-26-2026-11-25-ig-reel-1.mp4",
-      "approved_in": "thread"
-    },
-    {
       "id": "2026-11-26-tgml-2",
       "date": "2026-11-26",
       "time": "14:30",
@@ -291,6 +278,68 @@
       "camera": true,
       "hook": "Big words won't save your band.",
       "script": "Big words won't save your band.\nMany students think one fancy word makes them sound like a 7.\nIt doesn't work like that.\nLook at this sentence: \"Smoking has a big detriment on health.\"\n\"Detriment\" sounds advanced. But this sentence isn't natural English.\nNow this: \"Smoking seriously damages your health.\"\nSimple words. Correct. Natural.\nLexical Resource rewards the right word in the right place.\nA big word used wrongly can hurt you more than a simple word used well.\nHave you ever forced a big word into your essay? Tell me in the comments."
+    },
+    {
+      "id": "12-03-tgn-a",
+      "date": "2026-12-03",
+      "time": "08:36",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "When I check Task 1 answers from my mock, I keep the chart open next to them. Nearly half of the students who wrote Writing had at least one number that didn't match the chart.\n\nUsually it isn't the English. It's speed: 45% turns into 54%, or a figure from one year ends up in another. The examiner notices, and one wrong number makes the whole report less reliable.\n\nMy advice: keep the last two minutes of Task 1 for numbers only. Go through your report, point at every figure and find it on the chart.\n\nTry it on your next Task 1.",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-03-tgn-b",
+      "date": "2026-12-03",
+      "time": "13:18",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "Task 2 da neçta abzas bölişi kerak? Odatda 4 yoki 5 ta: introduction, 2 yoki 3 ta body paragraph va conclusion.\n\nLekin soni emas, mazmuni muhim. Har body paragraph'da bitta asosiy fikr bölsin: u birinçi gapda aytiladi, keyin sabab va misol bilan oçiladi.\n\nIkki fikrni bitta abzasga tiqsangiz yoki har gapni alohida abzas qilsangiz, Coherence and Cohesion bahosi tuşadi.\n\nSiz odatda neçta abzas yozasiz?",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-03-tgn-c",
+      "date": "2026-12-03",
+      "time": "21:54",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "Short answer to a question students often ask: no, capital letters don't matter in IELTS Listening.\n\nYou can write your answers in capitals or in small letters, and they are marked the same. \"LONDON\", \"London\" and \"london\" are all correct.\n\nSpelling is a different story. \"Wensday\" is wrong, even if you heard the word perfectly. Days, months and words like \"accommodation\" or \"environment\" are easy to get wrong.\n\nDo you write in capitals?",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "2026-12-03-story-1",
+      "date": "2026-12-03",
+      "time": "18:30",
+      "channel": "ig_story",
+      "format": "story",
+      "caption": "Havola stikeri qöşing: t.me/tddmockbot?start=ig_story, stiker matni \"Joy band qiling\". Joy sonini yozmang.",
+      "images": [
+        "content/agent-media/2026-12-03-2026-12-03-story-1.jpg"
+      ],
+      "rev": 1
+    },
+    {
+      "id": "2026-12-03-tg-2",
+      "date": "2026-12-03",
+      "time": "15:00",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "If you sit IELTS without a mock, the real exam is where you find out your weakest section. At about 3 million soums, that's an expensive place to find out.\n\nThis Sunday, 6 December, you can find out for free. Full mock in the real computer-delivered format: Listening, Reading and Writing, fully online. Start any time between 06:00 and 21:00 (Tashkent time). Your band for each section arrives in the bot on Monday at 09:00.\n\nBook your seat: <a href=\"https://t.me/tddmockbot?start=tg_post\">@tddmockbot</a>",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "2026-12-03-tgml-2",
+      "date": "2026-12-03",
+      "time": "14:30",
+      "channel": "tg_multilevel",
+      "format": "tg_post",
+      "caption": "Multilevel Writing'da eng oson yöqotiladigan ball: xatda söralgan nuqtalardan birini unutiş.\n\nMasalan: döstingiz şahringizga kelmoqçi. Unga qaçon kelgani yaxşi, qayerda turişi mumkin va nima olib kelişi kerakligini yozing.\n\nŞoşilganda birinçi ikkitasini batafsil yozib, uçinçisini unutib qöyiş oson. Ingliz tili qançalik yaxşi bölmasin, topşiriq töliq bajarilmagani uçun ball tuşadi.\n\nYozişdan oldin 30 soniyalik reja:\n<i>1. Come in spring.\n2. Stay with us.\n3. Bring comfortable shoes.</i>\n\nMultilevel setlari botda: <a href=\"https://t.me/tddcefrbot\">@tddcefrbot</a>",
+      "images": [],
+      "rev": 1
     }
   ]
 }
