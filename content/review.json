@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953113,
+  "last_update_id": 111953114,
   "drafts": {
     "2026-11-18 12:00": {
       "date": "2026-11-18",
@@ -1312,9 +1312,10 @@
         "caption": "If you sit IELTS without a mock, the real exam is where you find out your weakest section. At about 3 million soums, that's an expensive place to find out.\n\nThis Sunday, 6 December, you can find out for free. Full mock in the real computer-delivered format: Listening, Reading and Writing, fully online. Start any time between 06:00 and 21:00 (Tashkent time). Your band for each section arrives in the bot on Monday at 09:00.\n\nBook your seat: <a href=\"https://t.me/tddmockbot?start=tg_post\">@tddmockbot</a>",
         "photos": []
       },
-      "status": "pending",
+      "status": "rejected",
       "created_at": "2026-12-02T16:09:00.960Z",
-      "buttons_message_id": 546
+      "buttons_message_id": 546,
+      "decided_at": "2026-12-02T16:11:45.355Z"
     },
     "2026-12-03 18:30 2026-12-03-story-1": {
       "date": "2026-12-03",
