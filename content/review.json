@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953110,
+  "last_update_id": 111953111,
   "drafts": {
     "2026-11-18 12:00": {
       "date": "2026-11-18",
@@ -1258,9 +1258,10 @@
         "caption": "When I check Task 1 answers from my mock, I keep the chart open next to them. Nearly half of the students who wrote Writing had at least one number that didn't match the chart.\n\nUsually it isn't the English. It's speed: 45% turns into 54%, or a figure from one year ends up in another. The examiner notices, and one wrong number makes the whole report less reliable.\n\nMy advice: keep the last two minutes of Task 1 for numbers only. Go through your report, point at every figure and find it on the chart.\n\nTry it on your next Task 1.",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-02T16:08:59.146Z",
-      "buttons_message_id": 537
+      "buttons_message_id": 537,
+      "decided_at": "2026-12-02T16:10:41.314Z"
     },
     "2026-12-03 13:18 12-03-tgn-b": {
       "date": "2026-12-03",
