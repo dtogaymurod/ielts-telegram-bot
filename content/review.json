@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953111,
+  "last_update_id": 111953112,
   "drafts": {
     "2026-11-18 12:00": {
       "date": "2026-11-18",
@@ -1276,9 +1276,10 @@
         "caption": "Task 2 da neçta abzas bölişi kerak? Odatda 4 yoki 5 ta: introduction, 2 yoki 3 ta body paragraph va conclusion.\n\nLekin soni emas, mazmuni muhim. Har body paragraph'da bitta asosiy fikr bölsin: u birinçi gapda aytiladi, keyin sabab va misol bilan oçiladi.\n\nIkki fikrni bitta abzasga tiqsangiz yoki har gapni alohida abzas qilsangiz, Coherence and Cohesion bahosi tuşadi.\n\nSiz odatda neçta abzas yozasiz?",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-02T16:08:59.724Z",
-      "buttons_message_id": 540
+      "buttons_message_id": 540,
+      "decided_at": "2026-12-02T16:11:10.243Z"
     },
     "2026-12-03 14:30 2026-12-03-tgml-2": {
       "date": "2026-12-03",
