@@ -1137,10 +1137,11 @@
         "photo": "AgACAgIAAxkDAAICAWsO7u6H7p8EE9pt877O1O-YVp71AAL8JGsb_aR5SGaWCVAmk3N6AQADAgADdwADPQQ",
         "caption": "<b>Har kuni 20 daqiqa</b>\n\nHar kuni oz-ozdan qilingan maşq bir kunda 5 soat ötirişdan foydaliroq 📈\n\nBugundan boşlaysizmi? ✋\n\n🎧 <b>5 daqiqa</b>: bitta audio tinglaş\n📖 <b>5 daqiqa</b>: bitta qisqa matn öqiş\n✍️ <b>5 daqiqa</b>: 3–4 gap yoziş\n🗣 <b>5 daqiqa</b>: bitta savolga ovoz çiqarib javob beriş\n\nQaysi biri siz uçun yangi böldi? Izohda yozing 👇"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-01T15:59:42.756Z",
       "buttons_message_id": 514,
-      "decided_at": "2026-12-01T16:00:03.884Z"
+      "decided_at": "2026-12-01T16:00:03.884Z",
+      "published_at": "2026-12-02T13:00:00.536Z"
     },
     "2026-12-02 07:48 12-02-tgn-a": {
       "date": "2026-12-02",
@@ -1476,6 +1477,6 @@
     }
   ],
   "multilevel": {
-    "next": 19
+    "next": 20
   }
 }
