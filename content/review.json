@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953112,
+  "last_update_id": 111953113,
   "drafts": {
     "2026-11-18 12:00": {
       "date": "2026-11-18",
@@ -1294,9 +1294,10 @@
         "caption": "Multilevel Writing'da eng oson yöqotiladigan ball: xatda söralgan nuqtalardan birini unutiş.\n\nMasalan: döstingiz şahringizga kelmoqçi. Unga qaçon kelgani yaxşi, qayerda turişi mumkin va nima olib kelişi kerakligini yozing.\n\nŞoşilganda birinçi ikkitasini batafsil yozib, uçinçisini unutib qöyiş oson. Ingliz tili qançalik yaxşi bölmasin, topşiriq töliq bajarilmagani uçun ball tuşadi.\n\nYozişdan oldin 30 soniyalik reja:\n<i>1. Come in spring.\n2. Stay with us.\n3. Bring comfortable shoes.</i>\n\nMultilevel setlari botda: <a href=\"https://t.me/tddcefrbot\">@tddcefrbot</a>",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-02T16:09:00.376Z",
-      "buttons_message_id": 543
+      "buttons_message_id": 543,
+      "decided_at": "2026-12-02T16:11:33.696Z"
     },
     "2026-12-03 15:00 2026-12-03-tg-2": {
       "date": "2026-12-03",
