@@ -340,6 +340,76 @@
       "caption": "Multilevel Writing'da eng oson yöqotiladigan ball: xatda söralgan nuqtalardan birini unutiş.\n\nMasalan: döstingiz şahringizga kelmoqçi. Unga qaçon kelgani yaxşi, qayerda turişi mumkin va nima olib kelişi kerakligini yozing.\n\nŞoşilganda birinçi ikkitasini batafsil yozib, uçinçisini unutib qöyiş oson. Ingliz tili qançalik yaxşi bölmasin, topşiriq töliq bajarilmagani uçun ball tuşadi.\n\nYozişdan oldin 30 soniyalik reja:\n<i>1. Come in spring.\n2. Stay with us.\n3. Bring comfortable shoes.</i>\n\nMultilevel setlari botda: <a href=\"https://t.me/tddcefrbot\">@tddcefrbot</a>",
       "images": [],
       "rev": 1
+    },
+    {
+      "id": "1206-tg-en",
+      "date": "2026-12-03",
+      "time": "16:30",
+      "channel": "tg_english",
+      "format": "post",
+      "caption": "🗓 <b>Free IELTS full mock this Sunday</b>\n\nDon't see the computer-delivered exam screen for the first time on exam day, when one try costs about 3 million so'm.\n\n📅 <b>Sunday, 6 December, 06:00–21:00</b> (Tashkent time). Start any time in this window.\n🎧 Listening · 📖 Reading · ✍️ Writing, in the real computer-delivered format, fully online.\n📊 Your band for each section arrives in the bot on Monday at 09:00.\n🪑 Seats are limited, so book yours now.\n\nPreparing for Multilevel too? There is a free Multilevel mock on Sunday as well: @dilshod_multilevel\n\n👇 Book your seat in the bot",
+      "button": {
+        "text": "📝 Book my seat",
+        "url": "https://t.me/tddmockbot?start=tg_dec6"
+      },
+      "rev": 1,
+      "approved_in": "project thread, Dilshod 2026-12-03 15:47 (Tashkent)"
+    },
+    {
+      "id": "1206-tg-ml",
+      "date": "2026-12-03",
+      "time": "16:30",
+      "channel": "tg_multilevel",
+      "format": "post",
+      "caption": "🔥 <b>Bepul Multilevel mock: şu yakşanba!</b>\n\n📅 <b>Yakşanba, 6-dekabr, 06:00 dan 21:00 gaça</b> (Toşkent vaqti)\n🎧 Listening, 📖 Reading, ✍️ Writing: haqiqiy imtihon formatida, telefon yoki kompyuterdan, butunlay online.\n📊 Natijangiz şu kuni botga keladi.\n🪑 Joylar çeklangan.\n\nQanday qatnaşiladi: botda hozirdan joyingizni band qiling, yakşanba 06:00 dan 21:00 gaça özingizga qulay paytda boşlaysiz. Boşlaniş vaqtida bot eslatadi.\n\n🇬🇧 Free Multilevel mock this Sunday, 6 December. Book your seat now and start any time between 06:00 and 21:00 (Tashkent time). Listening, Reading and Writing in the real exam format. Your result arrives in the bot the same day. Seats are limited.\n\n👇 Joyingizni hozir band qiling.",
+      "button": {
+        "text": "📝 Joy band qiliş",
+        "url": "https://t.me/tddcefrbot?start=tg_dec6"
+      },
+      "rev": 1,
+      "approved_in": "project thread, Dilshod 2026-12-03 15:47 (Tashkent)"
+    },
+    {
+      "id": "1206-ml-eve",
+      "date": "2026-12-05",
+      "time": "19:00",
+      "channel": "tg_multilevel",
+      "format": "post",
+      "caption": "⏳ <b>Ertaga bepul Multilevel mock!</b>\n\n📅 Yakşanba, 6-dekabr, 06:00 dan 21:00 gaça\n🎧 Listening, 📖 Reading, ✍️ Writing: haqiqiy imtihon formatida, butunlay online.\n🪑 Joylar çeklangan. Hali yozilmagan bölsangiz, botda hozir joy band qiling.\n\n🇬🇧 Tomorrow: free Multilevel mock, 06:00–21:00. Seats are limited, so book now.\n\n👇 Joyingizni band qiling.",
+      "button": {
+        "text": "📝 Joy band qiliş",
+        "url": "https://t.me/tddcefrbot?start=tg_dec6"
+      },
+      "rev": 1,
+      "approved_in": "project thread, Dilshod 2026-12-03 15:47 (Tashkent)"
+    },
+    {
+      "id": "1206-ml-start",
+      "date": "2026-12-06",
+      "time": "05:30",
+      "channel": "tg_multilevel",
+      "format": "post",
+      "caption": "🔔 <b>Bepul Multilevel mock 06:00 da boşlanadi!</b>\n\nBugun 21:00 gaça, istalgan paytda boşlaysiz. Yozilgan bölsangiz botni oçing, yozilmagan bölsangiz joy qolgan bölsa hozir yoziling.\n\n🇬🇧 The free Multilevel mock starts at 06:00 today and runs until 21:00.\n\n👇 Botni oçiş",
+      "button": {
+        "text": "📝 Botni oçiş",
+        "url": "https://t.me/tddcefrbot?start=tg_dec6"
+      },
+      "rev": 1,
+      "approved_in": "project thread, Dilshod 2026-12-03 15:47 (Tashkent)"
+    },
+    {
+      "id": "1206-en-start",
+      "date": "2026-12-06",
+      "time": "05:30",
+      "channel": "tg_english",
+      "format": "post",
+      "caption": "🔔 <b>The free IELTS mock starts at 06:00</b>\n\nToday, 06:00–21:00 (Tashkent time). Signed up? Open the bot and start any time in this window.\n\nNot signed up yet? Check the bot: if a seat is left, you can still join.\n\n👇 Open the bot",
+      "button": {
+        "text": "📝 Open the bot",
+        "url": "https://t.me/tddmockbot?start=tg_dec6"
+      },
+      "rev": 1,
+      "approved_in": "project thread, Dilshod 2026-12-03 15:47 (Tashkent)"
     }
   ]
 }
