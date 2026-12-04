@@ -139,6 +139,34 @@ export async function sendLocalAlbum(filePaths, caption = '') {
 }
 
 /**
+ * Send files (full quality, not compressed like photos) as one album in `chatId`.
+ * Each item is a local file path or a Telegram file_id. Caption goes under the
+ * last file; `replyTo` makes the album a reply to that message. Returns the messages.
+ */
+export async function sendDocumentGroup(chatId, items, caption = '', replyTo = null) {
+  const formData = new FormData();
+  formData.append('chat_id', chatId);
+  const media = items.slice(0, 10).map((item, i) => {
+    let ref = item;
+    if (item.includes('/')) {
+      formData.append(`doc${i}`, new Blob([readFileSync(item)]), item.split('/').pop());
+      ref = `attach://doc${i}`;
+    }
+    const last = i === Math.min(items.length, 10) - 1;
+    return { type: 'document', media: ref, ...(last && caption ? { caption, parse_mode: 'HTML' } : {}) };
+  });
+  formData.append('media', JSON.stringify(media));
+  if (replyTo) formData.append('reply_parameters', JSON.stringify({ message_id: replyTo, allow_sending_without_reply: true }));
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    const response = await fetch(`${BASE_URL}/sendMediaGroup`, { method: 'POST', body: formData });
+    const data = await response.json();
+    if (data.ok) return data.result;
+    if (data.error_code === 429 && data.parameters?.retry_after && attempt < 3) { await sleep(data.parameters.retry_after * 1000); continue; }
+    throw new Error(`Telegram API error [${data.error_code}]: ${data.description}`);
+  }
+}
+
+/**
  * Send a photo with caption to the channel
  * @param {string} photoUrl - URL of the photo
  * @param {string} caption - HTML formatted caption (max 1024 chars)
