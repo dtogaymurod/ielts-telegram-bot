@@ -14,6 +14,9 @@
  *   Telegram posts may also carry "video": "content/agent-media/x.mp4" (sent
  *   instead of pictures, caption under it) and "button": { "text": "...",
  *   "url": "https://t.me/..." } (one link button under the post).
+ *   Telegram posts may also carry "files": ["content/wallpapers/x.jpg", ...] (1-10
+ *   repo files, e.g. the full-quality originals of the pictures): sent right after
+ *   the post as one album of files, as a reply to it, with "files_caption" under it.
  *   Telegram posts may also carry "poll": { "question": "...", "options": ["a","b",...],
  *   "correct": 1, "explanation": "..." }: a quiz poll sent right after the post
  *   ("correct" = index of the right option; without it a normal anonymous poll).
@@ -35,7 +38,7 @@
 import { readFileSync, existsSync } from 'fs';
 import { join, dirname, isAbsolute } from 'path';
 import { fileURLToPath } from 'url';
-import { callApi, sendLocalPhoto, sendDocument, setTargetChat } from './telegram.js';
+import { callApi, sendLocalPhoto, sendDocument, sendDocumentGroup, setTargetChat } from './telegram.js';
 import { MULTILEVEL_CHANNEL_ID } from './multilevel.js';
 import { isReelPost, isReelDraft, showReel, showCameraReel, attachVoice, attachCamera, sendVideo } from './agent-reels.js';
 
@@ -94,6 +97,18 @@ async function sendOnePhoto(chatId, path, caption, markup = null) {
   return sendLocalPhoto(localPath(path), caption, markup);
 }
 
+/** Repo files sent under a Telegram post as an album of documents (full quality). */
+function validFiles(files) {
+  return Array.isArray(files) && files.length >= 1 && files.length <= 10
+    && files.every((f) => typeof f === 'string' && !isUrl(f) && existsSync(localPath(f)));
+}
+
+/** Send the files (paths or file ids) as a reply to `replyTo`; returns their file ids. */
+async function sendFiles(chatId, items, caption, replyTo) {
+  const sent = await sendDocumentGroup(chatId, items, String(caption || '').slice(0, CAPTION_LIMIT), replyTo);
+  return sent.map((m) => m.document?.file_id).filter(Boolean);
+}
+
 /** A poll attached to a Telegram post: question + 2..10 options. */
 function validPoll(poll) {
   return Boolean(poll && typeof poll.question === 'string' && poll.question.trim()
@@ -138,9 +153,11 @@ async function render(chatId, post) {
     return { photos: [] };
   }
   const photos = [];
+  let firstId = null;
   if (images.length === 1) {
     const sent = await sendOnePhoto(chatId, images[0], shortCaption ? caption : '', shortCaption ? markup : null);
     photos.push(sent.photo?.at(-1)?.file_id || images[0]);
+    firstId = sent.message_id;
   } else {
     // Album (carousel): URLs go straight in, repo files one by one first to get their ids
     const media = [];
@@ -156,11 +173,13 @@ async function render(chatId, post) {
       media: media.map((m, i) => ({ type: 'photo', media: m, ...(i === 0 && shortCaption ? { caption, parse_mode: 'HTML' } : {}) })),
     });
     for (const message of result) photos.push(message.photo?.at(-1)?.file_id);
+    firstId = result[0]?.message_id;
   }
   if (!shortCaption) {
     await callApi('sendMessage', { chat_id: chatId, text: caption, parse_mode: 'HTML', disable_web_page_preview: true });
   }
-  return { photos };
+  const files = validFiles(post.files) ? await sendFiles(chatId, post.files.map(localPath), post.files_caption, firstId) : [];
+  return { photos, files };
 }
 
 /** 21:00: tomorrow's agent posts for the review. `only` = one slot ("18:00 ig1"). */
@@ -191,6 +210,7 @@ export function prepareAgentDrafts(date, adminId, only = '') {
           const shown = await render(adminId, post);
           if (validPoll(post.poll)) { meta.poll = post.poll; await sendPoll(adminId, post.poll); }
           meta.photos = shown.photos;
+          if (shown.files?.length) { meta.file_ids = shown.files; meta.files_caption = post.files_caption || ''; }
           if (shown.video_id) meta.video_id = shown.video_id;
           if (post.button) meta.button = post.button;
         },
@@ -275,15 +295,20 @@ async function publishAgentBody(draft) {
     await callApi('sendMessage', { chat_id: chatId, text: caption, parse_mode: 'HTML', disable_web_page_preview: true, ...(markup ? { reply_markup: markup } : {}) });
     return;
   }
+  let firstId = null;
   if (photos.length === 1) {
-    await callApi('sendPhoto', { chat_id: chatId, photo: photos[0], caption: shortCaption ? caption : '', parse_mode: 'HTML', ...(markup && shortCaption ? { reply_markup: markup } : {}) });
+    const sent = await callApi('sendPhoto', { chat_id: chatId, photo: photos[0], caption: shortCaption ? caption : '', parse_mode: 'HTML', ...(markup && shortCaption ? { reply_markup: markup } : {}) });
+    firstId = sent?.message_id;
   } else {
-    await callApi('sendMediaGroup', {
+    const sent = await callApi('sendMediaGroup', {
       chat_id: chatId,
       media: photos.map((p, i) => ({ type: 'photo', media: p, ...(i === 0 && shortCaption ? { caption, parse_mode: 'HTML' } : {}) })),
     });
+    firstId = sent?.[0]?.message_id;
   }
   if (!shortCaption) await callApi('sendMessage', { chat_id: chatId, text: caption, parse_mode: 'HTML', disable_web_page_preview: true });
+  const fileIds = (draft.meta.file_ids || []).filter(Boolean);
+  if (fileIds.length) await sendFiles(chatId, fileIds, draft.meta.files_caption, firstId);
 }
 
 export function isInstagramDraft(draft) {
