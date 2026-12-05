@@ -84,6 +84,24 @@ export async function sendVideo(chatId, path, caption = '', markup = null) {
   return data.result;
 }
 
+/** Send a round video (Telegram "video note"): square mp4, at most 60 seconds. */
+export async function sendVideoNote(chatId, path) {
+  const form = new FormData();
+  form.append('chat_id', String(chatId));
+  form.append('video_note', new Blob([readFileSync(path)], { type: 'video/mp4' }), 'note.mp4');
+  try {
+    const info = execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width:format=duration', '-of', 'json', path]).toString();
+    const meta = JSON.parse(info);
+    if (meta.streams?.[0]?.width) form.append('length', String(meta.streams[0].width));
+    const d = Math.round(Number(meta.format?.duration) || 0);
+    if (d) form.append('duration', String(d));
+  } catch { /* ffprobe missing: Telegram guesses */ }
+  const response = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendVideoNote`, { method: 'POST', body: form });
+  const data = await response.json();
+  if (!data.ok) throw new Error(`Telegram API error [${data.error_code}]: ${data.description}`);
+  return data.result;
+}
+
 const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 /** Preview: the silent reel, then the script to read. Returns the id of the script message. */
