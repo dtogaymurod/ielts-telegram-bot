@@ -2,20 +2,6 @@
   "_note": "Posts written by the SMM agents (repo dilshodustoz/smm-agents), already checked by the Muharrir agent. Shown at the 21:00 review with ✅ / ❌ / ✏️ (src/agent-posts.js). channel: tg_english | tg_multilevel | ig_ustoz. Telegram posts are published by the listener at their time; approved ig_ustoz posts are handed by the listener to the mock site's Instagram queue (pictures: JPEG files in content/agent-media/).",
   "posts": [
     {
-      "id": "1129-ml-eve",
-      "date": "2026-11-28",
-      "time": "19:00",
-      "channel": "tg_multilevel",
-      "format": "post",
-      "caption": "⏳ <b>Ertaga bepul Multilevel mock!</b>\n\n📅 Yakşanba, 29-noyabr, 06:00 dan 21:00 gaça\n🎧 Listening, 📖 Reading, ✍️ Writing: haqiqiy imtihon formatida, butunlay online.\n🪑 Joylar çeklangan, erta kirganlar ulguradi.\nHali yozilmagan bölsangiz, botda hozir joy band qiling. Natijangiz şu kuni keladi.\n\n🇬🇧 Tomorrow: free Multilevel mock, 06:00–21:00. Seats are limited, so come early.\n\n👇 Joyingizni band qiling.",
-      "button": {
-        "text": "📝 Botni oçiş",
-        "url": "https://t.me/tddcefrbot?start=tg_sun29"
-      },
-      "rev": 3,
-      "approved_in": "project thread, Dilshod 2026-11-26 07:29 (Tashkent)"
-    },
-    {
       "id": "1129-ml-start",
       "date": "2026-11-29",
       "time": "05:30",
@@ -42,28 +28,6 @@
       },
       "rev": 2,
       "approved_in": "project thread, Dilshod 2026-11-26 07:29 (Tashkent)"
-    },
-    {
-      "id": "2026-11-28-tgml-3",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "channel": "tg_multilevel",
-      "format": "post",
-      "caption": "<b>Qaysi bölimingiz zaif? 4 ta savol bilan tekşiring</b>\n\nMultilevel'da bitta zaif bölim umumiy darajani pastga tortadi. Har bölim uçun özingizga bitta savol bering.\n\n🎧 <b>Listening:</b> raqamlarni birinçi eşitişda ajrata olasizmi? <i>fifteen</i> yoki <i>fifty</i>?\n📖 <b>Reading:</b> savoldagi sözning sinonimini matndan topa olasizmi? <i>buy</i> → <i>purchase</i>\n✍️ <b>Writing:</b> rasmiy xatda döstona iboradan qoça olasizmi? <i>Can't wait!</i> emas, <i>I look forward to hearing from you.</i>\n🗣 <b>Speaking:</b> javobingizni sabab bilan davom ettira olasizmi? <i>I prefer it because...</i>\n\n\"Yöq\" degan bölimni maşq qiling.\n\nQaysi bölim siz uçun eng qiyin? Izohda yozing 👇",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "2026-11-28-story-2",
-      "date": "2026-11-28",
-      "time": "18:30",
-      "channel": "ig_story",
-      "format": "story",
-      "caption": "Havola stikeri qöşing: t.me/tddmockbot?start=ig_story, stiker matni \"Joy band qiling\". Joy sonini yozmang.",
-      "images": [
-        "content/agent-media/2026-11-28-2026-11-28-story-2.jpg"
-      ],
-      "rev": 1
     },
     {
       "id": "2026-11-30-ig-1",
@@ -518,6 +482,26 @@
       "hook": "Task 1 da overview qayerga yoziladi?",
       "script": "Task 1 da overview qayerga yoziladi?\nJavob oddiy.\nOverview kirişdan keyin keladi: ikkinçi abzas yoki kirişning oxiri.\nIkki gap yetadi.\nUnda raqam yöq. Faqat eng katta trend va eng katta farq.\nMasalan: \"Overall, car use rose steadily, while bus use fell.\"\nOverview bölmasa, Task Achievement'da 5 dan yuqori ball oliş qiyin.\nRaqamlar keyingi abzaslarga qoladi.\nOxirgi Task 1 ingizni oçing: overview bormi?",
       "caption": "Where does the overview go in Task 1?\n\nRight after the introduction: as your second paragraph or the end of the introduction. Two sentences, no numbers, just the main trend and the biggest difference.\n\n\"Overall, car use rose steadily, while bus use fell.\"\n\nWithout a clear overview, it's hard to get above 5 for Task Achievement. Keep the numbers for the body paragraphs.\n\nCheck your last Task 1. Is there an overview?\n\n#IELTS #IELTSWriting #WritingTask1 #ingliztili",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-06-tgn-a",
+      "date": "2026-12-06",
+      "time": "07:54",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "IELTS essay'ga sarlavha kerak emas. Lekin mockimdagi Writing javoblarida buni hali ham uçrataman: essay tepasida \"Rural People Moving to Cities\" kabi qator turadi.\n\nExaminer sarlavhaga ball bermaydi, faqat vaqtingiz ketadi. Task 2 töğridan-töğri introduction bilan boşlanadi: savolni öz sözlaringiz bilan qayta aytasiz va fikringizni yozasiz.\n\nMasalan: \"More and more people are leaving the countryside for big cities. In my opinion, this trend brings more problems than benefits.\"\n\nBugun mock yozayotgan bölsangiz, birinçi qatorga bir qarab qöying.",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-06-tgn-b",
+      "date": "2026-12-06",
+      "time": "21:31",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "Can I use contractions like it's and don't in IELTS Writing? I get this question a lot.\n\nIn Speaking, yes, please do. \"It's\", \"I don't\" and \"I've never\" sound natural. Saying \"I do not think so\" every time makes you sound stiff.\n\nIn Writing, I would avoid them. Both tasks are formal, so write \"it is\", \"do not\", \"cannot\". In my mock answers I still see sentences like \"overall, it's clear that...\". It should be \"Overall, it is clear that...\", with a capital O as well.\n\nOpen your last essay and look for it's, don't or can't. Change every one you find.",
       "images": [],
       "rev": 1
     }
