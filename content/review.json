@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953125,
+  "last_update_id": 111953126,
   "drafts": {
     "2026-11-22 12:00": {
       "date": "2026-11-22",
@@ -1242,9 +1242,10 @@
         "photo": "AgACAgIAAxkDAAICWmsVhviGr2eblAhDgJDnm3QmlFbfAAK1J2sbOhWxSDMZKxD-GHQwAQADAgADdwADPQQ",
         "caption": "<b>True, False yoki Not Given?</b>\n\nFalse bilan Not Given'ni adaştiriş eng köp uçraydigan xato 🎯\n\nSaqlab qöying 📌\n\n✅ <b>True</b>: matnda xuddi şu ma'no bor\n❌ <b>False</b>: matnda <b>teskari</b> ma'no bor\n🤷 <b>Not Given</b>: matnda bu haqda <b>umuman ma'lumot yöq</b>\n💡 Öz bilimingizga emas, faqat <b>matnga</b> tayaning\n\nDöstingizga yuboring, u ham Multilevel topşiryaptimi? 👀"
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-06T16:02:00.503Z",
-      "buttons_message_id": 603
+      "buttons_message_id": 603,
+      "decided_at": "2026-12-06T16:04:37.327Z"
     },
     "2026-12-07 08:17 12-07-tgn-a": {
       "date": "2026-12-07",
