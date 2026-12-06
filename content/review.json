@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953127,
+  "last_update_id": 111953128,
   "drafts": {
     "2026-11-22 12:00": {
       "date": "2026-11-22",
@@ -1289,9 +1289,10 @@
         ],
         "files_caption": "Full quality files: phone + laptop. Tap to download."
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-06T16:02:04.861Z",
-      "buttons_message_id": 614
+      "buttons_message_id": 614,
+      "decided_at": "2026-12-06T16:05:13.253Z"
     },
     "2026-12-07 22:34 12-07-tgn-b": {
       "date": "2026-12-07",
