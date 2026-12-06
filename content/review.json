@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953120,
+  "last_update_id": 111953121,
   "drafts": {
     "2026-11-22 12:00": {
       "date": "2026-11-22",
@@ -1164,9 +1164,10 @@
         "photo": "AgACAgIAAxkDAAICSmsVQfQCWN_pr6K03JzT_BVz2ypNAAJFJmsbOhWxSND0rsyvodHnAQADAgADdwADPQQ",
         "caption": "<b>a, an yoki the?</b>\n\nArtikl kiçik söz, lekin xatda va essedagi xatolarning katta qismi şu yerda 😅\n\n1. <b>a / an</b>: birinçi marta tilga olinganda: I saw <b>a</b> dog.\n2. <b>the</b>: ikkalamiz biladigan narsa: <b>The</b> dog was big.\n⚠️ <b>an</b> unli tovuşdan oldin: <b>an</b> hour, <b>an</b> apple\n❌ Umumiy gapda artikl yöq: I like <b>music</b>.\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-06T11:07:32.768Z",
-      "buttons_message_id": 587
+      "buttons_message_id": 587,
+      "decided_at": "2026-12-06T11:49:50.974Z"
     },
     "2026-12-06 07:54 12-06-tgn-a": {
       "date": "2026-12-06",
