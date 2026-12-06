@@ -1140,6 +1140,66 @@
       "status": "pending",
       "created_at": "2026-12-06T11:04:06.746Z",
       "buttons_message_id": 575
+    },
+    "2026-12-06 12:00": {
+      "date": "2026-12-06",
+      "slot": "12:00",
+      "label": "Yakshanba, 06.12 · 12:00 · Hafta testi",
+      "meta": {
+        "kind": "weekly",
+        "index": 3
+      },
+      "status": "pending",
+      "created_at": "2026-12-06T11:07:31.268Z",
+      "buttons_message_id": 584
+    },
+    "2026-12-06 18:00": {
+      "date": "2026-12-06",
+      "slot": "18:00",
+      "label": "Yakshanba, 06.12 · 18:00 · 🟢 Multilevel kanal · a, an yoki the? (bazada 394 ta qoldi)",
+      "meta": {
+        "multilevel_index": 20,
+        "post_id": "ml_021",
+        "photo": "AgACAgIAAxkDAAICSmsVQfQCWN_pr6K03JzT_BVz2ypNAAJFJmsbOhWxSND0rsyvodHnAQADAgADdwADPQQ",
+        "caption": "<b>a, an yoki the?</b>\n\nArtikl kiçik söz, lekin xatda va essedagi xatolarning katta qismi şu yerda 😅\n\n1. <b>a / an</b>: birinçi marta tilga olinganda: I saw <b>a</b> dog.\n2. <b>the</b>: ikkalamiz biladigan narsa: <b>The</b> dog was big.\n⚠️ <b>an</b> unli tovuşdan oldin: <b>an</b> hour, <b>an</b> apple\n❌ Umumiy gapda artikl yöq: I like <b>music</b>.\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
+      },
+      "status": "pending",
+      "created_at": "2026-12-06T11:07:32.768Z",
+      "buttons_message_id": 587
+    },
+    "2026-12-06 07:54 12-06-tgn-a": {
+      "date": "2026-12-06",
+      "slot": "07:54 12-06-tgn-a",
+      "label": "Yakshanba, 06.12 · 07:54 12-06-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-06-tgn-a",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "IELTS essay'ga sarlavha kerak emas. Lekin mockimdagi Writing javoblarida buni hali ham uçrataman: essay tepasida \"Rural People Moving to Cities\" kabi qator turadi.\n\nExaminer sarlavhaga ball bermaydi, faqat vaqtingiz ketadi. Task 2 töğridan-töğri introduction bilan boşlanadi: savolni öz sözlaringiz bilan qayta aytasiz va fikringizni yozasiz.\n\nMasalan: \"More and more people are leaving the countryside for big cities. In my opinion, this trend brings more problems than benefits.\"\n\nBugun mock yozayotgan bölsangiz, birinçi qatorga bir qarab qöying.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-06T11:07:33.314Z",
+      "buttons_message_id": 590
+    },
+    "2026-12-06 21:31 12-06-tgn-b": {
+      "date": "2026-12-06",
+      "slot": "21:31 12-06-tgn-b",
+      "label": "Yakshanba, 06.12 · 21:31 12-06-tgn-b · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-06-tgn-b",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Can I use contractions like it's and don't in IELTS Writing? I get this question a lot.\n\nIn Speaking, yes, please do. \"It's\", \"I don't\" and \"I've never\" sound natural. Saying \"I do not think so\" every time makes you sound stiff.\n\nIn Writing, I would avoid them. Both tasks are formal, so write \"it is\", \"do not\", \"cannot\". In my mock answers I still see sentences like \"overall, it's clear that...\". It should be \"Overall, it is clear that...\", with a capital O as well.\n\nOpen your last essay and look for it's, don't or can't. Change every one you find.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-06T11:07:33.857Z",
+      "buttons_message_id": 593
     }
   },
   "imported": [
