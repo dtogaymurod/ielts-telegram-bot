@@ -1206,6 +1206,105 @@
       "created_at": "2026-12-06T11:07:33.857Z",
       "buttons_message_id": 593,
       "decided_at": "2026-12-06T11:49:55.677Z"
+    },
+    "2026-12-07 12:00": {
+      "date": "2026-12-07",
+      "slot": "12:00",
+      "label": "Dushanba, 07.12 · 12:00 · Band 5 vs Band 8 #3",
+      "meta": {
+        "kind": "band",
+        "index": 2
+      },
+      "status": "pending",
+      "created_at": "2026-12-06T16:01:58.253Z",
+      "buttons_message_id": 597
+    },
+    "2026-12-07 17:00": {
+      "date": "2026-12-07",
+      "slot": "17:00",
+      "label": "Dushanba, 07.12 · 17:00 · 🎥 Dumaloq video (navbatda 32 ta)",
+      "meta": {
+        "video_id": "d-1gWBWtuBD2cK1hR5Y7PwGTSIVUlgZpWwG"
+      },
+      "status": "pending",
+      "created_at": "2026-12-06T16:01:58.919Z",
+      "buttons_message_id": 600
+    },
+    "2026-12-07 18:00": {
+      "date": "2026-12-07",
+      "slot": "18:00",
+      "label": "Dushanba, 07.12 · 18:00 · 🟢 Multilevel kanal · True, False yoki Not Given? (bazada 393 ta qoldi)",
+      "meta": {
+        "multilevel_index": 21,
+        "post_id": "ml_022",
+        "photo": "AgACAgIAAxkDAAICWmsVhviGr2eblAhDgJDnm3QmlFbfAAK1J2sbOhWxSDMZKxD-GHQwAQADAgADdwADPQQ",
+        "caption": "<b>True, False yoki Not Given?</b>\n\nFalse bilan Not Given'ni adaştiriş eng köp uçraydigan xato 🎯\n\nSaqlab qöying 📌\n\n✅ <b>True</b>: matnda xuddi şu ma'no bor\n❌ <b>False</b>: matnda <b>teskari</b> ma'no bor\n🤷 <b>Not Given</b>: matnda bu haqda <b>umuman ma'lumot yöq</b>\n💡 Öz bilimingizga emas, faqat <b>matnga</b> tayaning\n\nDöstingizga yuboring, u ham Multilevel topşiryaptimi? 👀"
+      },
+      "status": "pending",
+      "created_at": "2026-12-06T16:02:00.503Z",
+      "buttons_message_id": 603
+    },
+    "2026-12-07 08:17 12-07-tgn-a": {
+      "date": "2026-12-07",
+      "slot": "08:17 12-07-tgn-a",
+      "label": "Dushanba, 07.12 · 08:17 12-07-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-07-tgn-a",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Oxirgi mockimda Writing yozganlarning deyarli 10 tadan 9 tasida kamida bitta imlo xatosi çiqdi.\n\nMenimça, köpinça söz bilmaganidan emas, şoşilganidan. Yozib tugatgunça vaqt ham tugaydi, qayta öqişga fursat qolmaydi.\n\nBitta odat: Writing tugaşiga 3 daqiqa qolganda yozişni töxtating va faqat imloni tekşiring. Grammatika ham, mazmun ham emas, faqat sözlar. Ayniqsa uzun sözlar: \"environment\", \"government\", \"necessary\".\n\nSpelling Lexical Resource bahosiga kiradi. 3 daqiqa bunga arziydi.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-06T16:02:01.162Z",
+      "buttons_message_id": 606
+    },
+    "2026-12-07 21:24 wp-1-odat": {
+      "date": "2026-12-07",
+      "slot": "21:24 wp-1-odat",
+      "label": "Dushanba, 07.12 · 21:24 wp-1-odat · 🤖 Agent · @dilshod_english · wallpaper",
+      "meta": {
+        "agent_id": "wp-1-odat",
+        "channel": "tg_english",
+        "format": "wallpaper",
+        "rev": 1,
+        "images": [
+          "content/wallpapers/dilshod-ustoz-1-odat-phone.jpg",
+          "content/wallpapers/dilshod-ustoz-1-odat-laptop.jpg"
+        ],
+        "caption": "Made a few wallpapers for my students. This is the first one.\n\nBand 7 doesn't come from one good week. It comes from showing up on the boring days too.\n\nPhone and laptop versions below. Set it and let it remind you every time you unlock your screen.",
+        "photos": [
+          "AgACAgIAAxkDAAICYGsVhvoX7z0BU4NHP80s0TKM1zhXAAK2J2sbOhWxSLEyscxXmWHdAQADAgADdwADPQQ",
+          "AgACAgIAAxkDAAICYWsVhvvOoSOe7dy1QJrkQCKfwCZIAAK3J2sbOhWxSLmPM4zZoDgcAQADAgADdwADPQQ"
+        ],
+        "file_ids": [
+          "BQACAgIAAxUHaxWG_POkGfzVAAFpaxQlejII6s8SAAKAsQACOhWxSIPHQF9OprMkPQQ",
+          "BQACAgIAAxUHaxWG_E7xXqP1Fbh31W5pf9F8hkwAAn-xAAI6FbFIr9LpXs6Yf6c9BA"
+        ],
+        "files_caption": "Full quality files: phone + laptop. Tap to download."
+      },
+      "status": "pending",
+      "created_at": "2026-12-06T16:02:04.861Z",
+      "buttons_message_id": 614
+    },
+    "2026-12-07 22:34 12-07-tgn-b": {
+      "date": "2026-12-07",
+      "slot": "22:34 12-07-tgn-b",
+      "label": "Dushanba, 07.12 · 22:34 12-07-tgn-b · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-07-tgn-b",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "A mistake I saw again in my mock Writing papers: \"their homeworks\".\n\nHomework has no plural. The same goes for information, advice and research. No -s at the end, and no \"a\" in front.\n\nSo not \"a homework\" or \"many informations\", but \"some homework\", \"a lot of information\", \"a piece of advice\".\n\nIf you really need to count them, add a word: \"two pieces of advice\", \"three homework assignments\".\n\nOpen your last essay and look for these four words. Did any of them get an -s?",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-06T16:02:05.492Z",
+      "buttons_message_id": 617
     }
   },
   "imported": [
