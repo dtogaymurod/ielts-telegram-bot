@@ -1,222 +1,6 @@
 {
   "last_update_id": 111953119,
   "drafts": {
-    "2026-11-19 12:00": {
-      "date": "2026-11-19",
-      "slot": "12:00",
-      "label": "Payshanba, 19.11 · 12:00 · So‘rovnoma #1",
-      "meta": {
-        "kind": "poll",
-        "index": 0
-      },
-      "status": "published",
-      "created_at": "2026-11-18T15:59:19.686Z",
-      "buttons_message_id": 300,
-      "decided_at": "2026-11-18T16:23:52.939Z",
-      "published_at": "2026-11-19T06:59:24.813Z"
-    },
-    "2026-11-19 19:30": {
-      "date": "2026-11-19",
-      "slot": "19:30",
-      "label": "Payshanba, 19.11 · 19:30 · Yolg‘iz bo‘ri #20",
-      "meta": {
-        "type": "lonewolf",
-        "index": 20
-      },
-      "status": "published",
-      "created_at": "2026-11-18T15:59:21.043Z",
-      "buttons_message_id": 303,
-      "decided_at": "2026-11-18T16:23:58.168Z",
-      "published_at": "2026-11-19T14:28:57.314Z"
-    },
-    "2026-11-19 17:00": {
-      "date": "2026-11-19",
-      "slot": "17:00",
-      "label": "Payshanba, 19.11 · 17:00 · 🎥 Dumaloq video (navbatda 36 ta)",
-      "meta": {
-        "video_id": "d-1a_EI51p3EFz4cJ9zVhLUpGlz8cgoNQFA"
-      },
-      "status": "published",
-      "created_at": "2026-11-18T15:59:21.458Z",
-      "buttons_message_id": 306,
-      "decided_at": "2026-11-18T16:24:04.108Z",
-      "published_at": "2026-11-19T12:00:24.680Z"
-    },
-    "2026-11-19 18:00": {
-      "date": "2026-11-19",
-      "slot": "18:00",
-      "label": "Payshanba, 19.11 · 18:00 · 🟢 Multilevel kanal · Esse uçun 4 ta paragraf (bazada 408 ta qoldi)",
-      "meta": {
-        "multilevel_index": 6,
-        "post_id": "ml_007",
-        "photo": "AgACAgIAAxkDAAIBNGr9y1rzQXXrLrDAhfVf7hQiB2bJAAIhHmsbxCHpS-RaSSAvccDUAQADAgADdwADPQQ",
-        "caption": "<b>Esse uçun 4 ta paragraf</b>\n\nTuzilişi aniq esseni öqiş oson, imtihonçi ham buni yaxşi köradi ✍️\n\nSaqlab qöying, keyingi postlarda har bir paragrafni alohida köramiz 📌\n\n1. <b>Kiriş</b>: mavzuni öz sözingiz bilan ayting va fikringizni bildiring\n2. <b>1-sabab</b> + misol\n3. <b>2-sabab</b> + misol\n4. <b>Xulosa</b>: fikringizni boşqa sözlar bilan qaytaring\n\nIzohlarda öz misolingizni yozing, tekşirib beraman 👇"
-      },
-      "status": "published",
-      "created_at": "2026-11-18T15:59:22.312Z",
-      "buttons_message_id": 309,
-      "decided_at": "2026-11-18T16:24:29.466Z",
-      "published_at": "2026-11-19T13:00:05.478Z"
-    },
-    "2026-11-19 18:30 2026-11-19-story-1": {
-      "date": "2026-11-19",
-      "slot": "18:30 2026-11-19-story-1",
-      "label": "Payshanba, 19.11 · 18:30 2026-11-19-story-1 · 📱 Agent · Instagram story (tayyor fayl sizga keladi) · story",
-      "meta": {
-        "agent_id": "2026-11-19-story-1",
-        "channel": "ig_story",
-        "format": "story",
-        "rev": 1,
-        "images": [
-          "content/agent-media/2026-11-19-2026-11-19-story-1.jpg"
-        ],
-        "caption": "Havola stikeri qöşing: t.me/tddmockbot?start=ig_story, stiker matni \"Joy band qiling\". Joy sonini yozmang.",
-        "photos": [
-          "AgACAgIAAxkDAAIBN2r9y1oqH7F_Vw3m0X8_wdM7CIW9AAIiHmsbxCHpS0OrT60q18tsAQADAgADdwADPQQ"
-        ]
-      },
-      "status": "published",
-      "created_at": "2026-11-18T15:59:23.209Z",
-      "buttons_message_id": 312,
-      "decided_at": "2026-11-18T16:24:45.470Z",
-      "published_at": "2026-11-19T13:30:27.048Z"
-    },
-    "2026-11-20 12:00": {
-      "date": "2026-11-20",
-      "slot": "12:00",
-      "label": "Juma, 20.11 · 12:00 · Emoji topishmoq #3",
-      "meta": {
-        "kind": "emoji",
-        "index": 2
-      },
-      "status": "published",
-      "created_at": "2026-11-19T15:59:30.281Z",
-      "buttons_message_id": 317,
-      "decided_at": "2026-11-19T16:03:57.281Z",
-      "published_at": "2026-11-20T06:59:14.649Z"
-    },
-    "2026-11-20 19:30": {
-      "date": "2026-11-20",
-      "slot": "19:30",
-      "label": "Juma, 20.11 · 19:30 · Kundalik post (SPEAKING)",
-      "meta": {
-        "type": "skill",
-        "skill": "speaking",
-        "bank_index": 2,
-        "title": "A memorised answer = 0"
-      },
-      "status": "published",
-      "created_at": "2026-11-19T15:59:32.906Z",
-      "buttons_message_id": 320,
-      "decided_at": "2026-11-19T16:04:06.031Z",
-      "published_at": "2026-11-20T14:29:09.098Z"
-    },
-    "2026-11-20 18:00": {
-      "date": "2026-11-20",
-      "slot": "18:00",
-      "label": "Juma, 20.11 · 18:00 · 🟢 Multilevel kanal · very good örniga (bazada 407 ta qoldi)",
-      "meta": {
-        "multilevel_index": 7,
-        "post_id": "ml_008",
-        "photo": "AgACAgIAAxkDAAIBQmr_HOV0x_f_PFM4JqLIo9gfaR-OAAIWI2sbxCH5SzZid_PF-9ojAQADAgADdwADPQQ",
-        "caption": "<b>very good örniga</b>\n\n\"very\" sözini haddan köp işlatiş darajangizni pasaytirib körsatadi 📉\n\nBugun Speaking'da şulardan bittasini albatta işlating 💪\n\n😐 very good → <b>excellent</b>, <b>outstanding</b>\n😐 very bad → <b>terrible</b>, <b>awful</b>\n😐 very big → <b>huge</b>, <b>enormous</b>\n😐 very tired → <b>exhausted</b>\n\nQaysi biri siz uçun yangi böldi? Izohda yozing 👇"
-      },
-      "status": "published",
-      "created_at": "2026-11-19T15:59:34.153Z",
-      "buttons_message_id": 323,
-      "decided_at": "2026-11-19T16:04:12.073Z",
-      "published_at": "2026-11-20T13:00:37.244Z"
-    },
-    "2026-11-20 09:00 2026-11-20-ig-2": {
-      "date": "2026-11-20",
-      "slot": "09:00 2026-11-20-ig-2",
-      "label": "Juma, 20.11 · 09:00 2026-11-20-ig-2 · 📸 Agent · Instagram @dilshod.ustoz · post",
-      "meta": {
-        "agent_id": "2026-11-20-ig-2",
-        "channel": "ig_ustoz",
-        "format": "post",
-        "rev": 1,
-        "images": [
-          "content/agent-media/2026-11-20-2026-11-20-ig-2.jpg"
-        ],
-        "caption": "If your IELTS exam were today, what would you score?\n\nNot your target. Not the score you hope for. The score you would actually get.\n\nYou can't plan your preparation around a guess. A full mock in the real CD format shows where you stand in Listening, Reading, Writing and Speaking, before you pay about 3 million soums for the real exam.\n\nThis Sunday, 22 November, there is a free Full mock from 09:00 to 18:00. Same screen, same format as exam day. Your results arrive on Monday morning.\n\nYakşanba bepul Full mock'ga @tddmockbot (link in bio) orqali joy band qiling.\n\n#IELTS #CDIELTS #IELTSmock #IELTSUzbekistan",
-        "photos": [
-          "AgACAgIAAxkDAAIBRWr_HOYb0TeBtRH1NZc9pDQzM4lhAAIXI2sbxCH5S0l-OXUkB1izAQADAgADdwADPQQ"
-        ]
-      },
-      "status": "published",
-      "created_at": "2026-11-19T15:59:34.997Z",
-      "buttons_message_id": 326,
-      "decided_at": "2026-11-19T16:04:38.066Z",
-      "published_at": "2026-11-20T04:00:06.109Z"
-    },
-    "2026-11-21 12:00": {
-      "date": "2026-11-21",
-      "slot": "12:00",
-      "label": "Shanba, 21.11 · 12:00 · To‘g‘ri yoki xato? #3",
-      "meta": {
-        "kind": "truefalse",
-        "index": 2
-      },
-      "status": "published",
-      "created_at": "2026-11-20T16:27:36.602Z",
-      "buttons_message_id": 330,
-      "decided_at": "2026-11-20T16:33:45.169Z",
-      "published_at": "2026-11-21T06:59:34.098Z"
-    },
-    "2026-11-21 19:30": {
-      "date": "2026-11-21",
-      "slot": "19:30",
-      "label": "Shanba, 21.11 · 19:30 · Yolg‘iz bo‘ri #21",
-      "meta": {
-        "type": "lonewolf",
-        "index": 21
-      },
-      "status": "published",
-      "created_at": "2026-11-20T16:27:38.292Z",
-      "buttons_message_id": 333,
-      "decided_at": "2026-11-20T16:33:59.020Z",
-      "published_at": "2026-11-21T14:29:17.819Z"
-    },
-    "2026-11-21 18:00": {
-      "date": "2026-11-21",
-      "slot": "18:00",
-      "label": "Shanba, 21.11 · 18:00 · 🟢 Multilevel kanal · Şaxsiy savollarga javob (bazada 406 ta qoldi)",
-      "meta": {
-        "multilevel_index": 8,
-        "post_id": "ml_009",
-        "photo": "AgACAgIAAxkDAAIBT2sAAXT7d5xnRZzQb8Az5ydCZZsJ9AACXChrGyVXAAFIGytAgDvJmMsBAAMCAAN3AAM9BA",
-        "caption": "<b>Şaxsiy savollarga javob</b>\n\nJavob + sabab + misol. Şu formula birinçi qismdagi har qanday savolga işlaydi 🔑\n\n❌ Do you like reading? → <b>Yes.</b>\n✅ <b>Yes, I do.</b> Javob bering\n✅ <b>Sabab</b> ayting: because it helps me relax\n✅ <b>Misol</b> keltiring: right now I'm reading a novel by ...\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
-      },
-      "status": "published",
-      "created_at": "2026-11-20T16:27:39.878Z",
-      "buttons_message_id": 336,
-      "decided_at": "2026-11-20T16:34:15.626Z",
-      "published_at": "2026-11-21T13:00:42.988Z"
-    },
-    "2026-11-21 18:30 2026-11-21-story-2": {
-      "date": "2026-11-21",
-      "slot": "18:30 2026-11-21-story-2",
-      "label": "Shanba, 21.11 · 18:30 2026-11-21-story-2 · 📱 Agent · Instagram story (tayyor fayl sizga keladi) · story",
-      "meta": {
-        "agent_id": "2026-11-21-story-2",
-        "channel": "ig_story",
-        "format": "story",
-        "rev": 1,
-        "images": [
-          "content/agent-media/2026-11-21-2026-11-21-story-2.jpg"
-        ],
-        "caption": "Havola stikeri qöşing: t.me/tddmockbot?start=ig_story, stiker matni \"Joy band qiling\". Joy sonini yozmang.",
-        "photos": [
-          "AgACAgIAAxkDAAIBUmsAAXT9D2c4i5_wTj5Jou5T6CyE0wACXShrGyVXAAFIPYYYPkj2nKoBAAMCAAN3AAM9BA"
-        ]
-      },
-      "status": "published",
-      "created_at": "2026-11-20T16:27:42.116Z",
-      "buttons_message_id": 339,
-      "decided_at": "2026-11-20T16:35:02.478Z",
-      "published_at": "2026-11-21T13:30:05.366Z"
-    },
     "2026-11-22 12:00": {
       "date": "2026-11-22",
       "slot": "12:00",
@@ -1268,6 +1052,94 @@
       "created_at": "2026-12-02T16:09:02.815Z",
       "buttons_message_id": 552,
       "decided_at": "2026-12-02T16:13:08.918Z"
+    },
+    "2026-12-09 09:00 2026-12-09-ig-reel-1": {
+      "date": "2026-12-09",
+      "slot": "09:00 2026-12-09-ig-reel-1",
+      "label": "Chorshanba, 09.12 · 09:00 2026-12-09-ig-reel-1 · 📸 Agent · Instagram @dilshod.ustoz · reels",
+      "meta": {
+        "agent_id": "2026-12-09-ig-reel-1",
+        "channel": "ig_ustoz",
+        "format": "reels",
+        "rev": 1,
+        "images": [],
+        "video": "",
+        "script": "Imlo Writing'da muhim emas deysizmi?\nKöp öquvçi şunday öylaydi: examiner fikrga qaraydi, imloga emas.\nYöq.\nSpelling Lexical Resource'ning bir qismi.\nPlatformamdagi mockda Writing yozganlarning deyarli 10 tadan 9 tasida kamida bitta imlo xatosi bor edi.\nMasalan, \"enviroment\" emas, \"environment\".\n\"beleive\" emas, \"believe\".\nListening va Reading'da esa bundan ham qattiq: bitta harf xato bölsa, javob notöğri.\nSiz qaysi sözni doim xato yozasiz? Izohda yozing.",
+        "camera": true,
+        "hook": "Imlo Writing'da muhim emas deysizmi?",
+        "segments": [],
+        "caption": "Spelling doesn't matter in Writing? It does.\n\nSpelling is part of Lexical Resource. In my mock, almost 9 in 10 people who wrote the Writing section had at least one spelling mistake. In Listening and Reading it's even stricter: one wrong letter and the answer is marked wrong.\n\nWhich word do you always misspell? Tell me in the comments.\n\nMultilevel'ga tayyorlanyapsizmi? Telegram: @dilshod_multilevel\n\n#IELTS #IELTSWriting #spelling #ingliztili",
+        "voice_prompt_id": 562
+      },
+      "status": "pending",
+      "created_at": "2026-12-06T11:04:04.637Z",
+      "buttons_message_id": 563
+    },
+    "2026-12-10 09:00 2026-12-10-ig-reel-1": {
+      "date": "2026-12-10",
+      "slot": "09:00 2026-12-10-ig-reel-1",
+      "label": "Payshanba, 10.12 · 09:00 2026-12-10-ig-reel-1 · 📸 Agent · Instagram @dilshod.ustoz · reels",
+      "meta": {
+        "agent_id": "2026-12-10-ig-reel-1",
+        "channel": "ig_ustoz",
+        "format": "reels",
+        "rev": 1,
+        "images": [],
+        "video": "",
+        "script": "4 kişidan 3 tasi şu xatoni qiladi.\nMockimda Writing yozganlarning taxminan törtdan uçida artikl yoki köplik xatosi bor.\nMana haqiqiy misollar.\n\"may be useful tool\". Töğrisi: \"may be a useful tool\".\n\"their homeworks\". Töğrisi: \"their homework\". Homework sanalmaydi, -s olmaydi.\n\"the average number of hour\". Töğrisi: \"number of hours\".\nQoida oddiy: sanaladigan birlik ot oldida a yoki an turadi.\n\"number of\" dan keyin ot köplikda keladi.\nOxirgi essay'ingizni oçing. Şulardan bittasini topdingizmi?",
+        "camera": true,
+        "hook": "4 kişidan 3 tasi şu xatoni qiladi.",
+        "segments": [],
+        "caption": "About 3 in 4 people who wrote Writing in my mock made an article or plural mistake.\n\n\"may be useful tool\" → \"may be a useful tool\"\n\"their homeworks\" → \"their homework\"\n\"the average number of hour\" → \"the average number of hours\"\n\nA singular countable noun needs a or an. Homework is uncountable. After \"number of\", use a plural noun.\n\nOpen your last essay. Did you find one?\n\n#IELTS #IELTSWriting #grammar #ingliztili",
+        "voice_prompt_id": 566
+      },
+      "status": "pending",
+      "created_at": "2026-12-06T11:04:05.349Z",
+      "buttons_message_id": 567
+    },
+    "2026-12-11 09:00 2026-12-11-ig-reel-1": {
+      "date": "2026-12-11",
+      "slot": "09:00 2026-12-11-ig-reel-1",
+      "label": "Juma, 11.12 · 09:00 2026-12-11-ig-reel-1 · 📸 Agent · Instagram @dilshod.ustoz · reels",
+      "meta": {
+        "agent_id": "2026-12-11-ig-reel-1",
+        "channel": "ig_ustoz",
+        "format": "reels",
+        "rev": 1,
+        "images": [],
+        "video": "",
+        "script": "Writing'ni böş qoldirmang.\nYaqindagi mockda tugatganlarning taxminan 10 tadan 6 tasi Writing'ga umuman yozmadi.\nTuşunaman: vaqt kam, qörqinçli, \"baribir yaxşi çiqmaydi\" deysiz.\nLekin Writing overall band'ning törtdan biri.\nBöş qolsa, qolgan uç bölim qançalik yaxşi bölmasin, umumiy ball tuşadi.\nYarim essay ham böş varaqdan yaxşi.\nŞu yakşanba, 13-dekabr, bepul Full mock bor.\nBu safar törttala bölimni ham yozing.\nJoyni botda band qiling, havola caption'da.",
+        "camera": true,
+        "hook": "Writing'ni böş qoldirmang.",
+        "segments": [],
+        "caption": "Don't leave Writing blank.\n\nIn my last mock, about 6 in 10 people who finished didn't write anything in the Writing section. Writing is a quarter of your overall band. Even half an essay is better than an empty page.\n\nYakşanba, 13-dekabr: bepul Full mock, haqiqiy CD formatda. Bu safar törttala bölimni ham yozing. 3 mln sömlik imtihondan oldin sinab köring.\nJoy band qiling: t.me/tddmockbot?start=ig_reels_writing\n\n#IELTS #IELTSWriting #IELTSmock #ingliztili",
+        "voice_prompt_id": 570
+      },
+      "status": "pending",
+      "created_at": "2026-12-06T11:04:06.033Z",
+      "buttons_message_id": 571
+    },
+    "2026-12-13 09:00 2026-12-13-ig-reel-1": {
+      "date": "2026-12-13",
+      "slot": "09:00 2026-12-13-ig-reel-1",
+      "label": "Yakshanba, 13.12 · 09:00 2026-12-13-ig-reel-1 · 📸 Agent · Instagram @dilshod.ustoz · reels",
+      "meta": {
+        "agent_id": "2026-12-13-ig-reel-1",
+        "channel": "ig_ustoz",
+        "format": "reels",
+        "rev": 1,
+        "images": [],
+        "video": "",
+        "script": "Task 1 da overview qayerga yoziladi?\nJavob oddiy.\nOverview kirişdan keyin keladi: ikkinçi abzas yoki kirişning oxiri.\nIkki gap yetadi.\nUnda raqam yöq. Faqat eng katta trend va eng katta farq.\nMasalan: \"Overall, car use rose steadily, while bus use fell.\"\nOverview bölmasa, Task Achievement'da 5 dan yuqori ball oliş qiyin.\nRaqamlar keyingi abzaslarga qoladi.\nOxirgi Task 1 ingizni oçing: overview bormi?",
+        "camera": true,
+        "hook": "Task 1 da overview qayerga yoziladi?",
+        "segments": [],
+        "caption": "Where does the overview go in Task 1?\n\nRight after the introduction: as your second paragraph or the end of the introduction. Two sentences, no numbers, just the main trend and the biggest difference.\n\n\"Overall, car use rose steadily, while bus use fell.\"\n\nWithout a clear overview, it's hard to get above 5 for Task Achievement. Keep the numbers for the body paragraphs.\n\nCheck your last Task 1. Is there an overview?\n\n#IELTS #IELTSWriting #WritingTask1 #ingliztili",
+        "voice_prompt_id": 574
+      },
+      "status": "pending",
+      "created_at": "2026-12-06T11:04:06.746Z",
+      "buttons_message_id": 575
     }
   },
   "imported": [
@@ -1542,5 +1414,9 @@
   ],
   "multilevel": {
     "next": 20
+  },
+  "ask": {
+    "message_id": 576,
+    "sent_at": "2026-12-06T11:04:07.108Z"
   }
 }
