@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953122,
+  "last_update_id": 111953123,
   "drafts": {
     "2026-11-22 12:00": {
       "date": "2026-11-22",
@@ -1182,10 +1182,11 @@
         "caption": "IELTS essay'ga sarlavha kerak emas. Lekin mockimdagi Writing javoblarida buni hali ham uçrataman: essay tepasida \"Rural People Moving to Cities\" kabi qator turadi.\n\nExaminer sarlavhaga ball bermaydi, faqat vaqtingiz ketadi. Task 2 töğridan-töğri introduction bilan boşlanadi: savolni öz sözlaringiz bilan qayta aytasiz va fikringizni yozasiz.\n\nMasalan: \"More and more people are leaving the countryside for big cities. In my opinion, this trend brings more problems than benefits.\"\n\nBugun mock yozayotgan bölsangiz, birinçi qatorga bir qarab qöying.",
         "photos": []
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-06T11:07:33.314Z",
       "buttons_message_id": 590,
-      "decided_at": "2026-12-06T11:49:53.252Z"
+      "decided_at": "2026-12-06T11:49:53.252Z",
+      "published_at": "2026-12-06T11:49:55.168Z"
     },
     "2026-12-06 21:31 12-06-tgn-b": {
       "date": "2026-12-06",
@@ -1200,9 +1201,10 @@
         "caption": "Can I use contractions like it's and don't in IELTS Writing? I get this question a lot.\n\nIn Speaking, yes, please do. \"It's\", \"I don't\" and \"I've never\" sound natural. Saying \"I do not think so\" every time makes you sound stiff.\n\nIn Writing, I would avoid them. Both tasks are formal, so write \"it is\", \"do not\", \"cannot\". In my mock answers I still see sentences like \"overall, it's clear that...\". It should be \"Overall, it is clear that...\", with a capital O as well.\n\nOpen your last essay and look for it's, don't or can't. Change every one you find.",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-06T11:07:33.857Z",
-      "buttons_message_id": 593
+      "buttons_message_id": 593,
+      "decided_at": "2026-12-06T11:49:55.677Z"
     }
   },
   "imported": [
