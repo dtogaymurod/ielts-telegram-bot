@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953121,
+  "last_update_id": 111953122,
   "drafts": {
     "2026-11-22 12:00": {
       "date": "2026-11-22",
@@ -1182,9 +1182,10 @@
         "caption": "IELTS essay'ga sarlavha kerak emas. Lekin mockimdagi Writing javoblarida buni hali ham uçrataman: essay tepasida \"Rural People Moving to Cities\" kabi qator turadi.\n\nExaminer sarlavhaga ball bermaydi, faqat vaqtingiz ketadi. Task 2 töğridan-töğri introduction bilan boşlanadi: savolni öz sözlaringiz bilan qayta aytasiz va fikringizni yozasiz.\n\nMasalan: \"More and more people are leaving the countryside for big cities. In my opinion, this trend brings more problems than benefits.\"\n\nBugun mock yozayotgan bölsangiz, birinçi qatorga bir qarab qöying.",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-06T11:07:33.314Z",
-      "buttons_message_id": 590
+      "buttons_message_id": 590,
+      "decided_at": "2026-12-06T11:49:53.252Z"
     },
     "2026-12-06 21:31 12-06-tgn-b": {
       "date": "2026-12-06",
