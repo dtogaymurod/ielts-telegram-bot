@@ -1164,10 +1164,11 @@
         "photo": "AgACAgIAAxkDAAICSmsVQfQCWN_pr6K03JzT_BVz2ypNAAJFJmsbOhWxSND0rsyvodHnAQADAgADdwADPQQ",
         "caption": "<b>a, an yoki the?</b>\n\nArtikl kiçik söz, lekin xatda va essedagi xatolarning katta qismi şu yerda 😅\n\n1. <b>a / an</b>: birinçi marta tilga olinganda: I saw <b>a</b> dog.\n2. <b>the</b>: ikkalamiz biladigan narsa: <b>The</b> dog was big.\n⚠️ <b>an</b> unli tovuşdan oldin: <b>an</b> hour, <b>an</b> apple\n❌ Umumiy gapda artikl yöq: I like <b>music</b>.\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-06T11:07:32.768Z",
       "buttons_message_id": 587,
-      "decided_at": "2026-12-06T11:49:50.974Z"
+      "decided_at": "2026-12-06T11:49:50.974Z",
+      "published_at": "2026-12-06T13:00:36.225Z"
     },
     "2026-12-06 07:54 12-06-tgn-a": {
       "date": "2026-12-06",
@@ -1478,7 +1479,7 @@
     }
   ],
   "multilevel": {
-    "next": 20
+    "next": 21
   },
   "ask": {
     "message_id": 576,
