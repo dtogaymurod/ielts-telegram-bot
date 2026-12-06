@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953126,
+  "last_update_id": 111953127,
   "drafts": {
     "2026-11-22 12:00": {
       "date": "2026-11-22",
@@ -1260,9 +1260,10 @@
         "caption": "Oxirgi mockimda Writing yozganlarning deyarli 10 tadan 9 tasida kamida bitta imlo xatosi çiqdi.\n\nMenimça, köpinça söz bilmaganidan emas, şoşilganidan. Yozib tugatgunça vaqt ham tugaydi, qayta öqişga fursat qolmaydi.\n\nBitta odat: Writing tugaşiga 3 daqiqa qolganda yozişni töxtating va faqat imloni tekşiring. Grammatika ham, mazmun ham emas, faqat sözlar. Ayniqsa uzun sözlar: \"environment\", \"government\", \"necessary\".\n\nSpelling Lexical Resource bahosiga kiradi. 3 daqiqa bunga arziydi.",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-06T16:02:01.162Z",
-      "buttons_message_id": 606
+      "buttons_message_id": 606,
+      "decided_at": "2026-12-06T16:04:49.684Z"
     },
     "2026-12-07 21:24 wp-1-odat": {
       "date": "2026-12-07",
