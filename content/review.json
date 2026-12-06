@@ -1202,10 +1202,11 @@
         "caption": "Can I use contractions like it's and don't in IELTS Writing? I get this question a lot.\n\nIn Speaking, yes, please do. \"It's\", \"I don't\" and \"I've never\" sound natural. Saying \"I do not think so\" every time makes you sound stiff.\n\nIn Writing, I would avoid them. Both tasks are formal, so write \"it is\", \"do not\", \"cannot\". In my mock answers I still see sentences like \"overall, it's clear that...\". It should be \"Overall, it is clear that...\", with a capital O as well.\n\nOpen your last essay and look for it's, don't or can't. Change every one you find.",
         "photos": []
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-06T11:07:33.857Z",
       "buttons_message_id": 593,
-      "decided_at": "2026-12-06T11:49:55.677Z"
+      "decided_at": "2026-12-06T11:49:55.677Z",
+      "published_at": "2026-12-06T16:31:44.436Z"
     },
     "2026-12-07 12:00": {
       "date": "2026-12-07",
