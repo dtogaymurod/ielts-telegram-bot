@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953134,
+  "last_update_id": 111953135,
   "drafts": {
     "2026-11-23 12:00": {
       "date": "2026-11-23",
@@ -1366,9 +1366,10 @@
         "caption": "Read this and find the main verb: \"Another reason why they should stop using it because it is expensive.\"\n\nThere isn't one. \"Because\" can't do that job, so the sentence never really finishes. I see this one in my mock Writing answers again and again.\n\nThe fix is short: \"Another reason is that it is expensive.\" If you want to keep \"why\", say \"Another reason why they should stop using it is that it is expensive.\"\n\nAfter \"the reason\" or \"another reason\", go for \"is that\". Check your last body paragraph for this.",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-07T16:02:18.600Z",
-      "buttons_message_id": 635
+      "buttons_message_id": 635,
+      "decided_at": "2026-12-07T16:04:45.484Z"
     }
   },
   "imported": [
