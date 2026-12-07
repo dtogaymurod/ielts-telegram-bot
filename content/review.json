@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953131,
+  "last_update_id": 111953132,
   "drafts": {
     "2026-11-23 12:00": {
       "date": "2026-11-23",
@@ -1312,9 +1312,10 @@
         "caption": "\"Colour\" yoki \"color\"? IELTS'da ikkalasi ham töğri. Buni menga juda köp söraşadi.\n\nImtihon sizdan British yoki American spelling'dan birini talab qilmaydi. \"Organise\" ham, \"organize\" ham, \"centre\" ham, \"center\" ham qabul qilinadi.\n\nFaqat bitta şart: bir essay içida aralaştirmang. Birinçi abzasda \"colour\", uçinçisida \"color\" bölsa, bu endi tanlov emas, beparvolikka öxşab qoladi.\n\nSiz qaysi birida yozasiz?",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-07T16:02:16.185Z",
-      "buttons_message_id": 626
+      "buttons_message_id": 626,
+      "decided_at": "2026-12-07T16:04:10.079Z"
     },
     "2026-12-08 14:30 2026-12-08-tgml-1": {
       "date": "2026-12-08",
