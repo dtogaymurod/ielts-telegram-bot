@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953136,
+  "last_update_id": 111953137,
   "drafts": {
     "2026-11-24 12:00": {
       "date": "2026-11-24",
@@ -1342,9 +1342,10 @@
         "photo": "AgACAgIAAxkDAAIChWsYKdrLhJZd_J3KOxpQrZ_Uk9bgAAKPKGsbYrPASCxPC9BTCzT8AQADAgADdwADPQQ",
         "caption": "<b>2 daqiqa gapira olmayapsizmi?</b>\n\nHar bir savolga şu 4 savol bilan javob bersangiz, 2 daqiqa tez ötib ketadi ⏱\n\n1. <b>Nima?</b> Mavzuni ayting\n2. <b>Qaçon va qayerda?</b> Vaziyatni tasvirlang\n3. <b>Nima böldi?</b> Voqeani gapirib bering\n4. <b>Nima his qildingiz?</b> Fikr va hisni ayting\n\nQaysi biri siz uçun yangi böldi? Izohda yozing 👇"
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-08T16:01:31.030Z",
-      "buttons_message_id": 646
+      "buttons_message_id": 646,
+      "decided_at": "2026-12-08T16:02:45.311Z"
     },
     "2026-12-09 07:38 12-09-tgn-a": {
       "date": "2026-12-09",
