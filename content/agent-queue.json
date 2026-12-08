@@ -394,10 +394,10 @@
       "format": "reels",
       "camera": true,
       "hook": "Writing'ni böş qoldirmang.",
-      "script": "Writing'ni böş qoldirmang.\nYaqindagi mockda tugatganlarning taxminan 10 tadan 6 tasi Writing'ga umuman yozmadi.\nTuşunaman: vaqt kam, qörqinçli, \"baribir yaxşi çiqmaydi\" deysiz.\nLekin Writing overall band'ning törtdan biri.\nBöş qolsa, qolgan uç bölim qançalik yaxşi bölmasin, umumiy ball tuşadi.\nYarim essay ham böş varaqdan yaxşi.\nŞu yakşanba, 13-dekabr, bepul Full mock bor.\nBu safar törttala bölimni ham yozing.\nJoyni botda band qiling, havola caption'da.",
-      "caption": "Don't leave Writing blank.\n\nIn my last mock, about 6 in 10 people who finished didn't write anything in the Writing section. Writing is a quarter of your overall band. Even half an essay is better than an empty page.\n\nYakşanba, 13-dekabr: bepul Full mock, haqiqiy CD formatda. Bu safar törttala bölimni ham yozing. 3 mln sömlik imtihondan oldin sinab köring.\nJoy band qiling: t.me/tddmockbot?start=ig_reels_writing\n\n#IELTS #IELTSWriting #IELTSmock #ingliztili",
+      "script": "Writing'ni böş qoldirmang.\nYaqindagi mockda tugatganlarning taxminan 10 tadan 6 tasi Writing'ga umuman yozmadi.\nTuşunaman: vaqt kam, qörqinçli, \"baribir yaxşi çiqmaydi\" deysiz.\nLekin Writing overall band'ning törtdan biri.\nBöş qolsa, qolgan uç bölim qançalik yaxşi bölmasin, umumiy ball tuşadi.\nYarim essay ham böş varaqdan yaxşi.\nŞu yakşanba, 13-dekabr, bepul Full mock bor.\nBu safar törttala bölimni ham yozing.\nJoyni saytda, kabinetingizdan band qiling: ielts.dilshodustoz.uz, havola profilda.",
+      "caption": "Don't leave Writing blank.\n\nIn my last mock, about 6 in 10 people who finished didn't write anything in the Writing section. Writing is a quarter of your overall band. Even half an essay is better than an empty page.\n\nYakşanba, 13-dekabr: bepul Full mock, haqiqiy CD formatda. Bu safar törttala bölimni ham yozing. 3 mln sömlik imtihondan oldin sinab köring.\nJoyni kabinetdan band qiling: ielts.dilshodustoz.uz (havola profilda)\n\n#IELTS #IELTSWriting #IELTSmock #ingliztili",
       "images": [],
-      "rev": 1
+      "rev": 2
     },
     {
       "id": "2026-12-13-ig-reel-1",
@@ -491,6 +491,36 @@
       "caption": "Multilevel essay'da fikrlar bir-biriga ulanmasa, matn quruq röyxatga öxşab qoladi. Mana 4 ta vaziyat va har biriga bitta boğlovçi:\n\nFikr qöşiş: <i>In addition, online lessons save travel time.</i>\nQarşi fikr: <i>However, not every student has a stable internet connection.</i>\nMisol: <i>For instance, many students in villages still have slow internet.</i>\nXulosa: <i>To sum up, online lessons are useful, but they cannot fully replace classes.</i>\n\nBittasini bir essay'da ikki martadan köp işlatmang, takror darrov körinadi.\n\nMultilevel'ga tayyorlanayotgan dösingizga yuboring.",
       "images": [],
       "rev": 1
+    },
+    {
+      "id": "2026-12-08-site-en",
+      "date": "2026-12-08",
+      "time": "17:20",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "Bir yangilik, ayniqsa oldin botda yozilganlar uçun.\n\nMocklar endi saytda: ielts.dilshodustoz.uz\n\nQayta röyxatdan ötmaysiz. Saytda \"Telegram orqali kiriş\"ni bosasiz, botda START, keyin brauzerga qaytasiz va kabinet özi oçiladi. Yoki botdagi 👤 Kabinet tugmasi.\n\nKabinetda nima bor:\n– har hafta bitta bepul mock: Listening, Reading, Writing. Haftaning xohlagan kuni işlaysiz\n– yakşanba bepul Mock kuni. Yoziliş endi faqat kabinetdan, botdan emas\n– oldin işlagan mocklaringiz natijalari ham şu yerda\n\nBu haftaning bepul mocki allaqaçon oçiq. Kirib köring, tuşunarsiz joyi bölsa şu yerga yozing.",
+      "button": {
+        "text": "👤 Kabinetni oçiş",
+        "url": "https://ielts.dilshodustoz.uz/"
+      },
+      "images": [],
+      "rev": 1,
+      "approved_in": "thread Promote mocks via site and cabinet, 2026-12-08 17:04"
+    },
+    {
+      "id": "2026-12-08-site-ml",
+      "date": "2026-12-08",
+      "time": "17:20",
+      "channel": "tg_multilevel",
+      "format": "tg_post",
+      "caption": "Multilevel mocklar endi saytda: cefr.dilshodustoz.uz\nMultilevel mocks are now on our website.\n\nQayta röyxatdan ötiş şart emas: \"Telegram orqali kiriş\" → @tddcefrbot → START, kabinet özi oçiladi.\n\nKabinetda:\n🆓 har hafta bitta bepul mock (Listening, Reading, Writing), istalgan kuni\n📅 bepul Mock kunlariga yoziliş faqat kabinetdan\n📊 oldingi natijalaringiz\n\nOne free mock every week, any day you like. Your past results are in your cabinet too.",
+      "button": {
+        "text": "👤 Kabinetni oçiş",
+        "url": "https://cefr.dilshodustoz.uz/"
+      },
+      "images": [],
+      "rev": 1,
+      "approved_in": "thread Promote mocks via site and cabinet, 2026-12-08 17:04"
     }
   ]
 }
