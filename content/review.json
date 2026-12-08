@@ -1318,6 +1318,66 @@
       "created_at": "2026-12-07T16:02:18.600Z",
       "buttons_message_id": 635,
       "decided_at": "2026-12-07T16:04:45.484Z"
+    },
+    "2026-12-09 12:00": {
+      "date": "2026-12-09",
+      "slot": "12:00",
+      "label": "Chorshanba, 09.12 · 12:00 · TikTok vs IELTS #3",
+      "meta": {
+        "kind": "slang",
+        "index": 2
+      },
+      "status": "pending",
+      "created_at": "2026-12-08T16:01:29.906Z",
+      "buttons_message_id": 643
+    },
+    "2026-12-09 18:00": {
+      "date": "2026-12-09",
+      "slot": "18:00",
+      "label": "Chorshanba, 09.12 · 18:00 · 🟢 Multilevel kanal · 2 daqiqa gapira olmayapsizmi? (bazada 391 ta qoldi)",
+      "meta": {
+        "multilevel_index": 23,
+        "post_id": "ml_024",
+        "photo": "AgACAgIAAxkDAAIChWsYKdrLhJZd_J3KOxpQrZ_Uk9bgAAKPKGsbYrPASCxPC9BTCzT8AQADAgADdwADPQQ",
+        "caption": "<b>2 daqiqa gapira olmayapsizmi?</b>\n\nHar bir savolga şu 4 savol bilan javob bersangiz, 2 daqiqa tez ötib ketadi ⏱\n\n1. <b>Nima?</b> Mavzuni ayting\n2. <b>Qaçon va qayerda?</b> Vaziyatni tasvirlang\n3. <b>Nima böldi?</b> Voqeani gapirib bering\n4. <b>Nima his qildingiz?</b> Fikr va hisni ayting\n\nQaysi biri siz uçun yangi böldi? Izohda yozing 👇"
+      },
+      "status": "pending",
+      "created_at": "2026-12-08T16:01:31.030Z",
+      "buttons_message_id": 646
+    },
+    "2026-12-09 07:38 12-09-tgn-a": {
+      "date": "2026-12-09",
+      "slot": "07:38 12-09-tgn-a",
+      "label": "Chorshanba, 09.12 · 07:38 12-09-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-09-tgn-a",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Is it OK to ask the examiner to repeat the question in Speaking? Yes, and you should, if you didn't catch it.\n\n\"Sorry, could you repeat the question, please?\" is a normal thing to say, and once or twice won't hurt your score. In Part 1 the examiner can repeat the question but won't explain it. In Part 3 they can put it in other words, and you can also ask what a word means.\n\nWhat really hurts is guessing. If you miss the question and talk about something else, your answer goes off topic.\n\nSo ask. Just not after every single question.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-08T16:01:31.602Z",
+      "buttons_message_id": 649
+    },
+    "2026-12-09 21:58 12-09-tgn-b": {
+      "date": "2026-12-09",
+      "slot": "21:58 12-09-tgn-b",
+      "label": "Chorshanba, 09.12 · 21:58 12-09-tgn-b · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-09-tgn-b",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Ingliz tilida \"bor\" deyiş uçun \"have\" emas, \"there is / there are\" kerak. Buni hamma biladi, lekin oldiga modal fe'l qöşilganda qöl baribir \"have\" ga ketadi.\n\nMockimdagi essay'lardan bir gap: \"there may have enough opportunities\". Töğrisi: \"there may be enough opportunities\".\n\nQoida bitta: there + be. Oldiga may, can, will yoki should kelsa ham, \"be\" özgarmaydi: there will be, there can be, there should be. Perfect zamonda: there has been, there have been.\n\nEssay'ingizdan \"there\" ni qidirib köring. Keyingi söz nima ekan?",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-08T16:01:32.366Z",
+      "buttons_message_id": 652
     }
   },
   "imported": [
