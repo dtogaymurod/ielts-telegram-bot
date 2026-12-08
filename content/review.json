@@ -1238,10 +1238,11 @@
         "photo": "AgACAgIAAxkDAAICbmsW2Ie9-TrQ-9OnRVPZqIr_KQ_zAALbJWsbV1u5SKhDlVmC0-vMAQADAgADdwADPQQ",
         "caption": "<b>Rasmiy xatni tugatiş</b>\n\nBoşlaniş va tugatiş bir-biriga mos bölişi kerak: Dear Sir → Yours faithfully ✍️\n\n✅ <b>I look forward to hearing from you.</b>\n✅ <b>Yours faithfully,</b> (Dear Sir or Madam bilan boşlansa)\n✅ <b>Yours sincerely,</b> (ism bilan boşlansa)\n❌ <b>Love</b>, <b>See you soon</b> faqat norasmiy xatda\n\nIzohlarda öz misolingizni yozing, tekşirib beraman 👇"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-07T16:02:15.398Z",
       "buttons_message_id": 623,
-      "decided_at": "2026-12-07T16:03:47.808Z"
+      "decided_at": "2026-12-07T16:03:47.808Z",
+      "published_at": "2026-12-08T13:00:08.581Z"
     },
     "2026-12-08 13:22 12-08-tgn-a": {
       "date": "2026-12-08",
@@ -1583,7 +1584,7 @@
     }
   ],
   "multilevel": {
-    "next": 22
+    "next": 23
   },
   "ask": {
     "message_id": 576,
