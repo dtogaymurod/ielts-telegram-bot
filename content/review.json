@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953138,
+  "last_update_id": 111953139,
   "drafts": {
     "2026-11-24 12:00": {
       "date": "2026-11-24",
@@ -1378,9 +1378,10 @@
         "caption": "Ingliz tilida \"bor\" deyiş uçun \"have\" emas, \"there is / there are\" kerak. Buni hamma biladi, lekin oldiga modal fe'l qöşilganda qöl baribir \"have\" ga ketadi.\n\nMockimdagi essay'lardan bir gap: \"there may have enough opportunities\". Töğrisi: \"there may be enough opportunities\".\n\nQoida bitta: there + be. Oldiga may, can, will yoki should kelsa ham, \"be\" özgarmaydi: there will be, there can be, there should be. Perfect zamonda: there has been, there have been.\n\nEssay'ingizdan \"there\" ni qidirib köring. Keyingi söz nima ekan?",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-08T16:01:32.366Z",
-      "buttons_message_id": 652
+      "buttons_message_id": 652,
+      "decided_at": "2026-12-08T16:03:02.017Z"
     }
   },
   "imported": [
