@@ -1294,10 +1294,11 @@
         "caption": "In Listening and Reading there are no half marks for spelling. Write <i>accomodation</i> or <i>goverment</i>, and the answer is wrong, even if you understood the recording perfectly.\n\nOn the computer test there is no spell-check to catch it for you. Nothing turns red.\n\nOne habit: keep the last 2 minutes of Listening and Reading for spelling only. Go through every gap answer and look at double letters first: <i>accommodation</i>, <i>necessary</i>, <i>address</i>.\n\nWhich word do you always get wrong? Write it below.",
         "photos": []
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-07T16:02:17.709Z",
       "buttons_message_id": 632,
-      "decided_at": "2026-12-07T16:04:39.337Z"
+      "decided_at": "2026-12-07T16:04:39.337Z",
+      "published_at": "2026-12-08T10:00:23.552Z"
     },
     "2026-12-08 21:43 12-08-tgn-b": {
       "date": "2026-12-08",
