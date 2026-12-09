@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953141,
+  "last_update_id": 111953142,
   "drafts": {
     "2026-11-25 12:00": {
       "date": "2026-11-25",
@@ -1318,9 +1318,10 @@
         "photo": "AgACAgIAAxkDAAIClmsZe20D1Mle0qZ0SNhFp6CV8lOKAALjJGsbYrPISDVmcDsBNl9pAQADAgADdwADPQQ",
         "caption": "<b>Boğlovçilar: sabab</b>\n\nBoğlovçilarni almaştirib işlatiş essedagi ballni sezilarli kötaradi 📈\n\n🔗 <b>because</b> + gap: because it is cheap\n🔗 <b>because of</b> + ot: because of the price\n🔗 <b>since</b> / <b>as</b> + gap (rasmiyroq)\n🔗 <b>That's why</b> ... (şuning uçun ...)\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-09T16:01:50.300Z",
-      "buttons_message_id": 663
+      "buttons_message_id": 663,
+      "decided_at": "2026-12-09T16:34:37.928Z"
     },
     "2026-12-10 13:46 12-10-tgn-a": {
       "date": "2026-12-10",
