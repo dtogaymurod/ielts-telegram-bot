@@ -1254,10 +1254,11 @@
         "caption": "Is it OK to ask the examiner to repeat the question in Speaking? Yes, and you should, if you didn't catch it.\n\n\"Sorry, could you repeat the question, please?\" is a normal thing to say, and once or twice won't hurt your score. In Part 1 the examiner can repeat the question but won't explain it. In Part 3 they can put it in other words, and you can also ask what a word means.\n\nWhat really hurts is guessing. If you miss the question and talk about something else, your answer goes off topic.\n\nSo ask. Just not after every single question.",
         "photos": []
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-08T16:01:31.602Z",
       "buttons_message_id": 649,
-      "decided_at": "2026-12-08T16:02:53.081Z"
+      "decided_at": "2026-12-08T16:02:53.081Z",
+      "published_at": "2026-12-09T02:38:20.729Z"
     },
     "2026-12-09 21:58 12-09-tgn-b": {
       "date": "2026-12-09",
