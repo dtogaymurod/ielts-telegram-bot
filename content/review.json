@@ -1282,6 +1282,164 @@
       "created_at": "2026-12-08T16:01:32.366Z",
       "buttons_message_id": 652,
       "decided_at": "2026-12-08T16:03:02.017Z"
+    },
+    "2026-12-10 12:00": {
+      "date": "2026-12-10",
+      "slot": "12:00",
+      "label": "Payshanba, 10.12 · 12:00 · Make, do yoki take? #3",
+      "meta": {
+        "kind": "collocation",
+        "index": 2
+      },
+      "status": "pending",
+      "created_at": "2026-12-09T16:01:47.777Z",
+      "buttons_message_id": 657
+    },
+    "2026-12-10 17:00": {
+      "date": "2026-12-10",
+      "slot": "17:00",
+      "label": "Payshanba, 10.12 · 17:00 · 🎥 Dumaloq video (navbatda 31 ta)",
+      "meta": {
+        "video_id": "d-1pMS8IuP1IXxuqaDJRzCRRfOp3rCzY9VA"
+      },
+      "status": "pending",
+      "created_at": "2026-12-09T16:01:48.525Z",
+      "buttons_message_id": 660
+    },
+    "2026-12-10 18:00": {
+      "date": "2026-12-10",
+      "slot": "18:00",
+      "label": "Payshanba, 10.12 · 18:00 · 🟢 Multilevel kanal · Boğlovçilar: sabab (bazada 390 ta qoldi)",
+      "meta": {
+        "multilevel_index": 24,
+        "post_id": "ml_025",
+        "photo": "AgACAgIAAxkDAAIClmsZe20D1Mle0qZ0SNhFp6CV8lOKAALjJGsbYrPISDVmcDsBNl9pAQADAgADdwADPQQ",
+        "caption": "<b>Boğlovçilar: sabab</b>\n\nBoğlovçilarni almaştirib işlatiş essedagi ballni sezilarli kötaradi 📈\n\n🔗 <b>because</b> + gap: because it is cheap\n🔗 <b>because of</b> + ot: because of the price\n🔗 <b>since</b> / <b>as</b> + gap (rasmiyroq)\n🔗 <b>That's why</b> ... (şuning uçun ...)\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
+      },
+      "status": "pending",
+      "created_at": "2026-12-09T16:01:50.300Z",
+      "buttons_message_id": 663
+    },
+    "2026-12-10 13:46 12-10-tgn-a": {
+      "date": "2026-12-10",
+      "slot": "13:46 12-10-tgn-a",
+      "label": "Payshanba, 10.12 · 13:46 12-10-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-10-tgn-a",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Mockimda Writing yozganlarning taxminan 10 tadan 3 tasida ega bilan fe'l mos kelmagan. Task 1 dan bir misol:\n\n\"the population in the countryside are decreasing\" → \"the population in the countryside is decreasing\"\n\n\"Population\" bitta söz va birlikda turadi, içida millionlab odam bölsa ham. Şuning uçun fe'l ham birlikda: is, was, has. \"Farming\" ham şunday: \"Farming are very important\" emas, \"Farming is very important\".\n\nTekşiriş usuli oddiy: fe'lni toping va söreng, kim yoki nima? \"The countryside\" emas, \"the population\". Keyingi Task 1 ingizda sinab köring.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-09T16:01:50.934Z",
+      "buttons_message_id": 666
+    },
+    "2026-12-10 14:30 2026-12-10-tgml-2": {
+      "date": "2026-12-10",
+      "slot": "14:30 2026-12-10-tgml-2",
+      "label": "Payshanba, 10.12 · 14:30 2026-12-10-tgml-2 · 🤖 Agent · @dilshod_multilevel · tg_post",
+      "meta": {
+        "agent_id": "2026-12-10-tgml-2",
+        "channel": "tg_multilevel",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Mocklarimdagi Multilevel xatlarining taxminan 4 tadan 3 tasida rasmiy xat notöğri boşlangan yoki tugagan. Mocklardan misollar:\n\n<i>Dear sir!</i> → <i>Dear Sir or Madam,</i>\n<i>Your sincerely</i> → <i>Yours sincerely,</i>\n<i>Thanks before.</i> → <i>Thank you in advance.</i>\n\nUndov belgisi emas, vergul. \"Your\" emas, \"Yours\". \"Thanks before\" esa inglizçada yöq ibora, \"oldindan rahmat\"ning söz-ma-söz tarjimasi.\n\nYakunni boşlaniş belgilaydi. Ismini bilsangiz (<i>Dear Mr Brown,</i>), <i>Yours sincerely,</i> bilan tugating. Bilmasangiz (<i>Dear Sir or Madam,</i>), <i>Yours faithfully,</i> bilan.\n\nXatni tugatgaç, birinçi va oxirgi qatorni alohida tekşiring.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-09T16:01:51.566Z",
+      "buttons_message_id": 669
+    },
+    "2026-12-10 15:00 2026-12-10-tg-2": {
+      "date": "2026-12-10",
+      "slot": "15:00 2026-12-10-tg-2",
+      "label": "Payshanba, 10.12 · 15:00 2026-12-10-tg-2 · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "2026-12-10-tg-2",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "In one of my recent free mocks, about 6 in 10 people who finished it left the Writing section completely blank.\n\nA blank Writing section is not a skipped section. It is still one of the four scores in your overall band, and it pulls the other three down. Half an essay is worth more than an empty page.\n\nThis Sunday, 13 December, there is a free Full mock in real CD format, 06:00–21:00. This time, do all four parts, Writing included, before you sit an exam that costs about 3 million soums.\n\nBook your seat in your cabinet, button below.",
+        "photos": [],
+        "button": {
+          "text": "👤 Kabinetni oçiş",
+          "url": "https://ielts.dilshodustoz.uz/"
+        }
+      },
+      "status": "pending",
+      "created_at": "2026-12-09T16:01:52.370Z",
+      "buttons_message_id": 672
+    },
+    "2026-12-10 18:30 2026-12-10-story-1": {
+      "date": "2026-12-10",
+      "slot": "18:30 2026-12-10-story-1",
+      "label": "Payshanba, 10.12 · 18:30 2026-12-10-story-1 · 📱 Agent · Instagram story (tayyor fayl sizga keladi) · story",
+      "meta": {
+        "agent_id": "2026-12-10-story-1",
+        "channel": "ig_story",
+        "format": "story",
+        "rev": 1,
+        "images": [
+          "content/agent-media/2026-12-10-2026-12-10-story-1.jpg"
+        ],
+        "caption": "Sörovnoma stikeri (örtadagi böş joyga): \"Mockda Writing'ni yozasizmi?\" Ha / Vaqt yetmaydi. Havola stikeri: ielts.dilshodustoz.uz, matni \"Joy band qiliş\". Joy sonini yozmang.",
+        "photos": [
+          "AgACAgIAAxkDAAIComsZe3E1W_-69hZzxR2OvtOABkwsAALkJGsbYrPISGqLjwIywhAEAQADAgADdwADPQQ"
+        ]
+      },
+      "status": "pending",
+      "created_at": "2026-12-09T16:01:53.658Z",
+      "buttons_message_id": 675
+    },
+    "2026-12-10 21:41 wp-2-zinapoya": {
+      "date": "2026-12-10",
+      "slot": "21:41 wp-2-zinapoya",
+      "label": "Payshanba, 10.12 · 21:41 wp-2-zinapoya · 🤖 Agent · @dilshod_english · wallpaper",
+      "meta": {
+        "agent_id": "wp-2-zinapoya",
+        "channel": "tg_english",
+        "format": "wallpaper",
+        "rev": 1,
+        "images": [
+          "content/wallpapers/dilshod-ustoz-2-zinapoya-phone.jpg",
+          "content/wallpapers/dilshod-ustoz-2-zinapoya-laptop.jpg"
+        ],
+        "caption": "Wallpaper #2.\n\nNobody jumps from 5.5 to 8.0. You go half a band at a time, and each half band is a lot of small, unexciting work.\n\nFull quality files are under this post.",
+        "photos": [
+          "AgACAgIAAxkDAAICpWsZe3J_A7J85uvrCG1K2ZztzoncAALlJGsbYrPISLHXz18rkqTVAQADAgADdwADPQQ",
+          "AgACAgIAAxkDAAICpmsZe3P91hT4-cfLz6NCxXC3SCs0AALmJGsbYrPISIyulg5ZkVglAQADAgADdwADPQQ"
+        ],
+        "file_ids": [
+          "BQACAgIAAxUHaxl7dPZej0IAAbiCi6IORg1ccCAaAAK0rQACYrPISEfAKkjiI65fPQQ",
+          "BQACAgIAAxUHaxl7dNNg-ycP2dwfzMMx6wmzfb0AArWtAAJis8hIxeXTMzfo-2E9BA"
+        ],
+        "files_caption": "Full quality files: phone + laptop. Tap to download."
+      },
+      "status": "pending",
+      "created_at": "2026-12-09T16:01:57.098Z",
+      "buttons_message_id": 683
+    },
+    "2026-12-10 22:19 12-10-tgn-b": {
+      "date": "2026-12-10",
+      "slot": "22:19 12-10-tgn-b",
+      "label": "Payshanba, 10.12 · 22:19 12-10-tgn-b · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-10-tgn-b",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Checking Writing answers from my last mock, I stopped at this phrase: \"like improve their life\".\n\nThe idea is clear, but the grammar isn't. It should be \"such as improving their lives\". After \"such as\", and after \"like\" when it means \"for example\", use a noun or an -ing form, not the base form of a verb. And \"their\" is about many people, so \"lives\", not \"life\".\n\nThe same rule works after \"instead of\": \"Instead of building a reading room, the town opened a café.\"\n\nLook through your last essay for \"such as\" and \"instead of\". What comes right after them?",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-09T16:01:57.700Z",
+      "buttons_message_id": 686
     }
   },
   "imported": [
