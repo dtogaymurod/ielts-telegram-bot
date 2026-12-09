@@ -1,1 +1,10 @@
-{}
+{
+  "dilshod_english": {
+    "description": "IELTS notes from my classes: real mistakes, simple rules, daily quizzes.\n\n🧪 Free mock every week, full results and analysis: ielts.dilshodustoz.uz\n🇺🇿 Multilevel: @dilshod_multilevel",
+    "approved_in": "cmsg_01A8FMUVL74r42qoby97f9RVJfH5A3qTDj6cKA3nQYBQ2W"
+  },
+  "dilshod_multilevel": {
+    "description": "Milliy sertifikat (Multilevel / CEFR) ga tayyorgarlik: Listening, Reading, Writing, Speaking.\n📝 Şablonlar, real xatolar va qisqa qoidalar\n\n🧪 Har hafta bepul mock, natija va tahlil bilan: cefr.dilshodustoz.uz\n🇬🇧 IELTS: @dilshod_english",
+    "approved_in": "cmsg_01A8FMUVL74r42qoby97f9RVJfH5A3qTDj6cKA3nQYBQ2W"
+  }
+}
