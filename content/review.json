@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953140,
+  "last_update_id": 111953141,
   "drafts": {
     "2026-11-25 12:00": {
       "date": "2026-11-25",
@@ -1303,9 +1303,10 @@
       "meta": {
         "video_id": "d-1pMS8IuP1IXxuqaDJRzCRRfOp3rCzY9VA"
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-09T16:01:48.525Z",
-      "buttons_message_id": 660
+      "buttons_message_id": 660,
+      "decided_at": "2026-12-09T16:34:32.158Z"
     },
     "2026-12-10 18:00": {
       "date": "2026-12-10",
