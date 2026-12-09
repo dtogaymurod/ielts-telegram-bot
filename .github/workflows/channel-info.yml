@@ -1,0 +1,31 @@
+name: Channel descriptions
+
+# Push to the claude/ branch: prints current channel descriptions (read only).
+# Set APPLY in the commit message ("[apply-descriptions]") to write approved ones.
+on:
+  push:
+    branches: ['claude/project-thread-mum04l']
+    paths: ['content/channel-descriptions.json', 'scripts/channel-info.js', '.github/workflows/channel-info.yml']
+  workflow_dispatch:
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Read
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+        run: node scripts/channel-info.js
+      - name: Apply
+        if: contains(github.event.head_commit.message, '[apply-descriptions]')
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+        run: node scripts/channel-info.js apply && node scripts/channel-info.js
