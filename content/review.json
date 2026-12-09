@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953144,
+  "last_update_id": 111953145,
   "drafts": {
     "2026-11-25 12:00": {
       "date": "2026-11-25",
@@ -1376,9 +1376,10 @@
           "url": "https://ielts.dilshodustoz.uz/"
         }
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-09T16:01:52.370Z",
-      "buttons_message_id": 672
+      "buttons_message_id": 672,
+      "decided_at": "2026-12-09T16:35:51.117Z"
     },
     "2026-12-10 18:30 2026-12-10-story-1": {
       "date": "2026-12-10",
