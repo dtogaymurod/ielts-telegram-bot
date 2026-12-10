@@ -1274,10 +1274,11 @@
         "caption": "Mockimda Writing yozganlarning taxminan 10 tadan 3 tasida ega bilan fe'l mos kelmagan. Task 1 dan bir misol:\n\n\"the population in the countryside are decreasing\" → \"the population in the countryside is decreasing\"\n\n\"Population\" bitta söz va birlikda turadi, içida millionlab odam bölsa ham. Şuning uçun fe'l ham birlikda: is, was, has. \"Farming\" ham şunday: \"Farming are very important\" emas, \"Farming is very important\".\n\nTekşiriş usuli oddiy: fe'lni toping va söreng, kim yoki nima? \"The countryside\" emas, \"the population\". Keyingi Task 1 ingizda sinab köring.",
         "photos": []
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-09T16:01:50.934Z",
       "buttons_message_id": 666,
-      "decided_at": "2026-12-09T16:34:51.510Z"
+      "decided_at": "2026-12-09T16:34:51.510Z",
+      "published_at": "2026-12-10T08:46:00.438Z"
     },
     "2026-12-10 14:30 2026-12-10-tgml-2": {
       "date": "2026-12-10",
