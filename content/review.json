@@ -827,24 +827,27 @@
     "2026-12-11 09:00 2026-12-11-ig-reel-1": {
       "date": "2026-12-11",
       "slot": "09:00 2026-12-11-ig-reel-1",
-      "label": "Juma, 11.12 · 09:00 2026-12-11-ig-reel-1 · 📸 Agent · Instagram @dilshod.ustoz · reels",
+      "label": "Juma, 11.12 · 09:00 2026-12-11-ig-reel-1 · 📸 Agent · Instagram @dilshod.ustoz · reels · 2-variant",
       "meta": {
         "agent_id": "2026-12-11-ig-reel-1",
         "channel": "ig_ustoz",
         "format": "reels",
-        "rev": 1,
+        "rev": 2,
         "images": [],
         "video": "",
-        "script": "Writing'ni böş qoldirmang.\nYaqindagi mockda tugatganlarning taxminan 10 tadan 6 tasi Writing'ga umuman yozmadi.\nTuşunaman: vaqt kam, qörqinçli, \"baribir yaxşi çiqmaydi\" deysiz.\nLekin Writing overall band'ning törtdan biri.\nBöş qolsa, qolgan uç bölim qançalik yaxşi bölmasin, umumiy ball tuşadi.\nYarim essay ham böş varaqdan yaxşi.\nŞu yakşanba, 13-dekabr, bepul Full mock bor.\nBu safar törttala bölimni ham yozing.\nJoyni botda band qiling, havola caption'da.",
+        "script": "Writing'ni böş qoldirmang.\nYaqindagi mockda tugatganlarning taxminan 10 tadan 6 tasi Writing'ga umuman yozmadi.\nTuşunaman: vaqt kam, qörqinçli, \"baribir yaxşi çiqmaydi\" deysiz.\nLekin Writing overall band'ning törtdan biri.\nBöş qolsa, qolgan uç bölim qançalik yaxşi bölmasin, umumiy ball tuşadi.\nYarim essay ham böş varaqdan yaxşi.\nŞu yakşanba, 13-dekabr, bepul Full mock bor.\nBu safar törttala bölimni ham yozing.\nJoyni saytda, kabinetingizdan band qiling: ielts.dilshodustoz.uz, havola profilda.",
         "camera": true,
         "hook": "Writing'ni böş qoldirmang.",
         "segments": [],
-        "caption": "Don't leave Writing blank.\n\nIn my last mock, about 6 in 10 people who finished didn't write anything in the Writing section. Writing is a quarter of your overall band. Even half an essay is better than an empty page.\n\nYakşanba, 13-dekabr: bepul Full mock, haqiqiy CD formatda. Bu safar törttala bölimni ham yozing. 3 mln sömlik imtihondan oldin sinab köring.\nJoy band qiling: t.me/tddmockbot?start=ig_reels_writing\n\n#IELTS #IELTSWriting #IELTSmock #ingliztili",
-        "voice_prompt_id": 570
+        "caption": "Don't leave Writing blank.\n\nIn my last mock, about 6 in 10 people who finished didn't write anything in the Writing section. Writing is a quarter of your overall band. Even half an essay is better than an empty page.\n\nYakşanba, 13-dekabr: bepul Full mock, haqiqiy CD formatda. Bu safar törttala bölimni ham yozing. 3 mln sömlik imtihondan oldin sinab köring.\nJoyni kabinetdan band qiling: ielts.dilshodustoz.uz (havola profilda)\n\n#IELTS #IELTSWriting #IELTSmock #ingliztili",
+        "voice_prompt_id": 701
       },
       "status": "pending",
-      "created_at": "2026-12-06T11:04:06.033Z",
-      "buttons_message_id": 571
+      "created_at": "2026-12-10T16:02:09.512Z",
+      "extra_button_ids": [
+        571
+      ],
+      "buttons_message_id": 702
     },
     "2026-12-13 09:00 2026-12-13-ig-reel-1": {
       "date": "2026-12-13",
@@ -1395,6 +1398,66 @@
       "created_at": "2026-12-09T16:01:57.700Z",
       "buttons_message_id": 686,
       "decided_at": "2026-12-09T16:36:32.310Z"
+    },
+    "2026-12-11 12:00": {
+      "date": "2026-12-11",
+      "slot": "12:00",
+      "label": "Juma, 11.12 · 12:00 · Emoji topishmoq #5",
+      "meta": {
+        "kind": "emoji",
+        "index": 4
+      },
+      "status": "pending",
+      "created_at": "2026-12-10T16:02:07.447Z",
+      "buttons_message_id": 692
+    },
+    "2026-12-11 18:00": {
+      "date": "2026-12-11",
+      "slot": "18:00",
+      "label": "Juma, 11.12 · 18:00 · 🟢 Multilevel kanal · Ma'lumotni töğirlaş (bazada 389 ta qoldi)",
+      "meta": {
+        "multilevel_index": 25,
+        "post_id": "ml_026",
+        "photo": "AgACAgIAAxkDAAICtmsazQABjYWLGixmQgNvqu-fki3ebAAC6yRrG3k12UhrkjmxIsx10AEAAwIAA3cAAz0E",
+        "caption": "<b>Ma'lumotni töğirlaş</b>\n\nListening'da birinçi eşitgan javobingiz har doim ham töğri bölavermaydi 🎧\n\n⚠️ <b>Actually</b>, ... (aslida ...)\n⚠️ <b>Sorry, I mean</b> ... (keçirasiz, demoqçimanki ...)\n⚠️ <b>No, wait</b> ... (yöq, töxtang ...)\n💡 Bunday sözdan keyin kelgan javob odatda <b>töğri</b> javob\n\nDöstingizga yuboring, u ham Multilevel topşiryaptimi? 👀"
+      },
+      "status": "pending",
+      "created_at": "2026-12-10T16:02:08.484Z",
+      "buttons_message_id": 695
+    },
+    "2026-12-11 08:41 12-11-tgn-a": {
+      "date": "2026-12-11",
+      "slot": "08:41 12-11-tgn-a",
+      "label": "Juma, 11.12 · 08:41 12-11-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-11-tgn-a",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "CD IELTS Listening'da qayd yozsa böladimi? Menga eng köp beriladigan savollardan biri.\n\nHa, böladi. Imtihonda qoğoz va qalam beriladi, xohlagan narsangizni yozib olasiz. Lekin javobni kompyuterdagi katakka kiritasiz, qoğozdagi yozuv tekşirilmaydi.\n\nPaper-based IELTS'dan farqi şu: oxirida javoblarni köçiriş uçun 10 daqiqa yöq, faqat tekşirib çiqiş uçun 2 daqiqa beriladi. Şuning uçun \"keyin köçiraman\" deb kutmang, eşitgan zahoti kiriting.\n\nSiz Listening'da avval qoğozga yozasizmi yoki darhol ekranga?",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-10T16:02:08.888Z",
+      "buttons_message_id": 698
+    },
+    "2026-12-11 21:27 12-11-tgn-b": {
+      "date": "2026-12-11",
+      "slot": "21:27 12-11-tgn-b",
+      "label": "Juma, 11.12 · 21:27 12-11-tgn-b · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-11-tgn-b",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "About 3 in 4 students who wrote Writing in my last mock had at least one slip with articles, plurals or commas. Here is one I saw:\n\n\"...old.However watching TV...\"\n\nTwo sentences got glued together. It should be \"... old. However, watching TV...\": full stop, one space, capital H, and a comma after \"However\".\n\nThe same comma goes after \"Moreover\", \"In addition\" and \"On the other hand\" when they start a sentence.\n\nRead your last paragraph out loud. Wherever you pause, check the punctuation.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-10T16:02:09.898Z",
+      "buttons_message_id": 705
     }
   },
   "imported": [
