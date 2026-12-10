@@ -1376,10 +1376,11 @@
         ],
         "files_caption": "Full quality files: phone + laptop. Tap to download."
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-09T16:01:57.098Z",
       "buttons_message_id": 683,
-      "decided_at": "2026-12-09T16:36:11.131Z"
+      "decided_at": "2026-12-09T16:36:11.131Z",
+      "published_at": "2026-12-10T16:41:04.175Z"
     },
     "2026-12-10 22:19 12-10-tgn-b": {
       "date": "2026-12-10",
