@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953150,
+  "last_update_id": 111953151,
   "drafts": {
     "2026-11-26 12:00": {
       "date": "2026-11-26",
@@ -1422,9 +1422,10 @@
         "photo": "AgACAgIAAxkDAAICtmsazQABjYWLGixmQgNvqu-fki3ebAAC6yRrG3k12UhrkjmxIsx10AEAAwIAA3cAAz0E",
         "caption": "<b>Ma'lumotni töğirlaş</b>\n\nListening'da birinçi eşitgan javobingiz har doim ham töğri bölavermaydi 🎧\n\n⚠️ <b>Actually</b>, ... (aslida ...)\n⚠️ <b>Sorry, I mean</b> ... (keçirasiz, demoqçimanki ...)\n⚠️ <b>No, wait</b> ... (yöq, töxtang ...)\n💡 Bunday sözdan keyin kelgan javob odatda <b>töğri</b> javob\n\nDöstingizga yuboring, u ham Multilevel topşiryaptimi? 👀"
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-10T16:02:08.484Z",
-      "buttons_message_id": 695
+      "buttons_message_id": 695,
+      "decided_at": "2026-12-10T16:13:36.556Z"
     },
     "2026-12-11 08:41 12-11-tgn-a": {
       "date": "2026-12-11",
