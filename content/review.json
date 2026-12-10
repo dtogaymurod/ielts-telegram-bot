@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953147,
+  "last_update_id": 111953148,
   "drafts": {
     "2026-11-26 12:00": {
       "date": "2026-11-26",
@@ -816,12 +816,13 @@
         "caption": "About 3 in 4 people who wrote Writing in my mock made an article or plural mistake.\n\n\"may be useful tool\" → \"may be a useful tool\"\n\"their homeworks\" → \"their homework\"\n\"the average number of hour\" → \"the average number of hours\"\n\nA singular countable noun needs a or an. Homework is uncountable. After \"number of\", use a plural noun.\n\nOpen your last essay. Did you find one?\n\n#IELTS #IELTSWriting #grammar #ingliztili",
         "voice_prompt_id": 566
       },
-      "status": "pending",
+      "status": "rejected",
       "created_at": "2026-12-06T11:04:05.349Z",
       "buttons_message_id": 567,
       "extra_button_ids": [
         687
-      ]
+      ],
+      "decided_at": "2026-12-10T04:02:34.877Z"
     },
     "2026-12-11 09:00 2026-12-11-ig-reel-1": {
       "date": "2026-12-11",
