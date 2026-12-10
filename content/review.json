@@ -1293,10 +1293,11 @@
         "caption": "Mocklarimdagi Multilevel xatlarining taxminan 4 tadan 3 tasida rasmiy xat notöğri boşlangan yoki tugagan. Mocklardan misollar:\n\n<i>Dear sir!</i> → <i>Dear Sir or Madam,</i>\n<i>Your sincerely</i> → <i>Yours sincerely,</i>\n<i>Thanks before.</i> → <i>Thank you in advance.</i>\n\nUndov belgisi emas, vergul. \"Your\" emas, \"Yours\". \"Thanks before\" esa inglizçada yöq ibora, \"oldindan rahmat\"ning söz-ma-söz tarjimasi.\n\nYakunni boşlaniş belgilaydi. Ismini bilsangiz (<i>Dear Mr Brown,</i>), <i>Yours sincerely,</i> bilan tugating. Bilmasangiz (<i>Dear Sir or Madam,</i>), <i>Yours faithfully,</i> bilan.\n\nXatni tugatgaç, birinçi va oxirgi qatorni alohida tekşiring.",
         "photos": []
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-09T16:01:51.566Z",
       "buttons_message_id": 669,
-      "decided_at": "2026-12-09T16:35:30.066Z"
+      "decided_at": "2026-12-09T16:35:30.066Z",
+      "published_at": "2026-12-10T09:30:28.458Z"
     },
     "2026-12-10 15:00 2026-12-10-tg-2": {
       "date": "2026-12-10",
