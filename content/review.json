@@ -1241,10 +1241,11 @@
       "meta": {
         "video_id": "d-1pMS8IuP1IXxuqaDJRzCRRfOp3rCzY9VA"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-09T16:01:48.525Z",
       "buttons_message_id": 660,
-      "decided_at": "2026-12-09T16:34:32.158Z"
+      "decided_at": "2026-12-09T16:34:32.158Z",
+      "published_at": "2026-12-10T12:00:40.036Z"
     },
     "2026-12-10 18:00": {
       "date": "2026-12-10",
@@ -1440,13 +1441,6 @@
     "1Pl77KvQg9L2-brFOsyrEG7UlBQ1VaJ8-"
   ],
   "videos": [
-    {
-      "id": "d-1pMS8IuP1IXxuqaDJRzCRRfOp3rCzY9VA",
-      "name": "r3_part1_30_soniya",
-      "file_id": "DQACAgIAAxkDAANpavIQFuYL0vJ2KzWRTG2Vlxi4V3MAAhe5AAJwA5FLhvYI4TbCdb89BA",
-      "duration": 35,
-      "added_at": "2026-11-09T18:25:26.363Z"
-    },
     {
       "id": "d-17H6KS7ujybIxT0qQQ3iQBM6zfKLAMGpX",
       "name": "double_question_2_juftliklar",
