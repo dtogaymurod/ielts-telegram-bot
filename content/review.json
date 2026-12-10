@@ -818,7 +818,10 @@
       },
       "status": "pending",
       "created_at": "2026-12-06T11:04:05.349Z",
-      "buttons_message_id": 567
+      "buttons_message_id": 567,
+      "extra_button_ids": [
+        687
+      ]
     },
     "2026-12-11 09:00 2026-12-11-ig-reel-1": {
       "date": "2026-12-11",
@@ -1333,7 +1336,10 @@
       },
       "status": "pending",
       "created_at": "2026-12-09T16:01:53.658Z",
-      "buttons_message_id": 675
+      "buttons_message_id": 675,
+      "extra_button_ids": [
+        688
+      ]
     },
     "2026-12-10 21:41 wp-2-zinapoya": {
       "date": "2026-12-10",
