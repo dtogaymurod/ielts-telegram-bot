@@ -1344,10 +1344,11 @@
         "caption": "CD IELTS Listening'da qayd yozsa böladimi? Menga eng köp beriladigan savollardan biri.\n\nHa, böladi. Imtihonda qoğoz va qalam beriladi, xohlagan narsangizni yozib olasiz. Lekin javobni kompyuterdagi katakka kiritasiz, qoğozdagi yozuv tekşirilmaydi.\n\nPaper-based IELTS'dan farqi şu: oxirida javoblarni köçiriş uçun 10 daqiqa yöq, faqat tekşirib çiqiş uçun 2 daqiqa beriladi. Şuning uçun \"keyin köçiraman\" deb kutmang, eşitgan zahoti kiriting.\n\nSiz Listening'da avval qoğozga yozasizmi yoki darhol ekranga?",
         "photos": []
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-10T16:02:08.888Z",
       "buttons_message_id": 698,
-      "decided_at": "2026-12-10T16:13:54.627Z"
+      "decided_at": "2026-12-10T16:13:54.627Z",
+      "published_at": "2026-12-11T03:41:26.605Z"
     },
     "2026-12-11 21:27 12-11-tgn-b": {
       "date": "2026-12-11",
