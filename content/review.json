@@ -1372,6 +1372,104 @@
       "extra_button_ids": [
         707
       ]
+    },
+    "2026-12-12 12:00": {
+      "date": "2026-12-12",
+      "slot": "12:00",
+      "label": "Shanba, 12.12 · 12:00 · To‘g‘ri yoki xato? #5",
+      "meta": {
+        "kind": "truefalse",
+        "index": 4
+      },
+      "status": "pending",
+      "created_at": "2026-12-11T16:01:49.908Z",
+      "buttons_message_id": 711
+    },
+    "2026-12-12 18:00": {
+      "date": "2026-12-12",
+      "slot": "18:00",
+      "label": "Shanba, 12.12 · 18:00 · 🟢 Multilevel kanal · Asosiy paragraf formulasi (bazada 388 ta qoldi)",
+      "meta": {
+        "multilevel_index": 26,
+        "post_id": "ml_027",
+        "photo": "AgACAgIAAxkDAAICyWscHm9xllxNohW99_5n8387eLn_AALuJWsbD0jgSDEMPalkCtxwAQADAgADdwADPQQ",
+        "caption": "<b>Asosiy paragraf formulasi</b>\n\nFikr + tuşuntiriş + misol. Şu formula essedagi har qanday paragrafga işlaydi ✍️\n\n1. <b>Asosiy gap</b>: Firstly, ... (bu paragraf nima haqida)\n2. <b>Tuşuntiriş</b>: This is because ...\n3. <b>Misol</b>: For example, ...\n💡 Bitta paragrafda faqat <b>bitta fikr</b>\n\nIzohlarda öz misolingizni yozing, tekşirib beraman 👇"
+      },
+      "status": "pending",
+      "created_at": "2026-12-11T16:01:51.540Z",
+      "buttons_message_id": 714
+    },
+    "2026-12-12 13:09 12-12-tgn-a": {
+      "date": "2026-12-12",
+      "slot": "13:09 12-12-tgn-a",
+      "label": "Shanba, 12.12 · 13:09 12-12-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-12-tgn-a",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Almost 2 in 3 students who wrote Writing in my mocks had an article problem somewhere. In Task 1 it often hides in trend words.\n\n\"represented a significant growth\" should be \"showed significant growth\". Growth is usually uncountable, so no \"a\". But increase, rise and drop are countable: \"a significant increase\", \"a sharp drop\".\n\nThe opposite slip happens too: \"experienced extremely similar pattern\" needs \"an\". Pattern is countable.\n\nWhen you describe a trend, look at the noun first. Then decide on the article.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-11T16:01:52.107Z",
+      "buttons_message_id": 717
+    },
+    "2026-12-12 15:00 2026-12-12-tgml-3": {
+      "date": "2026-12-12",
+      "slot": "15:00 2026-12-12-tgml-3",
+      "label": "Shanba, 12.12 · 15:00 2026-12-12-tgml-3 · 🤖 Agent · @dilshod_multilevel · tg_post",
+      "meta": {
+        "agent_id": "2026-12-12-tgml-3",
+        "channel": "tg_multilevel",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Mocklarimdagi Multilevel Writing javoblarining taxminan 10 tadan 6 tasida söz şakli xatosi bor. Şu uç gapdagi xatoni toping:\n\n1. <i>...very useful and creativity.</i>\n2. <i>...our school necessary new computers.</i>\n3. <i>...technology causes us more alone.</i>\n\nAvval javobingizni izohda yozing, keyin pastga tuşing.\n\n.\n.\n.\n\nJavoblar:\n1. <i>very useful and creative</i>: \"and\" ikki sifatni boğlaydi.\n2. <i>our school needs new computers</i>: \"necessary\" sifat, gapga fe'l kerak.\n3. <i>technology makes us feel lonely</i>: \"cause\" bu ma'noda işlamaydi.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-11T16:01:52.679Z",
+      "buttons_message_id": 720
+    },
+    "2026-12-12 18:30 2026-12-12-story-2": {
+      "date": "2026-12-12",
+      "slot": "18:30 2026-12-12-story-2",
+      "label": "Shanba, 12.12 · 18:30 2026-12-12-story-2 · 📱 Agent · Instagram story (tayyor fayl sizga keladi) · story",
+      "meta": {
+        "agent_id": "2026-12-12-story-2",
+        "channel": "ig_story",
+        "format": "story",
+        "rev": 1,
+        "images": [
+          "content/agent-media/2026-12-12-2026-12-12-story-2.jpg"
+        ],
+        "caption": "Savol stikeri (matn va rasm orasidagi böş joyga): \"Mock haqida savolingiz?\". Havola stikeri: ielts.dilshodustoz.uz, matni \"Joy band qiliş\". Joy sonini yozmang.",
+        "photos": [
+          "AgACAgIAAxkDAAIC0mscHnEGZTj670iRBeTIfcGUBgH3AALvJWsbD0jgSGAzwcM7Sp87AQADAgADdwADPQQ"
+        ]
+      },
+      "status": "pending",
+      "created_at": "2026-12-11T16:01:53.874Z",
+      "buttons_message_id": 723
+    },
+    "2026-12-12 22:47 12-12-tgn-b": {
+      "date": "2026-12-12",
+      "slot": "22:47 12-12-tgn-b",
+      "label": "Shanba, 12.12 · 22:47 12-12-tgn-b · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-12-tgn-b",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Task 1 da yoş guruhlari bilan grafik kelsa, mocklarimda şu ikki ibora tez-tez xato çiqyapti.\n\n\"individual aged from 16 to 24\" → \"individuals aged 16 to 24\"\n\nOdamlar köp, demak \"individuals\" yoki oddiyroq \"people\". \"aged\" dan keyin \"from\" şart emas: \"aged 16 to 24\" yoki \"aged between 16 and 24\".\n\n\"while that of for playing sport\" → \"while the figures for playing sport\"\n\n\"that of\" dan keyin \"for\" qöyilmaydi. Ikkilansangiz, otni qaytadan yozing: \"the figure for\", \"the percentage of\".\n\nOxirgi Task 1 javobingizda \"that of\" bormi?",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-11T16:01:54.535Z",
+      "buttons_message_id": 726
     }
   },
   "imported": [
