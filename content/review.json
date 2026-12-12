@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953155,
+  "last_update_id": 111953156,
   "drafts": {
     "2026-11-28 12:00": {
       "date": "2026-11-28",
@@ -1344,9 +1344,10 @@
         "caption": "Mocklarimdagi Multilevel Writing javoblarining taxminan 10 tadan 6 tasida söz şakli xatosi bor. Şu uç gapdagi xatoni toping:\n\n1. <i>...very useful and creativity.</i>\n2. <i>...our school necessary new computers.</i>\n3. <i>...technology causes us more alone.</i>\n\nAvval javobingizni izohda yozing, keyin pastga tuşing.\n\n.\n.\n.\n\nJavoblar:\n1. <i>very useful and creative</i>: \"and\" ikki sifatni boğlaydi.\n2. <i>our school needs new computers</i>: \"necessary\" sifat, gapga fe'l kerak.\n3. <i>technology makes us feel lonely</i>: \"cause\" bu ma'noda işlamaydi.",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-11T16:01:52.679Z",
-      "buttons_message_id": 720
+      "buttons_message_id": 720,
+      "decided_at": "2026-12-12T02:47:39.697Z"
     },
     "2026-12-12 18:30 2026-12-12-story-2": {
       "date": "2026-12-12",
