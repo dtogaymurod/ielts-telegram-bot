@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953161,
+  "last_update_id": 111953162,
   "drafts": {
     "2026-11-28 12:00": {
       "date": "2026-11-28",
@@ -1453,9 +1453,10 @@
         "caption": "If you wrote the mock today, here is what I'd do when your results come in: don't start with the overall band.\n\nThe overall band is an average, and averages hide things. The same band can sit on top of a strong Reading and a weak Writing, and those two need very different weeks.\n\nSo find your lowest section first. Then look inside it: which task, which question type, what kind of mistake keeps coming back. That is where next week's practice goes.\n\nAnd if you left Writing empty today, you already know which section it is.",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-12T16:01:38.067Z",
-      "buttons_message_id": 744
+      "buttons_message_id": 744,
+      "decided_at": "2026-12-12T16:09:56.867Z"
     }
   },
   "imported": [
