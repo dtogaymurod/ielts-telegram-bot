@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953153,
+  "last_update_id": 111953154,
   "drafts": {
     "2026-11-28 12:00": {
       "date": "2026-11-28",
@@ -1308,9 +1308,10 @@
         "photo": "AgACAgIAAxkDAAICyWscHm9xllxNohW99_5n8387eLn_AALuJWsbD0jgSDEMPalkCtxwAQADAgADdwADPQQ",
         "caption": "<b>Asosiy paragraf formulasi</b>\n\nFikr + tuşuntiriş + misol. Şu formula essedagi har qanday paragrafga işlaydi ✍️\n\n1. <b>Asosiy gap</b>: Firstly, ... (bu paragraf nima haqida)\n2. <b>Tuşuntiriş</b>: This is because ...\n3. <b>Misol</b>: For example, ...\n💡 Bitta paragrafda faqat <b>bitta fikr</b>\n\nIzohlarda öz misolingizni yozing, tekşirib beraman 👇"
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-11T16:01:51.540Z",
-      "buttons_message_id": 714
+      "buttons_message_id": 714,
+      "decided_at": "2026-12-12T02:46:48.349Z"
     },
     "2026-12-12 13:09 12-12-tgn-a": {
       "date": "2026-12-12",
