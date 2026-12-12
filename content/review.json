@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953160,
+  "last_update_id": 111953161,
   "drafts": {
     "2026-11-28 12:00": {
       "date": "2026-11-28",
@@ -1435,9 +1435,10 @@
         "caption": "Mockni qayta topşirsam böladimi? Botga şunday savol kelgan edi. Bugun yakşanba, Mock kuni, şuning uçun javobini hozir yozay.\n\nBir marta işlagan mockingizni qayta yozsangiz, ball baribir yaxşi çiqadi: savollar esingizda, javoblar tanış. Lekin bu ball darajangizni emas, xotirangizni körsatadi.\n\nYangi mock foydaliroq. Har duşanba kabinetda haftaning yangi bepul mocki oçiladi, yakşanba Mock kuni ham har hafta bor.\n\nBugungi natijani bir joyga yozib qöying. Keyingi haftadagi yangi mock bilan soliştirsangiz, haqiqiy ösişni körasiz.",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-12T16:01:37.534Z",
-      "buttons_message_id": 741
+      "buttons_message_id": 741,
+      "decided_at": "2026-12-12T16:09:35.392Z"
     },
     "2026-12-13 21:16 12-13-tgn-b": {
       "date": "2026-12-13",
