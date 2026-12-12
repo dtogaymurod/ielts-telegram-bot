@@ -154,48 +154,6 @@
       "source": "wallpaper set, Dilshod 2026-12-04: twice a week, keep until posted"
     },
     {
-      "id": "12-05-tgn-a",
-      "date": "2026-12-05",
-      "time": "08:22",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "Tayyor essay yoki abzaslarni yodlab olib imtihonga borsa böladimi?\n\nQisqa javob: yöq. Examiner'lar yodlangan matnni tanişga örgatilgan. Yodlangan abzas savolga töliq mos kelmaydi, Task Response esa aynan şu savolga qançalik aniq javob berganingizni baholaydi. Ball oşmaydi, aksinça tuşişi mumkin.\n\nButun abzasni emas, tuzilma va iboralarni yodlang: \"There are two main reasons for this.\", \"A good example of this is...\", \"On the other hand, ...\". Bular har qanday mavzuga mos keladi.\n\nSizda ham yodlab qöygan \"universal\" introduction bormi?",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-05-tgn-b",
-      "date": "2026-12-05",
-      "time": "21:36",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "\"It will not affect of city life.\"\n\nAbout 39% of the students who wrote Writing in my mock had at least one preposition mistake like this. Two I saw:\n\n\"affect of city life\" → \"affect city life\"\n\"live in a better life\" → \"live a better life\"\n\n\"Affect\" is a verb, and it takes its object directly, no preposition. The noun is different: \"the effect of\" something. And you live a life, not in one. You live in a city.\n\nOpen your last essay and check every \"of\" and \"in\". Does each one need to be there?",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "2026-12-05-story-2",
-      "date": "2026-12-05",
-      "time": "18:30",
-      "channel": "ig_story",
-      "format": "story",
-      "caption": "Havola stikeri qöşing: t.me/tddmockbot?start=ig_story, stiker matni \"Joy band qiling\". Joy sonini yozmang.",
-      "images": [
-        "content/agent-media/2026-12-05-2026-12-05-story-2.jpg"
-      ],
-      "rev": 1
-    },
-    {
-      "id": "2026-12-05-tgml-3",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "channel": "tg_multilevel",
-      "format": "tg_post",
-      "caption": "Speaking'da \"Yes, I do.\" deb töxtasangiz, examiner'ga baholaş uçun deyarli heç narsa bermaysiz. Bitta qisqa gapda na grammatika, na söz boyligi körinadi.\n\nJavobni uç qadamda kengaytiring: <b>javob + sabab + misol</b>.\n\nSavol: <i>Do you like cooking?</i>\nQisqa: <i>Yes, I do.</i>\nKengaytirilgan: <i>Yes, I do, especially at weekends. It helps me relax after a busy week. Last Sunday, for example, I made plov for my whole family.</i>\n\nUç gap, 15 soniyaça, va javob butunlay boşqa eşitiladi.\n\nÖz javobingizni izohda yozing: <i>Do you like reading?</i>",
-      "images": [],
-      "rev": 1
-    },
-    {
       "id": "2026-12-09-ig-reel-1",
       "date": "2026-12-09",
       "time": "09:00",
@@ -518,6 +476,26 @@
       "hook": "Task 1 da köp raqam = yuqori ball?",
       "script": "Task 1 da qança köp raqam yozsangiz, şunça yaxşi. Afsona.\nÖtgan mockda Task 1 yozganlarning taxminan 3 tadan 2 tasida raqam yoki ma'lumot grafikka mos kelmadi.\nBoşqa son, boşqa yil yoki boşqa birlik.\nExaminer raqamlaringizni sanamaydi.\nU raqam töğrimi va eng muhimini tanladingizmi, şunga qaraydi.\nHamma raqamni köçirmang.\nEng kattasi, eng kiçigi va eng katta özgariş. Şu yetadi.\nYozib bölgaç, har bir raqamni grafik bilan bir marta solişitiring.\nSiz Task 1 da neçta raqam yozasiz?",
       "caption": "Myth: the more numbers you put in Task 1, the higher your score.\n\nIn my last mock, about 2 in 3 Task 1 answers had a number or detail that did not match the chart.\n\nYou don't need every number. Pick the key ones: the highest, the lowest and the biggest change. Then check each one against the chart before you finish.\n\nMultilevel'ga tayyorlanyapsizmi? Telegram: @dilshod_multilevel\n\n#IELTS #IELTSWriting #WritingTask1 #ingliztili",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-13-tgn-a",
+      "date": "2026-12-13",
+      "time": "07:53",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "Mockni qayta topşirsam böladimi? Botga şunday savol kelgan edi. Bugun yakşanba, Mock kuni, şuning uçun javobini hozir yozay.\n\nBir marta işlagan mockingizni qayta yozsangiz, ball baribir yaxşi çiqadi: savollar esingizda, javoblar tanış. Lekin bu ball darajangizni emas, xotirangizni körsatadi.\n\nYangi mock foydaliroq. Har duşanba kabinetda haftaning yangi bepul mocki oçiladi, yakşanba Mock kuni ham har hafta bor.\n\nBugungi natijani bir joyga yozib qöying. Keyingi haftadagi yangi mock bilan soliştirsangiz, haqiqiy ösişni körasiz.",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-13-tgn-b",
+      "date": "2026-12-13",
+      "time": "21:16",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "If you wrote the mock today, here is what I'd do when your results come in: don't start with the overall band.\n\nThe overall band is an average, and averages hide things. The same band can sit on top of a strong Reading and a weak Writing, and those two need very different weeks.\n\nSo find your lowest section first. Then look inside it: which task, which question type, what kind of mistake keeps coming back. That is where next week's practice goes.\n\nAnd if you left Writing empty today, you already know which section it is.",
       "images": [],
       "rev": 1
     }
