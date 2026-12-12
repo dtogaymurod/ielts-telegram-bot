@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953157,
+  "last_update_id": 111953158,
   "drafts": {
     "2026-11-28 12:00": {
       "date": "2026-11-28",
@@ -1384,9 +1384,10 @@
         "caption": "Task 1 da yoş guruhlari bilan grafik kelsa, mocklarimda şu ikki ibora tez-tez xato çiqyapti.\n\n\"individual aged from 16 to 24\" → \"individuals aged 16 to 24\"\n\nOdamlar köp, demak \"individuals\" yoki oddiyroq \"people\". \"aged\" dan keyin \"from\" şart emas: \"aged 16 to 24\" yoki \"aged between 16 and 24\".\n\n\"while that of for playing sport\" → \"while the figures for playing sport\"\n\n\"that of\" dan keyin \"for\" qöyilmaydi. Ikkilansangiz, otni qaytadan yozing: \"the figure for\", \"the percentage of\".\n\nOxirgi Task 1 javobingizda \"that of\" bormi?",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-11T16:01:54.535Z",
-      "buttons_message_id": 726
+      "buttons_message_id": 726,
+      "decided_at": "2026-12-12T02:48:04.298Z"
     }
   },
   "imported": [
