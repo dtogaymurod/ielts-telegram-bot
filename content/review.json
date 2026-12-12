@@ -1393,6 +1393,66 @@
       "created_at": "2026-12-11T16:01:54.535Z",
       "buttons_message_id": 726,
       "decided_at": "2026-12-12T02:48:04.298Z"
+    },
+    "2026-12-13 12:00": {
+      "date": "2026-12-13",
+      "slot": "12:00",
+      "label": "Yakshanba, 13.12 · 12:00 · Hafta testi",
+      "meta": {
+        "kind": "weekly",
+        "index": 3
+      },
+      "status": "pending",
+      "created_at": "2026-12-12T16:01:35.388Z",
+      "buttons_message_id": 735
+    },
+    "2026-12-13 18:00": {
+      "date": "2026-12-13",
+      "slot": "18:00",
+      "label": "Yakshanba, 13.12 · 18:00 · 🟢 Multilevel kanal · used to (bazada 387 ta qoldi)",
+      "meta": {
+        "multilevel_index": 27,
+        "post_id": "ml_028",
+        "photo": "AgACAgIAAxkDAAIC4Wsdb-Cg4w5HRjP5PT6SfcFumw1fAAKxI2sbD0joSO0MKKlNqp2sAQADAgADdwADPQQ",
+        "caption": "<b>used to</b>\n\nIzohda used to bilan bolaligingiz haqida bitta gap yozing 👇\n\n✅ I <b>used to</b> play football every day. (endi öynamayman)\n❓ <b>Did you use to</b> live in a village?\n❌ I <b>didn't use to</b> like vegetables.\n💡 Speaking'da bolaligingiz haqida söraşsa, juda qöl keladi\n\nQaysi biri siz uçun yangi böldi? Izohda yozing 👇"
+      },
+      "status": "pending",
+      "created_at": "2026-12-12T16:01:36.966Z",
+      "buttons_message_id": 738
+    },
+    "2026-12-13 07:53 12-13-tgn-a": {
+      "date": "2026-12-13",
+      "slot": "07:53 12-13-tgn-a",
+      "label": "Yakshanba, 13.12 · 07:53 12-13-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-13-tgn-a",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Mockni qayta topşirsam böladimi? Botga şunday savol kelgan edi. Bugun yakşanba, Mock kuni, şuning uçun javobini hozir yozay.\n\nBir marta işlagan mockingizni qayta yozsangiz, ball baribir yaxşi çiqadi: savollar esingizda, javoblar tanış. Lekin bu ball darajangizni emas, xotirangizni körsatadi.\n\nYangi mock foydaliroq. Har duşanba kabinetda haftaning yangi bepul mocki oçiladi, yakşanba Mock kuni ham har hafta bor.\n\nBugungi natijani bir joyga yozib qöying. Keyingi haftadagi yangi mock bilan soliştirsangiz, haqiqiy ösişni körasiz.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-12T16:01:37.534Z",
+      "buttons_message_id": 741
+    },
+    "2026-12-13 21:16 12-13-tgn-b": {
+      "date": "2026-12-13",
+      "slot": "21:16 12-13-tgn-b",
+      "label": "Yakshanba, 13.12 · 21:16 12-13-tgn-b · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-13-tgn-b",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "If you wrote the mock today, here is what I'd do when your results come in: don't start with the overall band.\n\nThe overall band is an average, and averages hide things. The same band can sit on top of a strong Reading and a weak Writing, and those two need very different weeks.\n\nSo find your lowest section first. Then look inside it: which task, which question type, what kind of mistake keeps coming back. That is where next week's practice goes.\n\nAnd if you left Writing empty today, you already know which section it is.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-12T16:01:38.067Z",
+      "buttons_message_id": 744
     }
   },
   "imported": [
