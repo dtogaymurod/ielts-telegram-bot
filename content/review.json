@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953154,
+  "last_update_id": 111953155,
   "drafts": {
     "2026-11-28 12:00": {
       "date": "2026-11-28",
@@ -1326,9 +1326,10 @@
         "caption": "Almost 2 in 3 students who wrote Writing in my mocks had an article problem somewhere. In Task 1 it often hides in trend words.\n\n\"represented a significant growth\" should be \"showed significant growth\". Growth is usually uncountable, so no \"a\". But increase, rise and drop are countable: \"a significant increase\", \"a sharp drop\".\n\nThe opposite slip happens too: \"experienced extremely similar pattern\" needs \"an\". Pattern is countable.\n\nWhen you describe a trend, look at the noun first. Then decide on the article.",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-11T16:01:52.107Z",
-      "buttons_message_id": 717
+      "buttons_message_id": 717,
+      "decided_at": "2026-12-12T02:47:19.477Z"
     },
     "2026-12-12 15:00 2026-12-12-tgml-3": {
       "date": "2026-12-12",
