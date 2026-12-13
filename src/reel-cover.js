@@ -4,6 +4,10 @@
  * Without a cover Instagram uses the reel's first frame, and on talking-head
  * reels that is almost always mid-word with the mouth open (Dec 2026). So every
  * reel now goes out with a cover_url:
+ * Make's "Create a reel post" module has no cover picture field, only "Cover frame"
+ * (a time in the video), so the payload also carries thumb_offset (ms) whenever
+ * the time is known: post.cover_at (seconds, set in the thread) or the automatic pick.
+ *
  *   1. post.cover_url  (a ready public URL), or
  *   2. post.cover      (a JPEG in the repo, e.g. content/agent-media/<name>-cover.jpg;
  *                       made in the project thread from a closed-mouth frame), or
@@ -50,12 +54,12 @@ export function quietestMoment(samples, rate, duration) {
   return best < 0 ? null : (best + win / 2) / 20;
 }
 
-/** Pick a closed-mouth-ish frame from `videoPath` and write it as a JPEG; returns the path or null. */
+/** Pick a closed-mouth-ish frame from `videoPath` and write it as a JPEG; returns { path, at } or null. */
 export function autoCover(videoPath, outDir) {
   const face = join(outDir, 'cover-face.jpg');
   try {
     const at = execFileSync('python3', [FACE_SCRIPT, videoPath, face], { encoding: 'utf-8', stdio: ['ignore', 'pipe', 'ignore'], timeout: 5 * 60 * 1000 }).trim();
-    if (existsSync(face)) { console.log(`🖼 Auto cover (face) from ${at} s`); return face; }
+    if (existsSync(face)) { console.log(`🖼 Auto cover (face) from ${at} s`); return { path: face, at: Number(at) || 0 }; }
   } catch { /* no MediaPipe or no usable face: audio fallback */ }
   if (!hasFfmpeg()) return null;
   const duration = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', videoPath]).toString().trim()) || 0;
@@ -70,43 +74,48 @@ export function autoCover(videoPath, outDir) {
   const out = join(outDir, 'cover.jpg');
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-ss', at.toFixed(2), '-i', videoPath, '-frames:v', '1', '-q:v', '2', out]);
   console.log(`🖼 Auto cover from ${at.toFixed(2)} s`);
-  return existsSync(out) ? out : null;
+  return existsSync(out) ? { path: out, at } : null;
 }
 
 /**
- * Public cover URL for a reel draft, or null.
- *   meta: the draft meta (cover_url / cover / video / video_url)
+ * Cover for a reel draft: { cover_url, thumb_offset } (either may be missing), or {}.
+ *   meta: the draft meta (cover_url / cover / cover_at / video / video_url)
  *   localPath(path): repo path -> absolute path
  *   upload(path, name, type): stores a file on the mock site, returns its URL
  */
-export async function reelCoverUrl(meta, localPath, upload) {
+export async function reelCover(meta, localPath, upload) {
+  const out = {};
+  const at = Number(meta.cover_at);
+  if (meta.cover_at !== undefined && meta.cover_at !== '' && Number.isFinite(at) && at >= 0) out.thumb_offset = Math.round(at * 1000);
   try {
-    if (isHttp(meta.cover_url)) return meta.cover_url;
+    if (isHttp(meta.cover_url)) return { ...out, cover_url: meta.cover_url };
     if (meta.cover) {
-      if (isHttp(meta.cover)) return meta.cover;
+      if (isHttp(meta.cover)) return { ...out, cover_url: meta.cover };
       if (!/\.jpe?g$/i.test(meta.cover)) throw new Error(`cover must be a JPEG: ${meta.cover}`);
-      return await upload(localPath(meta.cover), meta.cover.split('/').pop(), 'image/jpeg');
+      return { ...out, cover_url: await upload(localPath(meta.cover), meta.cover.split('/').pop(), 'image/jpeg') };
     }
+    if (out.thumb_offset !== undefined) return out;   // a time chosen in the thread is enough
     const dir = mkdtempSync(join(tmpdir(), 'cover-'));
     try {
       let video = meta.video && !isHttp(meta.video) ? localPath(meta.video) : '';
       if (!video || !existsSync(video)) {
         const src = meta.video_url || (isHttp(meta.video) ? meta.video : '');
-        if (!src || !hasFfmpeg()) return null;
+        if (!src || !hasFfmpeg()) return out;
         const res = await fetch(src, { signal: AbortSignal.timeout(60000) });
-        if (!res.ok) return null;
+        if (!res.ok) return out;
         video = join(dir, 'reel.mp4');
         writeFileSync(video, Buffer.from(await res.arrayBuffer()));
       }
-      const jpg = autoCover(video, dir);
-      if (!jpg) return null;
-      const name = `${meta.agent_id || 'reel'}-cover.jpg`;
-      return await upload(jpg, name, 'image/jpeg');
+      const pick = autoCover(video, dir);
+      if (!pick) return out;
+      out.thumb_offset = Math.round(pick.at * 1000);
+      out.cover_url = await upload(pick.path, `${meta.agent_id || 'reel'}-cover.jpg`, 'image/jpeg');
+      return out;
     } finally {
       rmSync(dir, { recursive: true, force: true });
     }
   } catch (e) {
     console.log(`⚠️ Reel cover skipped: ${e.message}`);
-    return null;
+    return out;
   }
 }

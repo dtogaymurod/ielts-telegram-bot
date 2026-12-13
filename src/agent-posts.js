@@ -41,7 +41,7 @@ import { fileURLToPath } from 'url';
 import { callApi, sendLocalPhoto, sendDocument, sendDocumentGroup, setTargetChat } from './telegram.js';
 import { MULTILEVEL_CHANNEL_ID } from './multilevel.js';
 import { isReelPost, isReelDraft, showReel, showCameraReel, attachVoice, attachCamera, sendVideo } from './agent-reels.js';
-import { reelCoverUrl } from './reel-cover.js';
+import { reelCover } from './reel-cover.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -194,7 +194,7 @@ export function prepareAgentDrafts(date, adminId, only = '') {
     .map((post) => {
       const channel = CHANNELS[post.channel];
       const meta = { agent_id: post.id, channel: post.channel, format: post.format || 'post', rev: post.rev || 1, images: post.images || [] };
-      if (isReelPost(post)) { meta.video = post.video || ''; meta.script = post.script || ''; if (post.camera === true) { meta.camera = true; meta.hook = post.hook || ''; } meta.segments = Array.isArray(post.segments) ? post.segments : []; if (post.reel_spec) meta.reel_spec = post.reel_spec; if (post.cover) meta.cover = post.cover; if (post.cover_url) meta.cover_url = post.cover_url; }
+      if (isReelPost(post)) { meta.video = post.video || ''; meta.script = post.script || ''; if (post.camera === true) { meta.camera = true; meta.hook = post.hook || ''; } meta.segments = Array.isArray(post.segments) ? post.segments : []; if (post.reel_spec) meta.reel_spec = post.reel_spec; if (post.cover) meta.cover = post.cover; if (post.cover_url) meta.cover_url = post.cover_url; if (post.cover_at !== undefined) meta.cover_at = post.cover_at; }
       const rev = meta.rev > 1 ? ` · ${meta.rev}-variant` : '';
       return {
         slot: agentSlot(post),
@@ -422,11 +422,11 @@ export async function publishInstagramDraft(draft, date) {
     // with the teacher's voice if one was sent, otherwise the silent subtitled reel
     const video = draft.meta.video_url || await uploadMedia(localPath(draft.meta.video), draft.meta.video.split('/').pop(), 'video/mp4');
     // cover: the thread-made closed-mouth picture, else an automatic quiet frame (never the first frame)
-    const cover = await reelCoverUrl({ ...draft.meta, video_url: video }, localPath, uploadMedia);
+    const cover = await reelCover({ ...draft.meta, video_url: video }, localPath, uploadMedia);
     const queuedReel = await siteCall('/api/x/ig', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ ref: `${date}-${draft.meta.agent_id}-r${draft.meta.rev || 1}`, kind: 'reels', caption: plainCaption(draft.meta.caption), video_url: video, ...(cover ? { cover_url: cover } : {}) }),
+      body: JSON.stringify({ ref: `${date}-${draft.meta.agent_id}-r${draft.meta.rev || 1}`, kind: 'reels', caption: plainCaption(draft.meta.caption), video_url: video, ...cover }),
     });
     if (queuedReel.status !== 409 && !queuedReel.data.ok) throw new Error(`Instagram queue refused (${queuedReel.status}): ${queuedReel.data.error || '?'}`);
     return;
