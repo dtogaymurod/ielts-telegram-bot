@@ -3,7 +3,7 @@ name: IELTS Review (preview & reminder)
 on:
   # Started by the external timer (cron-job.org → workflow_dispatch), see docs/TIMER_SETUP.md.
   #   21:00 Tashkent — mode: preview (tomorrow's posts go to the admin with ✅ / ❌ buttons)
-  #   09:00 Tashkent — mode: remind  (reminder for posts still waiting; Sunday also the camera pack, Tuesday its reminder)
+  #   09:00 Tashkent — mode: remind  (reminder for posts still waiting; Sunday also the weekly questions. Camera reels are not sent by the bot since 2026-12-13)
   #   mode: listen — only answers button taps; started by the post workflows
   #   when they finish, and by itself when a listening run hits the 6h limit.
   # After sending, every mode stays online until shortly before the next post

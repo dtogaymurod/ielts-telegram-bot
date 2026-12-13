@@ -497,14 +497,8 @@ async function publishDueAgentPosts(state) {
     // the admin taps ✅ (a "post it now" reel is previewed after its time has passed).
     if (draft.status !== 'approved') continue;
     // a camera reel waits for the teacher's video (the rest of the day), with one reminder
-    if (draft.meta?.camera && !draft.meta.video_url) {
-      if (!draft.camera_reminded) {
-        draft.camera_reminded = true;
-        changed = true;
-        try { await sendAdmin(`🎥 ${draft.label}: vaqti keldi, lekin video yo‘q. "Kamera matni" xabariga javob qilib videoni yuboring, kelishi bilan chiqadi.`); } catch {}
-      }
-      continue;
-    }
+    // (no reminder since 2026-12-13: camera reels are handled in the Claude project thread)
+    if (draft.meta?.camera && !draft.meta.video_url) continue;
     try {
       if (isInstagramDraft(draft)) await publishInstagramDraft(draft, tashkentDate());
       else if (isStoryDraft(draft)) await deliverStoryDraft(draft, ADMIN_ID);
@@ -664,7 +658,7 @@ export async function markPublished(state, slot) {
 /** 09:00: remind about today's posts that still wait for an answer. */
 async function remind(state) {
   const today = tashkentDate();
-  const waiting = Object.entries(state.drafts).filter(([key, d]) => key.startsWith(today) && d.status === 'pending');
+  const waiting = Object.entries(state.drafts).filter(([key, d]) => key.startsWith(today) && d.status === 'pending' && !d.meta?.camera);
   for (const [key, draft] of waiting) {
     const message = await sendAdmin(`⏰ <b>Eslatma:</b> bugungi ${draft.slot} posti hali tasdiqlanmagan.\nTasdiqlamasangiz, kanalga chiqmaydi.`, {
       reply_to_message_id: draft.buttons_message_id,
@@ -677,8 +671,8 @@ async function remind(state) {
   // the weekly camera pack goes out with Sunday's 09:00 run, its reminder with Tuesday's
   const weekday = dateAt(today).getUTCDay();
   try {
-    if (weekday === 0) await sendCameraPack(state);
-    if (weekday === 2) await remindCameraPack(state);
+    // camera reels moved to the Claude project thread (2026-12-13): Sunday keeps only the weekly questions
+    if (weekday === 0) await askWeekly(state);
   } catch (error) {
     console.error(`⚠️ Camera pack step failed: ${error.message}`);
     try { await sendAdmin(`⚠️ Kamera paketini yuborib bölmadi: ${error.message}`); } catch {}
