@@ -154,26 +154,6 @@
       "source": "wallpaper set, Dilshod 2026-12-04: twice a week, keep until posted"
     },
     {
-      "id": "12-06-tgn-a",
-      "date": "2026-12-06",
-      "time": "07:54",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "IELTS essay'ga sarlavha kerak emas. Lekin mockimdagi Writing javoblarida buni hali ham uçrataman: essay tepasida \"Rural People Moving to Cities\" kabi qator turadi.\n\nExaminer sarlavhaga ball bermaydi, faqat vaqtingiz ketadi. Task 2 töğridan-töğri introduction bilan boşlanadi: savolni öz sözlaringiz bilan qayta aytasiz va fikringizni yozasiz.\n\nMasalan: \"More and more people are leaving the countryside for big cities. In my opinion, this trend brings more problems than benefits.\"\n\nBugun mock yozayotgan bölsangiz, birinçi qatorga bir qarab qöying.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-06-tgn-b",
-      "date": "2026-12-06",
-      "time": "21:31",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "Can I use contractions like it's and don't in IELTS Writing? I get this question a lot.\n\nIn Speaking, yes, please do. \"It's\", \"I don't\" and \"I've never\" sound natural. Saying \"I do not think so\" every time makes you sound stiff.\n\nIn Writing, I would avoid them. Both tasks are formal, so write \"it is\", \"do not\", \"cannot\". In my mock answers I still see sentences like \"overall, it's clear that...\". It should be \"Overall, it is clear that...\", with a capital O as well.\n\nOpen your last essay and look for it's, don't or can't. Change every one you find.",
-      "images": [],
-      "rev": 1
-    },
-    {
       "id": "12-07-tgn-a",
       "date": "2026-12-07",
       "time": "08:17",
@@ -418,6 +398,16 @@
       "channel": "tg_english",
       "format": "tg_post",
       "caption": "If you wrote the mock today, here is what I'd do when your results come in: don't start with the overall band.\n\nThe overall band is an average, and averages hide things. The same band can sit on top of a strong Reading and a weak Writing, and those two need very different weeks.\n\nSo find your lowest section first. Then look inside it: which task, which question type, what kind of mistake keeps coming back. That is where next week's practice goes.\n\nAnd if you left Writing empty today, you already know which section it is.",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-14-tgn-a",
+      "date": "2026-12-14",
+      "time": "08:23",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "6-dekabrdagi mockimda Writing yozganlarning taxminan 10 tadan 8 tasida vergul yoki böşliq xatosi bor edi. Imlodan keyin eng köp çiqqan xatolardan biri.\n\nIkki misol:\n\"5%.However\" → \"5%. However,\"\n\"students,accounting\" → \"students, accounting\"\n\nQoida oddiy: nuqta va verguldan keyin bitta böşliq, oldidan böşliq yöq. Gap boşidagi However'dan keyin esa vergul.\n\nMenimça, sababi telefon. Telefonda klaviatura böşliqni köpinça özi qöyadi, kompyuterda esa heç kim qöymaydi. CD IELTS'da javobni kompyuterda yozasiz, şuning uçun bu odatni hozirdan kompyuterda maşq qiling.",
       "images": [],
       "rev": 1
     }

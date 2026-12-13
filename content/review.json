@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953162,
+  "last_update_id": 111953163,
   "drafts": {
     "2026-11-29 12:00": {
       "date": "2026-11-29",
@@ -1321,10 +1321,11 @@
         "kind": "weekly",
         "index": 3
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-12T16:01:35.388Z",
       "buttons_message_id": 735,
-      "decided_at": "2026-12-12T16:08:53.098Z"
+      "decided_at": "2026-12-12T16:08:53.098Z",
+      "published_at": "2026-12-13T07:01:24.010Z"
     },
     "2026-12-13 18:00": {
       "date": "2026-12-13",
@@ -1336,10 +1337,11 @@
         "photo": "AgACAgIAAxkDAAIC4Wsdb-Cg4w5HRjP5PT6SfcFumw1fAAKxI2sbD0joSO0MKKlNqp2sAQADAgADdwADPQQ",
         "caption": "<b>used to</b>\n\nIzohda used to bilan bolaligingiz haqida bitta gap yozing 👇\n\n✅ I <b>used to</b> play football every day. (endi öynamayman)\n❓ <b>Did you use to</b> live in a village?\n❌ I <b>didn't use to</b> like vegetables.\n💡 Speaking'da bolaligingiz haqida söraşsa, juda qöl keladi\n\nQaysi biri siz uçun yangi böldi? Izohda yozing 👇"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-12T16:01:36.966Z",
       "buttons_message_id": 738,
-      "decided_at": "2026-12-12T16:08:59.545Z"
+      "decided_at": "2026-12-12T16:08:59.545Z",
+      "published_at": "2026-12-13T13:00:24.033Z"
     },
     "2026-12-13 07:53 12-13-tgn-a": {
       "date": "2026-12-13",
@@ -1680,7 +1682,7 @@
     }
   ],
   "multilevel": {
-    "next": 27
+    "next": 28
   },
   "ask": {
     "message_id": 755,
