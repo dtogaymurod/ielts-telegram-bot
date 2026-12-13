@@ -599,7 +599,10 @@
       },
       "status": "pending",
       "created_at": "2026-12-06T11:04:06.746Z",
-      "buttons_message_id": 575
+      "buttons_message_id": 575,
+      "extra_button_ids": [
+        745
+      ]
     },
     "2026-12-06 12:00": {
       "date": "2026-12-06",
@@ -1374,6 +1377,50 @@
       "created_at": "2026-12-12T16:01:38.067Z",
       "buttons_message_id": 744,
       "decided_at": "2026-12-12T16:09:56.867Z"
+    },
+    "2026-12-16 09:00 2026-12-16-ig-reel-1": {
+      "date": "2026-12-16",
+      "slot": "09:00 2026-12-16-ig-reel-1",
+      "label": "Chorshanba, 16.12 · 09:00 2026-12-16-ig-reel-1 · 📸 Agent · Instagram @dilshod.ustoz · reels",
+      "meta": {
+        "agent_id": "2026-12-16-ig-reel-1",
+        "channel": "ig_ustoz",
+        "format": "reels",
+        "rev": 1,
+        "images": [],
+        "video": "",
+        "script": "Mockni faqat yakşanba topşirsa böladimi?\nYaqinda botimga şu savolni yozişdi.\nYöq, faqat yakşanba emas.\nKabinetingizda har hafta bitta bepul mock turadi.\nListening, Reading va Writing.\nIstalgan kuni, özingizga qulay vaqtda işlaysiz.\nHar dushanba yangisi oçiladi.\nYakşanba esa alohida, Mock kuni.\nBu haftaniki hali kabinetingizda.\nHavola profilda.",
+        "camera": true,
+        "hook": "Mockni faqat yakşanba topşirsa böladimi?",
+        "segments": [],
+        "caption": "\"Can I take the mock on a day other than Sunday?\"\n\nYes. There is one free mock in your cabinet every week: Listening, Reading and Writing. Take it on any day, at any time. A new one opens every Monday.\n\nHar hafta kabinetingizda bitta bepul mock bor, istalgan kuni işlang. ielts.dilshodustoz.uz (havola profilda)\n\n#IELTS #IELTSmock #CDIELTS #ingliztili",
+        "voice_prompt_id": 749
+      },
+      "status": "pending",
+      "created_at": "2026-12-13T04:01:28.698Z",
+      "buttons_message_id": 750
+    },
+    "2026-12-20 09:00 2026-12-20-ig-reel-2": {
+      "date": "2026-12-20",
+      "slot": "09:00 2026-12-20-ig-reel-2",
+      "label": "Yakshanba, 20.12 · 09:00 2026-12-20-ig-reel-2 · 📸 Agent · Instagram @dilshod.ustoz · reels",
+      "meta": {
+        "agent_id": "2026-12-20-ig-reel-2",
+        "channel": "ig_ustoz",
+        "format": "reels",
+        "rev": 1,
+        "images": [],
+        "video": "",
+        "script": "Task 1 da qança köp raqam yozsangiz, şunça yaxşi. Afsona.\nÖtgan mockda Task 1 yozganlarning taxminan 3 tadan 2 tasida raqam yoki ma'lumot grafikka mos kelmadi.\nBoşqa son, boşqa yil yoki boşqa birlik.\nExaminer raqamlaringizni sanamaydi.\nU raqam töğrimi va eng muhimini tanladingizmi, şunga qaraydi.\nHamma raqamni köçirmang.\nEng kattasi, eng kiçigi va eng katta özgariş. Şu yetadi.\nYozib bölgaç, har bir raqamni grafik bilan bir marta solişitiring.\nSiz Task 1 da neçta raqam yozasiz?",
+        "camera": true,
+        "hook": "Task 1 da köp raqam = yuqori ball?",
+        "segments": [],
+        "caption": "Myth: the more numbers you put in Task 1, the higher your score.\n\nIn my last mock, about 2 in 3 Task 1 answers had a number or detail that did not match the chart.\n\nYou don't need every number. Pick the key ones: the highest, the lowest and the biggest change. Then check each one against the chart before you finish.\n\nMultilevel'ga tayyorlanyapsizmi? Telegram: @dilshod_multilevel\n\n#IELTS #IELTSWriting #WritingTask1 #ingliztili",
+        "voice_prompt_id": 753
+      },
+      "status": "pending",
+      "created_at": "2026-12-13T04:01:29.258Z",
+      "buttons_message_id": 754
     }
   },
   "imported": [
@@ -1636,7 +1683,7 @@
     "next": 27
   },
   "ask": {
-    "message_id": 576,
-    "sent_at": "2026-12-06T11:04:07.108Z"
+    "message_id": 755,
+    "sent_at": "2026-12-13T04:01:29.544Z"
   }
 }
