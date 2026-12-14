@@ -2,25 +2,6 @@
   "_note": "Posts written by the SMM agents (repo dilshodustoz/smm-agents), already checked by the Muharrir agent. Shown at the 21:00 review with ✅ / ❌ / ✏️ (src/agent-posts.js). channel: tg_english | tg_multilevel | ig_ustoz. Telegram posts are published by the listener at their time; approved ig_ustoz posts are handed by the listener to the mock site's Instagram queue (pictures: JPEG files in content/agent-media/).",
   "posts": [
     {
-      "id": "wp-1-odat",
-      "date": "2026-12-07",
-      "time": "21:24",
-      "channel": "tg_english",
-      "format": "wallpaper",
-      "caption": "Made a few wallpapers for my students. This is the first one.\n\nBand 7 doesn't come from one good week. It comes from showing up on the boring days too.\n\nPhone and laptop versions below. Set it and let it remind you every time you unlock your screen.",
-      "images": [
-        "content/wallpapers/dilshod-ustoz-1-odat-phone.jpg",
-        "content/wallpapers/dilshod-ustoz-1-odat-laptop.jpg"
-      ],
-      "files": [
-        "content/wallpapers/dilshod-ustoz-1-odat-phone.jpg",
-        "content/wallpapers/dilshod-ustoz-1-odat-laptop.jpg"
-      ],
-      "files_caption": "Full quality files: phone + laptop. Tap to download.",
-      "rev": 1,
-      "source": "wallpaper set, Dilshod 2026-12-04: twice a week, keep until posted"
-    },
-    {
       "id": "wp-2-zinapoya",
       "date": "2026-12-10",
       "time": "21:41",
@@ -202,26 +183,6 @@
       "hook": "Task 1 da overview qayerga yoziladi?",
       "script": "Task 1 da overview qayerga yoziladi?\nJavob oddiy.\nOverview kirişdan keyin keladi: ikkinçi abzas yoki kirişning oxiri.\nIkki gap yetadi.\nUnda raqam yöq. Faqat eng katta trend va eng katta farq.\nMasalan: \"Overall, car use rose steadily, while bus use fell.\"\nOverview bölmasa, Task Achievement'da 5 dan yuqori ball oliş qiyin.\nRaqamlar keyingi abzaslarga qoladi.\nOxirgi Task 1 ingizni oçing: overview bormi?",
       "caption": "Where does the overview go in Task 1?\n\nRight after the introduction: as your second paragraph or the end of the introduction. Two sentences, no numbers, just the main trend and the biggest difference.\n\n\"Overall, car use rose steadily, while bus use fell.\"\n\nWithout a clear overview, it's hard to get above 5 for Task Achievement. Keep the numbers for the body paragraphs.\n\nCheck your last Task 1. Is there an overview?\n\n#IELTS #IELTSWriting #WritingTask1 #ingliztili",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-07-tgn-a",
-      "date": "2026-12-07",
-      "time": "08:17",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "Oxirgi mockimda Writing yozganlarning deyarli 10 tadan 9 tasida kamida bitta imlo xatosi çiqdi.\n\nMenimça, köpinça söz bilmaganidan emas, şoşilganidan. Yozib tugatgunça vaqt ham tugaydi, qayta öqişga fursat qolmaydi.\n\nBitta odat: Writing tugaşiga 3 daqiqa qolganda yozişni töxtating va faqat imloni tekşiring. Grammatika ham, mazmun ham emas, faqat sözlar. Ayniqsa uzun sözlar: \"environment\", \"government\", \"necessary\".\n\nSpelling Lexical Resource bahosiga kiradi. 3 daqiqa bunga arziydi.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-07-tgn-b",
-      "date": "2026-12-07",
-      "time": "22:34",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "A mistake I saw again in my mock Writing papers: \"their homeworks\".\n\nHomework has no plural. The same goes for information, advice and research. No -s at the end, and no \"a\" in front.\n\nSo not \"a homework\" or \"many informations\", but \"some homework\", \"a lot of information\", \"a piece of advice\".\n\nIf you really need to count them, add a word: \"two pieces of advice\", \"three homework assignments\".\n\nOpen your last essay and look for these four words. Did any of them get an -s?",
       "images": [],
       "rev": 1
     },
@@ -486,6 +447,46 @@
       "channel": "tg_english",
       "format": "tg_post",
       "caption": "6-dekabrdagi mockimda Writing yozganlarning taxminan 10 tadan 8 tasida vergul yoki böşliq xatosi bor edi. Imlodan keyin eng köp çiqqan xatolardan biri.\n\nIkki misol:\n\"5%.However\" → \"5%. However,\"\n\"students,accounting\" → \"students, accounting\"\n\nQoida oddiy: nuqta va verguldan keyin bitta böşliq, oldidan böşliq yöq. Gap boşidagi However'dan keyin esa vergul.\n\nMenimça, sababi telefon. Telefonda klaviatura böşliqni köpinça özi qöyadi, kompyuterda esa heç kim qöymaydi. CD IELTS'da javobni kompyuterda yozasiz, şuning uçun bu odatni hozirdan kompyuterda maşq qiling.",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-15-tgn-a",
+      "date": "2026-12-15",
+      "time": "07:46",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "10 ta Writing'dan 8 tasida bir xil turdagi xato bor edi: artikl yoki birlik/köplik. Bu 6-dekabrdagi mockim.\n\nMocklarimdan ikki misol, ikkalasi teskari:\n\"the average number of hour\" → \"the average number of hours\"\n\"confidence and courages\" → \"confidence and courage\"\n\nBirinçisida -s yetişmayapti, ikkinçisida ortiqça. Courage sanalmaydigan ot, unga -s qöşilmaydi.\n\nYozib bölgaç, har bir otda bir soniya töxtang va özingizdan sörang: bitta mi, köp mi, umuman sanaladimi? Şu bitta savol ikkala xatoni ham uşlaydi.",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-15-tgn-b",
+      "date": "2026-12-15",
+      "time": "22:08",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "Stuff or staff? One letter, and the meaning changes completely.\n\nIn my last mock someone wrote \"helpfulness of stuff\". I'm fairly sure they meant people, not things.\n\nStaff = the people who work somewhere: teachers, nurses, librarians.\nStuff = things, and it's informal: \"Put your stuff on the desk.\"\n\nSo in an essay you'll almost never need \"stuff\" at all. If you mean the people, it's staff.\n\nWhich pair of words do you always mix up? Tell me, and I'll write about it.",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "2026-12-15-tg-1",
+      "date": "2026-12-15",
+      "time": "15:00",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "On the computer-delivered test you don't have to count your words. The word count is on the screen, and it changes as you type.\n\nUse it. A Task 2 essay under 250 words loses marks in Task Response, and a Task 1 answer under 150 loses them in Task Achievement. There is no spell-check, though, so the counter is the only help the screen gives you.\n\nMy rule: look at it twice. Once after your second body paragraph, and once before you move on. At 230? Add one more example, not a longer introduction.\n\nWhat surprised you most the first time you saw the computer screen?",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "2026-12-15-tgml-1",
+      "date": "2026-12-15",
+      "time": "14:30",
+      "channel": "tg_multilevel",
+      "format": "tg_post",
+      "caption": "Speaking'da savolni eşitdingiz, kallangiz esa böm-böş. Jim qolsangiz, examiner faqat sukutni eşitadi.\n\n2–3 soniya yutiş uçun iboralar bor. Ular javob emas, faqat öylayotganingizni körsatadi:\n\n<i>That's an interesting question.</i> Deyarli har savolga mos.\n<i>Let me think about it for a second.</i> Qiyin yoki kutilmagan savolda.\n<i>I've never really thought about it, but...</i> Mavzu notaniş bölsa, \"but\" dan keyin darhol fikr ayting.\n\nBitta qoida: bitta javobda bittasi, bir marta. Har savolni şunday boşlasangiz, yodlangan ibora darrov seziladi.\n\nSpeaking'dan qörqadigan dösingizga yuboring.",
       "images": [],
       "rev": 1
     }
