@@ -1,52 +1,6 @@
 {
-  "last_update_id": 111953163,
+  "last_update_id": 111953168,
   "drafts": {
-    "2026-11-29 12:00": {
-      "date": "2026-11-29",
-      "slot": "12:00",
-      "label": "Yakshanba, 29.11 · 12:00 · Hafta testi",
-      "meta": {
-        "kind": "weekly",
-        "index": 2
-      },
-      "status": "published",
-      "created_at": "2026-11-28T16:00:02.413Z",
-      "buttons_message_id": 466,
-      "decided_at": "2026-11-28T16:03:53.704Z",
-      "published_at": "2026-11-29T06:59:27.710Z"
-    },
-    "2026-11-29 19:30": {
-      "date": "2026-11-29",
-      "slot": "19:30",
-      "label": "Yakshanba, 29.11 · 19:30 · Kundalik post (LISTENING)",
-      "meta": {
-        "type": "skill",
-        "skill": "listening",
-        "bank_index": 3,
-        "title": "A name spelled out loud"
-      },
-      "status": "published",
-      "created_at": "2026-11-28T16:00:03.961Z",
-      "buttons_message_id": 469,
-      "decided_at": "2026-11-28T16:03:58.124Z",
-      "published_at": "2026-11-29T14:29:13.190Z"
-    },
-    "2026-11-29 18:00": {
-      "date": "2026-11-29",
-      "slot": "18:00",
-      "label": "Yakshanba, 29.11 · 18:00 · 🟢 Multilevel kanal · Esse kirişini yoziş (bazada 398 ta qoldi)",
-      "meta": {
-        "multilevel_index": 16,
-        "post_id": "ml_017",
-        "photo": "AgACAgIAAxkDAAIB12sK-oVznXl14eUwBHmMesZrTrCmAAKVI2sbkDJZSMNZbCCK9_l1AQADAgADdwADPQQ",
-        "caption": "<b>Esse kirişini yoziş</b>\n\nKiriş qisqa va aniq bölsa, imtihonçi darrov fikringizni tuşunadi ✍️\n\n1. Mavzuni <b>öz sözingiz bilan</b> qayta ayting\n2. Fikringizni aniq bildiring: <b>I believe that</b> ...\n❌ Topşiriqni sözma-söz köçirmang\n💡 Kirişda misol keltirmang, ularni <b>asosiy qismga</b> qoldiring\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
-      },
-      "status": "published",
-      "created_at": "2026-11-28T16:00:05.448Z",
-      "buttons_message_id": 472,
-      "decided_at": "2026-11-28T16:04:03.693Z",
-      "published_at": "2026-11-29T13:00:47.526Z"
-    },
     "2026-11-30 12:00": {
       "date": "2026-11-30",
       "slot": "12:00",
@@ -1375,10 +1329,11 @@
         "caption": "If you wrote the mock today, here is what I'd do when your results come in: don't start with the overall band.\n\nThe overall band is an average, and averages hide things. The same band can sit on top of a strong Reading and a weak Writing, and those two need very different weeks.\n\nSo find your lowest section first. Then look inside it: which task, which question type, what kind of mistake keeps coming back. That is where next week's practice goes.\n\nAnd if you left Writing empty today, you already know which section it is.",
         "photos": []
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-12T16:01:38.067Z",
       "buttons_message_id": 744,
-      "decided_at": "2026-12-12T16:09:56.867Z"
+      "decided_at": "2026-12-12T16:09:56.867Z",
+      "published_at": "2026-12-13T16:16:32.598Z"
     },
     "2026-12-16 09:00 2026-12-16-ig-reel-1": {
       "date": "2026-12-16",
@@ -1423,6 +1378,96 @@
       "status": "pending",
       "created_at": "2026-12-13T04:01:29.258Z",
       "buttons_message_id": 754
+    },
+    "2026-12-14 12:00": {
+      "date": "2026-12-14",
+      "slot": "12:00",
+      "label": "Dushanba, 14.12 · 12:00 · Red flag / Green flag #3",
+      "meta": {
+        "kind": "redflag",
+        "index": 2
+      },
+      "status": "published",
+      "created_at": "2026-12-13T16:01:37.973Z",
+      "buttons_message_id": 758,
+      "decided_at": "2026-12-13T16:03:11.878Z",
+      "published_at": "2026-12-14T07:01:22.070Z"
+    },
+    "2026-12-14 17:00": {
+      "date": "2026-12-14",
+      "slot": "17:00",
+      "label": "Dushanba, 14.12 · 17:00 · 🎥 Dumaloq video (navbatda 30 ta)",
+      "meta": {
+        "video_id": "d-17H6KS7ujybIxT0qQQ3iQBM6zfKLAMGpX"
+      },
+      "status": "published",
+      "created_at": "2026-12-13T16:01:38.596Z",
+      "buttons_message_id": 761,
+      "decided_at": "2026-12-13T16:03:14.223Z",
+      "published_at": "2026-12-14T12:00:12.155Z"
+    },
+    "2026-12-14 18:00": {
+      "date": "2026-12-14",
+      "slot": "18:00",
+      "label": "Dushanba, 14.12 · 18:00 · 🟢 Multilevel kanal · Vaqt yutiş iboralari (bazada 386 ta qoldi)",
+      "meta": {
+        "multilevel_index": 28,
+        "post_id": "ml_029",
+        "photo": "AgACAgIAAxkDAAIC-2sewWOORuc9_Ri_8fpkA5IKkmHAAAJWJGsb-6XxSCP9R2Vp_WeUAQADAgADeQADPQQ",
+        "caption": "<b>Vaqt yutiş iboralari</b>\n\nJim turişdan köra şu iboralardan birini aytiş yaxşiroq. Lekin har savolda emas 😉\n\n💬 <b>That's an interesting question.</b>\n💬 <b>Let me think for a second.</b>\n💬 <b>I've never really thought about it, but</b> ...\n❌ Uzoq <b>jim turiş</b> yoki <b>eee...</b> deyiş\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
+      },
+      "status": "rejected",
+      "created_at": "2026-12-13T16:01:39.910Z",
+      "buttons_message_id": 764,
+      "decided_at": "2026-12-13T16:03:27.311Z"
+    },
+    "2026-12-14 08:23 12-14-tgn-a": {
+      "date": "2026-12-14",
+      "slot": "08:23 12-14-tgn-a",
+      "label": "Dushanba, 14.12 · 08:23 12-14-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-14-tgn-a",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "6-dekabrdagi mockimda Writing yozganlarning taxminan 10 tadan 8 tasida vergul yoki böşliq xatosi bor edi. Imlodan keyin eng köp çiqqan xatolardan biri.\n\nIkki misol:\n\"5%.However\" → \"5%. However,\"\n\"students,accounting\" → \"students, accounting\"\n\nQoida oddiy: nuqta va verguldan keyin bitta böşliq, oldidan böşliq yöq. Gap boşidagi However'dan keyin esa vergul.\n\nMenimça, sababi telefon. Telefonda klaviatura böşliqni köpinça özi qöyadi, kompyuterda esa heç kim qöymaydi. CD IELTS'da javobni kompyuterda yozasiz, şuning uçun bu odatni hozirdan kompyuterda maşq qiling.",
+        "photos": []
+      },
+      "status": "published",
+      "created_at": "2026-12-13T16:01:40.364Z",
+      "buttons_message_id": 767,
+      "decided_at": "2026-12-13T16:03:40.673Z",
+      "published_at": "2026-12-14T03:23:46.510Z"
+    },
+    "2026-12-14 21:17 wp-3-takror": {
+      "date": "2026-12-14",
+      "slot": "21:17 wp-3-takror",
+      "label": "Dushanba, 14.12 · 21:17 wp-3-takror · 🤖 Agent · @dilshod_english · wallpaper",
+      "meta": {
+        "agent_id": "wp-3-takror",
+        "channel": "tg_english",
+        "format": "wallpaper",
+        "rev": 1,
+        "images": [
+          "content/wallpapers/dilshod-ustoz-3-takror-phone.jpg",
+          "content/wallpapers/dilshod-ustoz-3-takror-laptop.jpg"
+        ],
+        "caption": "Listen. Read. Write. Speak. Then do it again tomorrow.\n\nThat's honestly the whole method. New wallpaper for your phone and laptop 👇",
+        "photos": [
+          "AgACAgIAAxkDAAIDAWsewWUaLRkqQSs_ybl-99Mo1ptPAAJXJGsb-6XxSP_5-JNKJLh0AQADAgADdwADPQQ",
+          "AgACAgIAAxkDAAIDAmsewWY88GVLTVFdfNxJpLRm92qiAAJYJGsb-6XxSHmz5GiaBssYAQADAgADdwADPQQ"
+        ],
+        "file_ids": [
+          "BQACAgIAAxUHax7BZg9XjX0XXlESZgREyrOjfVwAApKnAAL7pfFIJczhr6gUTVg9BA",
+          "BQACAgIAAxUHax7BZt-qP1VpncTbDS4Cw_AHA6QAApGnAAL7pfFI37z1Rm49oFg9BA"
+        ],
+        "files_caption": "Full quality files: phone + laptop. Tap to download."
+      },
+      "status": "approved",
+      "created_at": "2026-12-13T16:01:43.005Z",
+      "buttons_message_id": 775,
+      "decided_at": "2026-12-13T16:03:54.614Z"
     }
   },
   "imported": [
@@ -1470,13 +1515,6 @@
     "1Pl77KvQg9L2-brFOsyrEG7UlBQ1VaJ8-"
   ],
   "videos": [
-    {
-      "id": "d-17H6KS7ujybIxT0qQQ3iQBM6zfKLAMGpX",
-      "name": "double_question_2_juftliklar",
-      "file_id": "DQACAgIAAxkDAANeavIPzHHrIrYghcPmGBofQ-DaMQYAAgy5AAJwA5FLQx6abPhkKmQ9BA",
-      "duration": 59,
-      "added_at": "2026-11-09T18:24:13.438Z"
-    },
     {
       "id": "d-1ljKXaanjmEJPBMZvYUttBf7u2_xk_nc-",
       "name": "sf3_woman_women",
