@@ -1468,6 +1468,100 @@
       "created_at": "2026-12-13T16:01:43.005Z",
       "buttons_message_id": 775,
       "decided_at": "2026-12-13T16:03:54.614Z"
+    },
+    "2026-12-15 12:00": {
+      "date": "2026-12-15",
+      "slot": "12:00",
+      "label": "Seshanba, 15.12 · 12:00 · Oddiy vs Band 9 #5",
+      "meta": {
+        "kind": "upgrade",
+        "index": 4
+      },
+      "status": "pending",
+      "created_at": "2026-12-14T16:02:05.769Z",
+      "buttons_message_id": 778
+    },
+    "2026-12-15 18:00": {
+      "date": "2026-12-15",
+      "slot": "18:00",
+      "label": "Seshanba, 15.12 · 18:00 · 🟢 Multilevel kanal · Vaqt yutiş iboralari (bazada 386 ta qoldi)",
+      "meta": {
+        "multilevel_index": 28,
+        "post_id": "ml_029",
+        "photo": "AgACAgIAAxkDAAIDDGsgEv6BG7b2HQABK6KUF8t0g35DlwACXSRrG899AUmwtfEssbcbQgEAAwIAA3kAAz0E",
+        "caption": "<b>Vaqt yutiş iboralari</b>\n\nJim turişdan köra şu iboralardan birini aytiş yaxşiroq. Lekin har savolda emas 😉\n\n💬 <b>That's an interesting question.</b>\n💬 <b>Let me think for a second.</b>\n💬 <b>I've never really thought about it, but</b> ...\n❌ Uzoq <b>jim turiş</b> yoki <b>eee...</b> deyiş\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
+      },
+      "status": "pending",
+      "created_at": "2026-12-14T16:02:07.155Z",
+      "buttons_message_id": 781
+    },
+    "2026-12-15 07:46 12-15-tgn-a": {
+      "date": "2026-12-15",
+      "slot": "07:46 12-15-tgn-a",
+      "label": "Seshanba, 15.12 · 07:46 12-15-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-15-tgn-a",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "10 ta Writing'dan 8 tasida bir xil turdagi xato bor edi: artikl yoki birlik/köplik. Bu 6-dekabrdagi mockim.\n\nMocklarimdan ikki misol, ikkalasi teskari:\n\"the average number of hour\" → \"the average number of hours\"\n\"confidence and courages\" → \"confidence and courage\"\n\nBirinçisida -s yetişmayapti, ikkinçisida ortiqça. Courage sanalmaydigan ot, unga -s qöşilmaydi.\n\nYozib bölgaç, har bir otda bir soniya töxtang va özingizdan sörang: bitta mi, köp mi, umuman sanaladimi? Şu bitta savol ikkala xatoni ham uşlaydi.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-14T16:02:07.751Z",
+      "buttons_message_id": 784
+    },
+    "2026-12-15 14:30 2026-12-15-tgml-1": {
+      "date": "2026-12-15",
+      "slot": "14:30 2026-12-15-tgml-1",
+      "label": "Seshanba, 15.12 · 14:30 2026-12-15-tgml-1 · 🤖 Agent · @dilshod_multilevel · tg_post",
+      "meta": {
+        "agent_id": "2026-12-15-tgml-1",
+        "channel": "tg_multilevel",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Speaking'da savolni eşitdingiz, kallangiz esa böm-böş. Jim qolsangiz, examiner faqat sukutni eşitadi.\n\n2–3 soniya yutiş uçun iboralar bor. Ular javob emas, faqat öylayotganingizni körsatadi:\n\n<i>That's an interesting question.</i> Deyarli har savolga mos.\n<i>Let me think about it for a second.</i> Qiyin yoki kutilmagan savolda.\n<i>I've never really thought about it, but...</i> Mavzu notaniş bölsa, \"but\" dan keyin darhol fikr ayting.\n\nBitta qoida: bitta javobda bittasi, bir marta. Har savolni şunday boşlasangiz, yodlangan ibora darrov seziladi.\n\nSpeaking'dan qörqadigan dösingizga yuboring.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-14T16:02:08.333Z",
+      "buttons_message_id": 787
+    },
+    "2026-12-15 15:00 2026-12-15-tg-1": {
+      "date": "2026-12-15",
+      "slot": "15:00 2026-12-15-tg-1",
+      "label": "Seshanba, 15.12 · 15:00 2026-12-15-tg-1 · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "2026-12-15-tg-1",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "On the computer-delivered test you don't have to count your words. The word count is on the screen, and it changes as you type.\n\nUse it. A Task 2 essay under 250 words loses marks in Task Response, and a Task 1 answer under 150 loses them in Task Achievement. There is no spell-check, though, so the counter is the only help the screen gives you.\n\nMy rule: look at it twice. Once after your second body paragraph, and once before you move on. At 230? Add one more example, not a longer introduction.\n\nWhat surprised you most the first time you saw the computer screen?",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-14T16:02:08.867Z",
+      "buttons_message_id": 790
+    },
+    "2026-12-15 22:08 12-15-tgn-b": {
+      "date": "2026-12-15",
+      "slot": "22:08 12-15-tgn-b",
+      "label": "Seshanba, 15.12 · 22:08 12-15-tgn-b · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-15-tgn-b",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Stuff or staff? One letter, and the meaning changes completely.\n\nIn my last mock someone wrote \"helpfulness of stuff\". I'm fairly sure they meant people, not things.\n\nStaff = the people who work somewhere: teachers, nurses, librarians.\nStuff = things, and it's informal: \"Put your stuff on the desk.\"\n\nSo in an essay you'll almost never need \"stuff\" at all. If you mean the people, it's staff.\n\nWhich pair of words do you always mix up? Tell me, and I'll write about it.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-14T16:02:09.478Z",
+      "buttons_message_id": 793
     }
   },
   "imported": [
