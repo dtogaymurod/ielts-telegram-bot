@@ -1400,10 +1400,11 @@
       "meta": {
         "video_id": "d-17H6KS7ujybIxT0qQQ3iQBM6zfKLAMGpX"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-13T16:01:38.596Z",
       "buttons_message_id": 761,
-      "decided_at": "2026-12-13T16:03:14.223Z"
+      "decided_at": "2026-12-13T16:03:14.223Z",
+      "published_at": "2026-12-14T12:00:12.155Z"
     },
     "2026-12-14 18:00": {
       "date": "2026-12-14",
@@ -1514,13 +1515,6 @@
     "1Pl77KvQg9L2-brFOsyrEG7UlBQ1VaJ8-"
   ],
   "videos": [
-    {
-      "id": "d-17H6KS7ujybIxT0qQQ3iQBM6zfKLAMGpX",
-      "name": "double_question_2_juftliklar",
-      "file_id": "DQACAgIAAxkDAANeavIPzHHrIrYghcPmGBofQ-DaMQYAAgy5AAJwA5FLQx6abPhkKmQ9BA",
-      "duration": 59,
-      "added_at": "2026-11-09T18:24:13.438Z"
-    },
     {
       "id": "d-1ljKXaanjmEJPBMZvYUttBf7u2_xk_nc-",
       "name": "sf3_woman_women",
