@@ -1413,10 +1413,11 @@
         "photo": "AgACAgIAAxkDAAIDDGsgEv6BG7b2HQABK6KUF8t0g35DlwACXSRrG899AUmwtfEssbcbQgEAAwIAA3kAAz0E",
         "caption": "<b>Vaqt yutiş iboralari</b>\n\nJim turişdan köra şu iboralardan birini aytiş yaxşiroq. Lekin har savolda emas 😉\n\n💬 <b>That's an interesting question.</b>\n💬 <b>Let me think for a second.</b>\n💬 <b>I've never really thought about it, but</b> ...\n❌ Uzoq <b>jim turiş</b> yoki <b>eee...</b> deyiş\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-14T16:02:07.155Z",
       "buttons_message_id": 781,
-      "decided_at": "2026-12-14T16:06:34.559Z"
+      "decided_at": "2026-12-14T16:06:34.559Z",
+      "published_at": "2026-12-15T13:00:44.363Z"
     },
     "2026-12-15 07:46 12-15-tgn-a": {
       "date": "2026-12-15",
@@ -1744,7 +1745,7 @@
     }
   ],
   "multilevel": {
-    "next": 28
+    "next": 29
   },
   "ask": {
     "message_id": 755,
