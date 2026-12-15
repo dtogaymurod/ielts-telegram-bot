@@ -1450,10 +1450,11 @@
         "caption": "Speaking'da savolni eşitdingiz, kallangiz esa böm-böş. Jim qolsangiz, examiner faqat sukutni eşitadi.\n\n2–3 soniya yutiş uçun iboralar bor. Ular javob emas, faqat öylayotganingizni körsatadi:\n\n<i>That's an interesting question.</i> Deyarli har savolga mos.\n<i>Let me think about it for a second.</i> Qiyin yoki kutilmagan savolda.\n<i>I've never really thought about it, but...</i> Mavzu notaniş bölsa, \"but\" dan keyin darhol fikr ayting.\n\nBitta qoida: bitta javobda bittasi, bir marta. Har savolni şunday boşlasangiz, yodlangan ibora darrov seziladi.\n\nSpeaking'dan qörqadigan dösingizga yuboring.",
         "photos": []
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-14T16:02:08.333Z",
       "buttons_message_id": 787,
-      "decided_at": "2026-12-14T16:06:41.851Z"
+      "decided_at": "2026-12-14T16:06:41.851Z",
+      "published_at": "2026-12-15T09:30:20.379Z"
     },
     "2026-12-15 15:00 2026-12-15-tg-1": {
       "date": "2026-12-15",
