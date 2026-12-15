@@ -1493,6 +1493,100 @@
       "created_at": "2026-12-14T16:02:09.478Z",
       "buttons_message_id": 793,
       "decided_at": "2026-12-14T16:06:47.848Z"
+    },
+    "2026-12-16 12:00": {
+      "date": "2026-12-16",
+      "slot": "12:00",
+      "label": "Chorshanba, 16.12 · 12:00 · POV (matn) #4",
+      "meta": {
+        "kind": "pov",
+        "index": 3
+      },
+      "status": "pending",
+      "created_at": "2026-12-15T16:01:52.549Z",
+      "buttons_message_id": 799
+    },
+    "2026-12-16 18:00": {
+      "date": "2026-12-16",
+      "slot": "18:00",
+      "label": "Chorshanba, 16.12 · 18:00 · 🟢 Multilevel kanal · Sarlavhani tanlaş (bazada 385 ta qoldi)",
+      "meta": {
+        "multilevel_index": 29,
+        "post_id": "ml_030",
+        "photo": "AgACAgIAAxkDAAIDIWshZHGV4Fd6CNVruKql8Yk9c71HAAJeKGsbz30RSXBjta9PdbqNAQADAgADdwADPQQ",
+        "caption": "<b>Sarlavhani tanlaş</b>\n\nSarlavha butun paragrafning ma'nosini aytadi, bitta detalni emas 🎯\n\n1. Paragrafning <b>birinçi va oxirgi gapini</b> öqing\n2. Asosiy fikrni özingizga <b>bir gap</b> bilan ayting\n3. Unga eng yaqin sarlavhani tanlang\n⚠️ Matndagi söz sarlavhada aynan bölsa, bu <b>tuzoq</b> bölişi mumkin\n\nDöstingizga yuboring, u ham Multilevel topşiryaptimi? 👀"
+      },
+      "status": "pending",
+      "created_at": "2026-12-15T16:01:54.166Z",
+      "buttons_message_id": 802
+    },
+    "2026-12-16 08:12 12-16-tgn-a": {
+      "date": "2026-12-16",
+      "slot": "08:12 12-16-tgn-a",
+      "label": "Chorshanba, 16.12 · 08:12 12-16-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-16-tgn-a",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "A small word went missing in one of the essays from my last mock: \"simply listening a teacher\".\n\nIt should be \"simply listening to a teacher\". Listen needs \"to\" before the person or thing: listen to music, listen to your partner, listen to the recording. Hear doesn't: \"I heard a noise.\" \"Can you hear me?\"\n\nWith no object, there's no \"to\" either: \"Just sit and listen.\"\n\nTry this for a week: learn \"listen to\" as one chunk, never just \"listen\" plus a noun.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-15T16:01:54.775Z",
+      "buttons_message_id": 805
+    },
+    "2026-12-16 13:41 12-16-tgn-c": {
+      "date": "2026-12-16",
+      "slot": "13:41 12-16-tgn-c",
+      "label": "Chorshanba, 16.12 · 13:41 12-16-tgn-c · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-16-tgn-c",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Is \"In my point of view\" correct? Not quite, and it came up again in an essay from my last mock.\n\nIt mixes two phrases that are fine on their own: \"In my view\" and \"From my point of view\". View goes with \"in\", point of view goes with \"from\". \"In my opinion\" is also correct.\n\nOne more thing: use one of them once in Task 2, in the introduction or the conclusion. In every paragraph it starts to sound repetitive.\n\nWhich one do you usually write?",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-15T16:01:55.423Z",
+      "buttons_message_id": 808
+    },
+    "2026-12-16 14:30 2026-12-16-tgml-2": {
+      "date": "2026-12-16",
+      "slot": "14:30 2026-12-16-tgml-2",
+      "label": "Chorshanba, 16.12 · 14:30 2026-12-16-tgml-2 · 🤖 Agent · @dilshod_multilevel · tg_post",
+      "meta": {
+        "agent_id": "2026-12-16-tgml-2",
+        "channel": "tg_multilevel",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Multilevel mockimdagi xatlardan birida şu gap bor edi: <i>I'm happy from this.</i>\n\nÖzbekçada \"bundan xursandman\" deymiz, şuning uçun beixtiyor \"from\" yozilib qoladi. Inglizçada esa <i>happy about this</i> yoki <i>happy with this</i>.\n\nYana bir misol: <i>Thank you for asking our suggestions</i> → <i>Thank you for asking for our suggestions</i>. \"Ask someone\" = kimdandir söramoq, \"ask for something\" = nimanidir söramoq.\n\nBunday sifat va fe'llarni predlogi bilan birga yodlang: happy about, interested in, ask for, depend on.\n\nSiz qaysi predlogda köp adaşasiz?",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-15T16:01:56.076Z",
+      "buttons_message_id": 811
+    },
+    "2026-12-16 21:34 12-16-tgn-b": {
+      "date": "2026-12-16",
+      "slot": "21:34 12-16-tgn-b",
+      "label": "Chorshanba, 16.12 · 21:34 12-16-tgn-b · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-16-tgn-b",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "6-dekabrdagi mockimda Writing yozganlarning taxminan 3 tadan 2 tasida Task 1 dagi kamida bitta raqam yoki ma'lumot grafikdagidan farq qilgan.\n\nBa'zan raqam töğri, lekin ibora uni boşqa ma'noga burib yuboradi. Mockdan bir misol:\n\"make up for 8%\" → \"make up 8%\"\n\n\"Make up\" = taşkil qilmoq: \"Students make up 8% of the total.\" \"Make up for\" esa örnini töldirmoq: \"Nothing can make up for lost time.\"\n\nOdat: Task 1 ni yozib bölgaç, har bir raqamni grafik bilan bittalab solişitiring. Bir daqiqa oladi.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-15T16:01:56.723Z",
+      "buttons_message_id": 814
     }
   },
   "imported": [
