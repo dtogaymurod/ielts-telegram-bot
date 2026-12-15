@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953181,
+  "last_update_id": 111953182,
   "drafts": {
     "2026-12-01 12:00": {
       "date": "2026-12-01",
@@ -1502,9 +1502,10 @@
         "kind": "pov",
         "index": 3
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-15T16:01:52.549Z",
-      "buttons_message_id": 799
+      "buttons_message_id": 799,
+      "decided_at": "2026-12-15T16:30:03.046Z"
     },
     "2026-12-16 18:00": {
       "date": "2026-12-16",
