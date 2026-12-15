@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953174,
+  "last_update_id": 111953175,
   "drafts": {
     "2026-12-01 12:00": {
       "date": "2026-12-01",
@@ -1584,9 +1584,10 @@
         "caption": "6-dekabrdagi mockimda Writing yozganlarning taxminan 3 tadan 2 tasida Task 1 dagi kamida bitta raqam yoki ma'lumot grafikdagidan farq qilgan.\n\nBa'zan raqam töğri, lekin ibora uni boşqa ma'noga burib yuboradi. Mockdan bir misol:\n\"make up for 8%\" → \"make up 8%\"\n\n\"Make up\" = taşkil qilmoq: \"Students make up 8% of the total.\" \"Make up for\" esa örnini töldirmoq: \"Nothing can make up for lost time.\"\n\nOdat: Task 1 ni yozib bölgaç, har bir raqamni grafik bilan bittalab solişitiring. Bir daqiqa oladi.",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-15T16:01:56.723Z",
-      "buttons_message_id": 814
+      "buttons_message_id": 814,
+      "decided_at": "2026-12-15T16:29:26.517Z"
     }
   },
   "imported": [
