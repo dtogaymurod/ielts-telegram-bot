@@ -187,76 +187,6 @@
       "rev": 1
     },
     {
-      "id": "12-08-tgn-a",
-      "date": "2026-12-08",
-      "time": "13:22",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "\"Colour\" yoki \"color\"? IELTS'da ikkalasi ham töğri. Buni menga juda köp söraşadi.\n\nImtihon sizdan British yoki American spelling'dan birini talab qilmaydi. \"Organise\" ham, \"organize\" ham, \"centre\" ham, \"center\" ham qabul qilinadi.\n\nFaqat bitta şart: bir essay içida aralaştirmang. Birinçi abzasda \"colour\", uçinçisida \"color\" bölsa, bu endi tanlov emas, beparvolikka öxşab qoladi.\n\nSiz qaysi birida yozasiz?",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-08-tgn-b",
-      "date": "2026-12-08",
-      "time": "21:43",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "Read this and find the main verb: \"Another reason why they should stop using it because it is expensive.\"\n\nThere isn't one. \"Because\" can't do that job, so the sentence never really finishes. I see this one in my mock Writing answers again and again.\n\nThe fix is short: \"Another reason is that it is expensive.\" If you want to keep \"why\", say \"Another reason why they should stop using it is that it is expensive.\"\n\nAfter \"the reason\" or \"another reason\", go for \"is that\". Check your last body paragraph for this.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "2026-12-08-tg-1",
-      "date": "2026-12-08",
-      "time": "15:00",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "In Listening and Reading there are no half marks for spelling. Write <i>accomodation</i> or <i>goverment</i>, and the answer is wrong, even if you understood the recording perfectly.\n\nOn the computer test there is no spell-check to catch it for you. Nothing turns red.\n\nOne habit: keep the last 2 minutes of Listening and Reading for spelling only. Go through every gap answer and look at double letters first: <i>accommodation</i>, <i>necessary</i>, <i>address</i>.\n\nWhich word do you always get wrong? Write it below.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "2026-12-08-tgml-1",
-      "date": "2026-12-08",
-      "time": "14:30",
-      "channel": "tg_multilevel",
-      "format": "tg_post",
-      "caption": "Multilevel essay'da fikrlar bir-biriga ulanmasa, matn quruq röyxatga öxşab qoladi. Mana 4 ta vaziyat va har biriga bitta boğlovçi:\n\nFikr qöşiş: <i>In addition, online lessons save travel time.</i>\nQarşi fikr: <i>However, not every student has a stable internet connection.</i>\nMisol: <i>For instance, many students in villages still have slow internet.</i>\nXulosa: <i>To sum up, online lessons are useful, but they cannot fully replace classes.</i>\n\nBittasini bir essay'da ikki martadan köp işlatmang, takror darrov körinadi.\n\nMultilevel'ga tayyorlanayotgan dösingizga yuboring.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "2026-12-08-site-en",
-      "date": "2026-12-08",
-      "time": "17:20",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "Bir yangilik, ayniqsa oldin botda yozilganlar uçun.\n\nMocklar endi saytda: ielts.dilshodustoz.uz\n\nQayta röyxatdan ötmaysiz. Saytda \"Telegram orqali kiriş\"ni bosasiz, botda START, keyin brauzerga qaytasiz va kabinet özi oçiladi. Yoki botdagi 👤 Kabinet tugmasi.\n\nKabinetda nima bor:\n– har hafta bitta bepul mock: Listening, Reading, Writing. Haftaning xohlagan kuni işlaysiz\n– yakşanba bepul Mock kuni. Yoziliş endi faqat kabinetdan, botdan emas\n– oldin işlagan mocklaringiz natijalari ham şu yerda\n\nBu haftaning bepul mocki allaqaçon oçiq. Kirib köring, tuşunarsiz joyi bölsa şu yerga yozing.",
-      "button": {
-        "text": "👤 Kabinetni oçiş",
-        "url": "https://ielts.dilshodustoz.uz/"
-      },
-      "images": [],
-      "rev": 1,
-      "approved_in": "thread Promote mocks via site and cabinet, 2026-12-08 17:04"
-    },
-    {
-      "id": "2026-12-08-site-ml",
-      "date": "2026-12-08",
-      "time": "17:20",
-      "channel": "tg_multilevel",
-      "format": "tg_post",
-      "caption": "Multilevel mocklar endi saytda: cefr.dilshodustoz.uz\nMultilevel mocks are now on our website.\n\nQayta röyxatdan ötiş şart emas: \"Telegram orqali kiriş\" → @tddcefrbot → START, kabinet özi oçiladi.\n\nKabinetda:\n🆓 har hafta bitta bepul mock (Listening, Reading, Writing), istalgan kuni\n📅 bepul Mock kunlariga yoziliş faqat kabinetdan\n📊 oldingi natijalaringiz\n\nOne free mock every week, any day you like. Your past results are in your cabinet too.",
-      "button": {
-        "text": "👤 Kabinetni oçiş",
-        "url": "https://cefr.dilshodustoz.uz/"
-      },
-      "images": [],
-      "rev": 1,
-      "approved_in": "thread Promote mocks via site and cabinet, 2026-12-08 17:04"
-    },
-    {
       "id": "12-09-tgn-a",
       "date": "2026-12-09",
       "time": "07:38",
@@ -487,6 +417,46 @@
       "channel": "tg_multilevel",
       "format": "tg_post",
       "caption": "Speaking'da savolni eşitdingiz, kallangiz esa böm-böş. Jim qolsangiz, examiner faqat sukutni eşitadi.\n\n2–3 soniya yutiş uçun iboralar bor. Ular javob emas, faqat öylayotganingizni körsatadi:\n\n<i>That's an interesting question.</i> Deyarli har savolga mos.\n<i>Let me think about it for a second.</i> Qiyin yoki kutilmagan savolda.\n<i>I've never really thought about it, but...</i> Mavzu notaniş bölsa, \"but\" dan keyin darhol fikr ayting.\n\nBitta qoida: bitta javobda bittasi, bir marta. Har savolni şunday boşlasangiz, yodlangan ibora darrov seziladi.\n\nSpeaking'dan qörqadigan dösingizga yuboring.",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-16-tgn-a",
+      "date": "2026-12-16",
+      "time": "08:12",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "A small word went missing in one of the essays from my last mock: \"simply listening a teacher\".\n\nIt should be \"simply listening to a teacher\". Listen needs \"to\" before the person or thing: listen to music, listen to your partner, listen to the recording. Hear doesn't: \"I heard a noise.\" \"Can you hear me?\"\n\nWith no object, there's no \"to\" either: \"Just sit and listen.\"\n\nTry this for a week: learn \"listen to\" as one chunk, never just \"listen\" plus a noun.",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-16-tgn-b",
+      "date": "2026-12-16",
+      "time": "21:34",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "6-dekabrdagi mockimda Writing yozganlarning taxminan 3 tadan 2 tasida Task 1 dagi kamida bitta raqam yoki ma'lumot grafikdagidan farq qilgan.\n\nBa'zan raqam töğri, lekin ibora uni boşqa ma'noga burib yuboradi. Mockdan bir misol:\n\"make up for 8%\" → \"make up 8%\"\n\n\"Make up\" = taşkil qilmoq: \"Students make up 8% of the total.\" \"Make up for\" esa örnini töldirmoq: \"Nothing can make up for lost time.\"\n\nOdat: Task 1 ni yozib bölgaç, har bir raqamni grafik bilan bittalab solişitiring. Bir daqiqa oladi.",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-16-tgn-c",
+      "date": "2026-12-16",
+      "time": "13:41",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "Is \"In my point of view\" correct? Not quite, and it came up again in an essay from my last mock.\n\nIt mixes two phrases that are fine on their own: \"In my view\" and \"From my point of view\". View goes with \"in\", point of view goes with \"from\". \"In my opinion\" is also correct.\n\nOne more thing: use one of them once in Task 2, in the introduction or the conclusion. In every paragraph it starts to sound repetitive.\n\nWhich one do you usually write?",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "2026-12-16-tgml-2",
+      "date": "2026-12-16",
+      "time": "14:30",
+      "channel": "tg_multilevel",
+      "format": "tg_post",
+      "caption": "Multilevel mockimdagi xatlardan birida şu gap bor edi: <i>I'm happy from this.</i>\n\nÖzbekçada \"bundan xursandman\" deymiz, şuning uçun beixtiyor \"from\" yozilib qoladi. Inglizçada esa <i>happy about this</i> yoki <i>happy with this</i>.\n\nYana bir misol: <i>Thank you for asking our suggestions</i> → <i>Thank you for asking for our suggestions</i>. \"Ask someone\" = kimdandir söramoq, \"ask for something\" = nimanidir söramoq.\n\nBunday sifat va fe'llarni predlogi bilan birga yodlang: happy about, interested in, ask for, depend on.\n\nSiz qaysi predlogda köp adaşasiz?",
       "images": [],
       "rev": 1
     }
