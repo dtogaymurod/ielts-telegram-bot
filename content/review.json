@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953178,
+  "last_update_id": 111953179,
   "drafts": {
     "2026-12-01 12:00": {
       "date": "2026-12-01",
@@ -1550,9 +1550,10 @@
         "caption": "Is \"In my point of view\" correct? Not quite, and it came up again in an essay from my last mock.\n\nIt mixes two phrases that are fine on their own: \"In my view\" and \"From my point of view\". View goes with \"in\", point of view goes with \"from\". \"In my opinion\" is also correct.\n\nOne more thing: use one of them once in Task 2, in the introduction or the conclusion. In every paragraph it starts to sound repetitive.\n\nWhich one do you usually write?",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-15T16:01:55.423Z",
-      "buttons_message_id": 808
+      "buttons_message_id": 808,
+      "decided_at": "2026-12-15T16:29:47.193Z"
     },
     "2026-12-16 14:30 2026-12-16-tgml-2": {
       "date": "2026-12-16",
