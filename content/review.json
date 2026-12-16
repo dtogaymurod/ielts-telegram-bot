@@ -1478,6 +1478,113 @@
       "created_at": "2026-12-15T16:01:56.723Z",
       "buttons_message_id": 814,
       "decided_at": "2026-12-15T16:29:35.429Z"
+    },
+    "2026-12-17 12:00": {
+      "date": "2026-12-17",
+      "slot": "12:00",
+      "label": "Payshanba, 17.12 · 12:00 · So‘rovnoma #2",
+      "meta": {
+        "kind": "poll",
+        "index": 1
+      },
+      "status": "pending",
+      "created_at": "2026-12-16T16:01:55.327Z",
+      "buttons_message_id": 818
+    },
+    "2026-12-17 17:00": {
+      "date": "2026-12-17",
+      "slot": "17:00",
+      "label": "Payshanba, 17.12 · 17:00 · 🎥 Dumaloq video (navbatda 29 ta)",
+      "meta": {
+        "video_id": "d-1ljKXaanjmEJPBMZvYUttBf7u2_xk_nc-"
+      },
+      "status": "pending",
+      "created_at": "2026-12-16T16:01:55.971Z",
+      "buttons_message_id": 821
+    },
+    "2026-12-17 18:00": {
+      "date": "2026-12-17",
+      "slot": "18:00",
+      "label": "Payshanba, 17.12 · 18:00 · 🟢 Multilevel kanal · Ta'lim mavzusi (bazada 384 ta qoldi)",
+      "meta": {
+        "multilevel_index": 30,
+        "post_id": "ml_031",
+        "photo": "AgACAgIAAxkDAAIDN2sitfUXzITHd-qej6122Kbbjtr1AAJrKWsbtC0YSVMJt1hzhgurAQADAgADdwADPQQ",
+        "caption": "<b>Ta'lim mavzusi</b>\n\nŞu sözlar bilan izohda özingiz haqingizda bitta gap yozing 👇\n\n📚 <b>tuition fees</b> = öqiş tölovi\n🎓 <b>higher education</b> = oliy ta'lim\n💻 <b>distance learning</b> = masofaviy ta'lim\n📝 <b>to graduate from</b> = ... ni tamomlamoq\n\nIzohlarda öz misolingizni yozing, tekşirib beraman 👇"
+      },
+      "status": "pending",
+      "created_at": "2026-12-16T16:01:57.531Z",
+      "buttons_message_id": 824
+    },
+    "2026-12-17 15:00 2026-12-17-tg-2": {
+      "date": "2026-12-17",
+      "slot": "15:00 2026-12-17-tg-2",
+      "label": "Payshanba, 17.12 · 15:00 2026-12-17-tg-2 · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "2026-12-17-tg-2",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Three 7s and a blank Writing give you 5.5 overall.\n\nIn my free mocks, about half of the people who finish leave Writing empty.\n\nThis Sunday, 20 December, 06:00–21:00: free Mock day in real CD format. Write the essay this time, even a short one. Better here than in an exam that costs about 3 million soums.\n\nBook your seat in your cabinet, button below.",
+        "photos": [],
+        "button": {
+          "text": "👤 Kabinetni oçiş",
+          "url": "https://ielts.dilshodustoz.uz/"
+        }
+      },
+      "status": "pending",
+      "created_at": "2026-12-16T16:01:58.132Z",
+      "buttons_message_id": 827
+    },
+    "2026-12-17 18:30 2026-12-17-story-1": {
+      "date": "2026-12-17",
+      "slot": "18:30 2026-12-17-story-1",
+      "label": "Payshanba, 17.12 · 18:30 2026-12-17-story-1 · 📱 Agent · Instagram story (tayyor fayl sizga keladi) · story",
+      "meta": {
+        "agent_id": "2026-12-17-story-1",
+        "channel": "ig_story",
+        "format": "story",
+        "rev": 1,
+        "images": [
+          "content/agent-media/2026-12-17-2026-12-17-story-1.jpg"
+        ],
+        "caption": "Sörovnoma stikeri (sana va rasm orasidagi böş joyga): \"Writing'ni yozasizmi?\" Ha / Hali qörqaman. Havola stikeri: ielts.dilshodustoz.uz, matni \"Joy band qiliş\". Joy sonini yozmang.",
+        "photos": [
+          "AgACAgIAAxkDAAIDPWsitffkEIxcHgzOfc7ZJTy14OC1AAJsKWsbtC0YSctbKpV74rPCAQADAgADdwADPQQ"
+        ]
+      },
+      "status": "pending",
+      "created_at": "2026-12-16T16:01:59.315Z",
+      "buttons_message_id": 830
+    },
+    "2026-12-17 22:06 wp-4-taymer": {
+      "date": "2026-12-17",
+      "slot": "22:06 wp-4-taymer",
+      "label": "Payshanba, 17.12 · 22:06 wp-4-taymer · 🤖 Agent · @dilshod_english · wallpaper",
+      "meta": {
+        "agent_id": "wp-4-taymer",
+        "channel": "tg_english",
+        "format": "wallpaper",
+        "rev": 1,
+        "images": [
+          "content/wallpapers/dilshod-ustoz-4-taymer-phone.jpg",
+          "content/wallpapers/dilshod-ustoz-4-taymer-laptop.jpg"
+        ],
+        "caption": "If you practise with your phone next to you and no timer, the real exam will feel twice as hard.\n\n60 minutes, no pauses, no checking answers halfway. Practise like it's the real thing.\n\nThis week's wallpaper is below.",
+        "photos": [
+          "AgACAgIAAxkDAAIDQGsitfiPsF8Be98QrqcwKgpnPZUFAAJtKWsbtC0YSS9F9giPyurCAQADAgADdwADPQQ",
+          "AgACAgIAAxkDAAIDQWsitfk5GQq5ETS8ijE5Rhhuwhk_AAJuKWsbtC0YSScRnuWhByraAQADAgADdwADPQQ"
+        ],
+        "file_ids": [
+          "BQACAgIAAxUHayK1-_2jGKLJam8fB6OEQQbL6PIAAhWwAAK0LRhJz_SeJGJfXKk9BA",
+          "BQACAgIAAxUHayK1-zFtwLD5Z3pWkvIVYdvx8HYAAhSwAAK0LRhJrwoqkYu6uFI9BA"
+        ],
+        "files_caption": "Full quality files: phone + laptop. Tap to download."
+      },
+      "status": "pending",
+      "created_at": "2026-12-16T16:02:03.494Z",
+      "buttons_message_id": 838
     }
   },
   "imported": [
