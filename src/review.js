@@ -428,10 +428,10 @@ async function importVideos(state, persist) {
 }
 
 /** 21:00: the first video in the queue goes into tomorrow's review. */
-export function prepareVideoDraft(state, date = tashkentDate(1)) {
+export function prepareVideoDraft(state, date = tashkentDate(1), anyDay = false) {
   const video = (state.videos || [])[0];
   if (!video) return null;
-  if (!VIDEO_WEEKDAYS.includes(dateAt(date).getUTCDay())) return null; // only on video weekdays
+  if (!anyDay && !VIDEO_WEEKDAYS.includes(dateAt(date).getUTCDay())) return null; // only on video weekdays (rotation: any day)
   return {
     slot: VIDEO_TIME,
     label: `🎥 Dumaloq video (navbatda ${state.videos.length} ta)`,
@@ -843,49 +843,87 @@ async function saveWeeklyAnswer(state, message) {
 async function preview(state, only) {
   // REVIEW_DATE (YYYY-MM-DD) catches up a missed evening preview, e.g. today's posts after midnight
   const date = /^\d{4}-\d{2}-\d{2}$/.test(process.env.REVIEW_DATE || '') ? process.env.REVIEW_DATE : tashkentDate(1);
-  const cfg = slotsConfig();
-  const used = {};      // posts already planned for `date` per channel (per_day cap)
+  const rotate = only ? {} : (slotsConfig().rotate || {});      // a one-slot resend works as before
   const sources = [['./genz-post.js', 'prepareGenzDraft', '12:00'], ['./index.js', 'prepareDailyDraft', '19:30']];
   for (const [file, name, slot] of sources) {
     if (only && only !== slot) continue;
-    if (slot === '12:00' && cfg.genz_1200 === false) continue;
+    if (slot === '12:00' && rotate.tg_english) continue;      // 12:00 quiz takes its turn in the rotation
     try {
       const prepare = (await import(file))[name];
       const draft = await prepare(date);
-      if (draft) { await submitDraft(state, { date, ...draft }); used.tg_english = (used.tg_english || 0) + 1; }
+      if (draft) await submitDraft(state, { date, ...draft });
     } catch (error) {
       console.error(`⚠️ Preview failed (${name}): ${error.message}`);
       await sendAdmin(`⚠️ Ertangi postlardan birini tayyorlab bo‘lmadi: ${error.message}`);
     }
   }
-  if ((!only || only === VIDEO_TIME) && cfg.video_1700 !== false) {
+  if ((!only || only === VIDEO_TIME) && !rotate.tg_english) {
     try {
       const draft = prepareVideoDraft(state, date);
-      if (draft) { await submitDraft(state, { date, ...draft }); used.tg_english = (used.tg_english || 0) + 1; }
+      if (draft) await submitDraft(state, { date, ...draft });
     } catch (error) {
       console.error(`⚠️ Video preview failed: ${error.message}`);
       await sendAdmin(`⚠️ Ertangi dumaloq videoni ko‘rsatib bo‘lmadi: ${error.message}`);
     }
   }
-  if (!only || only === MULTILEVEL_TIME) { if (await previewMultilevel(state, date)) used.tg_multilevel = 1; }
-  await previewAgentPosts(state, date, only, cfg.per_day, only ? null : used);
+  if ((!only || only === MULTILEVEL_TIME) && !rotate.tg_multilevel) await previewMultilevel(state, date);
+  await previewAgentPosts(state, date, only, Object.keys(rotate));
+  for (const [channel, types] of Object.entries(rotate)) await previewRotation(state, date, channel, types);
 }
 
-/** Keep at most `perDay[channel]` posts a day per channel (after `used` bot posts); the rest are left out. */
-export function capPerDay(drafts, perDay, used = {}) {
-  if (!perDay) return { kept: drafts, dropped: [] };
-  const count = { ...used }, kept = [], dropped = [];
-  for (const d of [...drafts].sort((a, b) => a.slot.localeCompare(b.slot))) {
-    const ch = d.meta.channel, max = perDay[ch];
-    if (Number.isInteger(max) && (count[ch] || 0) >= max) { dropped.push(d); continue; }
-    count[ch] = (count[ch] || 0) + 1;
-    kept.push(d);
+/**
+ * One post a day per channel (ustoz 2026-12-16): content/slots.json "rotate" lists the
+ * kinds per channel, e.g. tg_english: ["agent", "genz", "video"]. Each day the next kind
+ * after yesterday's that has something waiting is previewed, so every kind takes turns.
+ * Agent posts wait in one line: the oldest one not yet posted or rejected comes first,
+ * whatever date the agents gave it, so nothing in the queue is lost.
+ */
+export async function previewRotation(state, date, channel, types) {
+  state.rotation = state.rotation || {};
+  const last = types.indexOf(state.rotation[channel]);
+  for (let i = 1; i <= types.length; i += 1) {
+    const kind = types[(last + i) % types.length];
+    let draft = null;
+    try {
+      if (kind === 'agent') draft = agentBacklogDraft(state, date, channel);
+      else if (kind === 'genz') draft = await (await import('./genz-post.js')).prepareGenzDraft(date);
+      else if (kind === 'video') draft = prepareVideoDraft(state, date, true);
+      else if (kind === 'bank') draft = prepareMultilevelDraft(state);
+    } catch (error) {
+      console.error(`⚠️ Rotation ${channel}/${kind} failed: ${error.message}`);
+      continue;
+    }
+    if (!draft) continue;
+    state.rotation[channel] = kind;
+    try {
+      await submitDraft(state, { date, ...draft });
+      console.log(`🔁 ${channel} ${date}: ${kind} (${draft.slot})`);
+    } catch (error) {
+      console.error(`⚠️ Rotation preview failed (${channel}/${kind}): ${error.message}`);
+      await sendAdmin(`⚠️ Ertangi postni ko‘rsatib bo‘lmadi (${draft.slot}): ${error.message}`);
+    }
+    return;
   }
-  return { kept, dropped };
+  console.log(`ℹ️ ${channel} ${date}: nothing waiting`);
+}
+
+/** The oldest agent post of `channel` still waiting: never shown (or skipped) and dated today or earlier. */
+function agentBacklogDraft(state, date, channel) {
+  // shown before = taken (a preview left without a tap is not offered again); only "skipped" comes back
+  const done = new Set(Object.values(state.drafts)
+    .filter((d) => d.meta?.agent_id && d.status !== 'skipped')
+    .map((d) => d.meta.agent_id));
+  const waiting = loadQueue()
+    // a post's date is the earliest day it may go out, never earlier
+    .filter((p) => p.channel === channel && p.date <= date && validPost(p) && !p.approved_in && !done.has(p.id))
+    .sort((a, b) => `${a.date} ${a.time}`.localeCompare(`${b.date} ${b.time}`));
+  if (!waiting.length) return null;
+  const post = waiting[0];
+  return prepareAgentDrafts(post.date, ADMIN_ID, agentSlot(post))[0] || null;
 }
 
 /** Agent posts for `date`. `only` = "agent" for all of them, or one agent slot ("18:00 ig1"). */
-async function previewAgentPosts(state, date, only, perDay = null, used = null) {
+async function previewAgentPosts(state, date, only, rotated = []) {
   const known = ['12:00', '19:30', VIDEO_TIME, MULTILEVEL_TIME];
   if (known.includes(only)) return;
   const pick = only === 'agent' ? '' : only;
@@ -897,11 +935,7 @@ async function previewAgentPosts(state, date, only, perDay = null, used = null) 
     await sendAdmin(`⚠️ Agentlar navbatini o‘qib bo‘lmadi: ${error.message}`);
     return;
   }
-  if (used) {      // full preview only: a resend of one slot is never capped
-    const { kept, dropped } = capPerDay(drafts, perDay, used);
-    if (dropped.length) console.log(`ℹ️ per_day cap: left out ${dropped.map((d) => d.slot).join(', ')}`);
-    drafts = kept;
-  }
+  drafts = drafts.filter((d) => !rotated.includes(d.meta.channel));      // those come one a day (previewRotation)
   const bad = loadQueue().filter((p) => p.date === date && !validPost(p));
   if (bad.length) await sendAdmin(`⚠️ Agentlarning ${bad.length} ta posti noto‘g‘ri yozilgan, ko‘rsatilmadi: ${bad.map((p) => p.id || '?').join(', ')}`);
   for (const draft of drafts) {
