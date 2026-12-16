@@ -38,6 +38,21 @@ import { HELP_TEXT, videoInMessage, prepareVideoNote, prepareDriveVideo, publish
 import { prepareAgentDrafts, publishAgentDraft, publishInstagramDraft, isInstagramDraft, deliverStoryDraft, isStoryDraft, reelForVoice, addVoiceToReel, cameraReelFor, addCameraVideo, dueAgentKeys, isAgentDraft, loadQueue, validPost, agentSlot } from './agent-posts.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
+
+/**
+ * content/slots.json switches (ustoz 2026-12-16: "kuniga 1 ta post", every channel):
+ *   genz_1200 / video_1700: false = that bot slot is not previewed, so nothing is posted;
+ *   per_day: { channel: N } = at most N posts a day in that Telegram channel, bot posts
+ *   (12:00, 17:00 video, 18:00 Multilevel) counted first, then agent posts by time.
+ */
+function slotsConfig() {
+  try {
+    return JSON.parse(readFileSync(join(__dirname, '..', 'content', 'slots.json'), 'utf-8'));
+  } catch {
+    return {};
+  }
+}
+
 const REVIEW_FILE = join(__dirname, '..', 'content', 'review.json');
 const CHANNEL_ID = process.env.TELEGRAM_CHANNEL_ID;
 const KEEP_DAYS = 14;
@@ -828,33 +843,49 @@ async function saveWeeklyAnswer(state, message) {
 async function preview(state, only) {
   // REVIEW_DATE (YYYY-MM-DD) catches up a missed evening preview, e.g. today's posts after midnight
   const date = /^\d{4}-\d{2}-\d{2}$/.test(process.env.REVIEW_DATE || '') ? process.env.REVIEW_DATE : tashkentDate(1);
+  const cfg = slotsConfig();
+  const used = {};      // posts already planned for `date` per channel (per_day cap)
   const sources = [['./genz-post.js', 'prepareGenzDraft', '12:00'], ['./index.js', 'prepareDailyDraft', '19:30']];
   for (const [file, name, slot] of sources) {
     if (only && only !== slot) continue;
+    if (slot === '12:00' && cfg.genz_1200 === false) continue;
     try {
       const prepare = (await import(file))[name];
       const draft = await prepare(date);
-      if (draft) await submitDraft(state, { date, ...draft });
+      if (draft) { await submitDraft(state, { date, ...draft }); used.tg_english = (used.tg_english || 0) + 1; }
     } catch (error) {
       console.error(`⚠️ Preview failed (${name}): ${error.message}`);
       await sendAdmin(`⚠️ Ertangi postlardan birini tayyorlab bo‘lmadi: ${error.message}`);
     }
   }
-  if (!only || only === VIDEO_TIME) {
+  if ((!only || only === VIDEO_TIME) && cfg.video_1700 !== false) {
     try {
       const draft = prepareVideoDraft(state, date);
-      if (draft) await submitDraft(state, { date, ...draft });
+      if (draft) { await submitDraft(state, { date, ...draft }); used.tg_english = (used.tg_english || 0) + 1; }
     } catch (error) {
       console.error(`⚠️ Video preview failed: ${error.message}`);
       await sendAdmin(`⚠️ Ertangi dumaloq videoni ko‘rsatib bo‘lmadi: ${error.message}`);
     }
   }
-  if (!only || only === MULTILEVEL_TIME) await previewMultilevel(state, date);
-  await previewAgentPosts(state, date, only);
+  if (!only || only === MULTILEVEL_TIME) { if (await previewMultilevel(state, date)) used.tg_multilevel = 1; }
+  await previewAgentPosts(state, date, only, cfg.per_day, only ? null : used);
+}
+
+/** Keep at most `perDay[channel]` posts a day per channel (after `used` bot posts); the rest are left out. */
+export function capPerDay(drafts, perDay, used = {}) {
+  if (!perDay) return { kept: drafts, dropped: [] };
+  const count = { ...used }, kept = [], dropped = [];
+  for (const d of [...drafts].sort((a, b) => a.slot.localeCompare(b.slot))) {
+    const ch = d.meta.channel, max = perDay[ch];
+    if (Number.isInteger(max) && (count[ch] || 0) >= max) { dropped.push(d); continue; }
+    count[ch] = (count[ch] || 0) + 1;
+    kept.push(d);
+  }
+  return { kept, dropped };
 }
 
 /** Agent posts for `date`. `only` = "agent" for all of them, or one agent slot ("18:00 ig1"). */
-async function previewAgentPosts(state, date, only) {
+async function previewAgentPosts(state, date, only, perDay = null, used = null) {
   const known = ['12:00', '19:30', VIDEO_TIME, MULTILEVEL_TIME];
   if (known.includes(only)) return;
   const pick = only === 'agent' ? '' : only;
@@ -865,6 +896,11 @@ async function previewAgentPosts(state, date, only) {
     console.error(`⚠️ Agent queue unreadable: ${error.message}`);
     await sendAdmin(`⚠️ Agentlar navbatini o‘qib bo‘lmadi: ${error.message}`);
     return;
+  }
+  if (used) {      // full preview only: a resend of one slot is never capped
+    const { kept, dropped } = capPerDay(drafts, perDay, used);
+    if (dropped.length) console.log(`ℹ️ per_day cap: left out ${dropped.map((d) => d.slot).join(', ')}`);
+    drafts = kept;
   }
   const bad = loadQueue().filter((p) => p.date === date && !validPost(p));
   if (bad.length) await sendAdmin(`⚠️ Agentlarning ${bad.length} ta posti noto‘g‘ri yozilgan, ko‘rsatilmadi: ${bad.map((p) => p.id || '?').join(', ')}`);
@@ -884,12 +920,13 @@ async function previewAgentPosts(state, date, only) {
 async function previewMultilevel(state, date) {
   try {
     const draft = prepareMultilevelDraft(state);
-    if (draft) await submitDraft(state, { date, ...draft });
-    else await sendAdmin('📭 Multilevel kanal uchun postlar bazasi tugadi. Yangi postlar kerak.');
+    if (draft) { await submitDraft(state, { date, ...draft }); return true; }
+    await sendAdmin('📭 Multilevel kanal uchun postlar bazasi tugadi. Yangi postlar kerak.');
   } catch (error) {
     console.error(`⚠️ Multilevel preview failed: ${error.message}`);
     await sendAdmin(`⚠️ Ertangi Multilevel postini tayyorlab bo‘lmadi: ${error.message}`);
   }
+  return false;
 }
 
 async function main() {
