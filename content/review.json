@@ -1412,10 +1412,11 @@
         "caption": "A small word went missing in one of the essays from my last mock: \"simply listening a teacher\".\n\nIt should be \"simply listening to a teacher\". Listen needs \"to\" before the person or thing: listen to music, listen to your partner, listen to the recording. Hear doesn't: \"I heard a noise.\" \"Can you hear me?\"\n\nWith no object, there's no \"to\" either: \"Just sit and listen.\"\n\nTry this for a week: learn \"listen to\" as one chunk, never just \"listen\" plus a noun.",
         "photos": []
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-15T16:01:54.775Z",
       "buttons_message_id": 805,
-      "decided_at": "2026-12-15T16:29:54.874Z"
+      "decided_at": "2026-12-15T16:29:54.874Z",
+      "published_at": "2026-12-16T03:12:29.737Z"
     },
     "2026-12-16 13:41 12-16-tgn-c": {
       "date": "2026-12-16",
