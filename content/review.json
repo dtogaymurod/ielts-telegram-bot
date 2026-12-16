@@ -1398,10 +1398,11 @@
         "photo": "AgACAgIAAxkDAAIDIWshZHGV4Fd6CNVruKql8Yk9c71HAAJeKGsbz30RSXBjta9PdbqNAQADAgADdwADPQQ",
         "caption": "<b>Sarlavhani tanlaş</b>\n\nSarlavha butun paragrafning ma'nosini aytadi, bitta detalni emas 🎯\n\n1. Paragrafning <b>birinçi va oxirgi gapini</b> öqing\n2. Asosiy fikrni özingizga <b>bir gap</b> bilan ayting\n3. Unga eng yaqin sarlavhani tanlang\n⚠️ Matndagi söz sarlavhada aynan bölsa, bu <b>tuzoq</b> bölişi mumkin\n\nDöstingizga yuboring, u ham Multilevel topşiryaptimi? 👀"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-15T16:01:54.166Z",
       "buttons_message_id": 802,
-      "decided_at": "2026-12-15T16:29:57.648Z"
+      "decided_at": "2026-12-15T16:29:57.648Z",
+      "published_at": "2026-12-16T13:00:10.837Z"
     },
     "2026-12-16 08:12 12-16-tgn-a": {
       "date": "2026-12-16",
@@ -1729,7 +1730,7 @@
     }
   ],
   "multilevel": {
-    "next": 29
+    "next": 30
   },
   "ask": {
     "message_id": 755,
