@@ -135,19 +135,6 @@
       "source": "wallpaper set, Dilshod 2026-12-04: twice a week, keep until posted"
     },
     {
-      "id": "2026-12-09-ig-reel-1",
-      "date": "2026-12-09",
-      "time": "09:00",
-      "channel": "ig_ustoz",
-      "format": "reels",
-      "camera": true,
-      "hook": "Imlo Writing'da muhim emas deysizmi?",
-      "script": "Imlo Writing'da muhim emas deysizmi?\nKöp öquvçi şunday öylaydi: examiner fikrga qaraydi, imloga emas.\nYöq.\nSpelling Lexical Resource'ning bir qismi.\nPlatformamdagi mockda Writing yozganlarning deyarli 10 tadan 9 tasida kamida bitta imlo xatosi bor edi.\nMasalan, \"enviroment\" emas, \"environment\".\n\"beleive\" emas, \"believe\".\nListening va Reading'da esa bundan ham qattiq: bitta harf xato bölsa, javob notöğri.\nSiz qaysi sözni doim xato yozasiz? Izohda yozing.",
-      "caption": "Spelling doesn't matter in Writing? It does.\n\nSpelling is part of Lexical Resource. In my mock, almost 9 in 10 people who wrote the Writing section had at least one spelling mistake. In Listening and Reading it's even stricter: one wrong letter and the answer is marked wrong.\n\nWhich word do you always misspell? Tell me in the comments.\n\nMultilevel'ga tayyorlanyapsizmi? Telegram: @dilshod_multilevel\n\n#IELTS #IELTSWriting #spelling #ingliztili",
-      "images": [],
-      "rev": 1
-    },
-    {
       "id": "2026-12-10-ig-reel-1",
       "date": "2026-12-10",
       "time": "09:00",
@@ -183,26 +170,6 @@
       "hook": "Task 1 da overview qayerga yoziladi?",
       "script": "Task 1 da overview qayerga yoziladi?\nJavob oddiy.\nOverview kirişdan keyin keladi: ikkinçi abzas yoki kirişning oxiri.\nIkki gap yetadi.\nUnda raqam yöq. Faqat eng katta trend va eng katta farq.\nMasalan: \"Overall, car use rose steadily, while bus use fell.\"\nOverview bölmasa, Task Achievement'da 5 dan yuqori ball oliş qiyin.\nRaqamlar keyingi abzaslarga qoladi.\nOxirgi Task 1 ingizni oçing: overview bormi?",
       "caption": "Where does the overview go in Task 1?\n\nRight after the introduction: as your second paragraph or the end of the introduction. Two sentences, no numbers, just the main trend and the biggest difference.\n\n\"Overall, car use rose steadily, while bus use fell.\"\n\nWithout a clear overview, it's hard to get above 5 for Task Achievement. Keep the numbers for the body paragraphs.\n\nCheck your last Task 1. Is there an overview?\n\n#IELTS #IELTSWriting #WritingTask1 #ingliztili",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-09-tgn-a",
-      "date": "2026-12-09",
-      "time": "07:38",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "Is it OK to ask the examiner to repeat the question in Speaking? Yes, and you should, if you didn't catch it.\n\n\"Sorry, could you repeat the question, please?\" is a normal thing to say, and once or twice won't hurt your score. In Part 1 the examiner can repeat the question but won't explain it. In Part 3 they can put it in other words, and you can also ask what a word means.\n\nWhat really hurts is guessing. If you miss the question and talk about something else, your answer goes off topic.\n\nSo ask. Just not after every single question.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-09-tgn-b",
-      "date": "2026-12-09",
-      "time": "21:58",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "Ingliz tilida \"bor\" deyiş uçun \"have\" emas, \"there is / there are\" kerak. Buni hamma biladi, lekin oldiga modal fe'l qöşilganda qöl baribir \"have\" ga ketadi.\n\nMockimdagi essay'lardan bir gap: \"there may have enough opportunities\". Töğrisi: \"there may be enough opportunities\".\n\nQoida bitta: there + be. Oldiga may, can, will yoki should kelsa ham, \"be\" özgarmaydi: there will be, there can be, there should be. Perfect zamonda: there has been, there have been.\n\nEssay'ingizdan \"there\" ni qidirib köring. Keyingi söz nima ekan?",
       "images": [],
       "rev": 1
     },
@@ -458,6 +425,32 @@
       "format": "tg_post",
       "caption": "Multilevel mockimdagi xatlardan birida şu gap bor edi: <i>I'm happy from this.</i>\n\nÖzbekçada \"bundan xursandman\" deymiz, şuning uçun beixtiyor \"from\" yozilib qoladi. Inglizçada esa <i>happy about this</i> yoki <i>happy with this</i>.\n\nYana bir misol: <i>Thank you for asking our suggestions</i> → <i>Thank you for asking for our suggestions</i>. \"Ask someone\" = kimdandir söramoq, \"ask for something\" = nimanidir söramoq.\n\nBunday sifat va fe'llarni predlogi bilan birga yodlang: happy about, interested in, ask for, depend on.\n\nSiz qaysi predlogda köp adaşasiz?",
       "images": [],
+      "rev": 1
+    },
+    {
+      "id": "2026-12-17-tg-2",
+      "date": "2026-12-17",
+      "time": "15:00",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "Three 7s and a blank Writing give you 5.5 overall.\n\nIn my free mocks, about half of the people who finish leave Writing empty.\n\nThis Sunday, 20 December, 06:00–21:00: free Mock day in real CD format. Write the essay this time, even a short one. Better here than in an exam that costs about 3 million soums.\n\nBook your seat in your cabinet, button below.",
+      "button": {
+        "text": "👤 Kabinetni oçiş",
+        "url": "https://ielts.dilshodustoz.uz/"
+      },
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "2026-12-17-story-1",
+      "date": "2026-12-17",
+      "time": "18:30",
+      "channel": "ig_story",
+      "format": "story",
+      "caption": "Sörovnoma stikeri (sana va rasm orasidagi böş joyga): \"Writing'ni yozasizmi?\" Ha / Hali qörqaman. Havola stikeri: ielts.dilshodustoz.uz, matni \"Joy band qiliş\". Joy sonini yozmang.",
+      "images": [
+        "content/agent-media/2026-12-17-2026-12-17-story-1.jpg"
+      ],
       "rev": 1
     }
   ]
