@@ -452,6 +452,26 @@
         "content/agent-media/2026-12-17-2026-12-17-story-1.jpg"
       ],
       "rev": 1
+    },
+    {
+      "id": "12-18-tgn-a",
+      "date": "2026-12-18",
+      "time": "07:31",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "\"One the one hand\" should be \"On the one hand\". I found it in a student’s essay, and it is very easy to miss.\n\nFixed phrases go wrong because we write them from memory, and the eye skips them when we check: on the one hand, in my view, as a result.\n\nBefore you submit, read just your linking phrases once more, slowly. It takes ten seconds and saves you one silly mistake.",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-18-tgn-b",
+      "date": "2026-12-18",
+      "time": "13:52",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "Tired yoki tiring? Köp adaştiriladigan juftlik.\n\nBir essayda şunday gap bor edi: \"long and tired lessons\". Töğrisi: \"long and tiring lessons\".\n\n-ing narsa qanday ekanini aytadi: dars çarçatadi, demak tiring. -ed odam nima his qilişini aytadi: \"I was tired after the lesson.\"\n\nBoring va bored ham xuddi şunday. Sinab köring: \"The film was so ___ that I fell asleep.\" Boring mi, bored mi?",
+      "images": [],
+      "rev": 1
     }
   ]
 }
