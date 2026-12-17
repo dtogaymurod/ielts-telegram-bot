@@ -1504,6 +1504,66 @@
       "created_at": "2026-12-16T16:02:03.494Z",
       "buttons_message_id": 838,
       "decided_at": "2026-12-16T16:09:06.642Z"
+    },
+    "2026-12-18 12:00": {
+      "date": "2026-12-18",
+      "slot": "12:00",
+      "label": "Juma, 18.12 · 12:00 · Emoji topishmoq #6",
+      "meta": {
+        "kind": "emoji",
+        "index": 5
+      },
+      "status": "pending",
+      "created_at": "2026-12-17T16:01:34.822Z",
+      "buttons_message_id": 843
+    },
+    "2026-12-18 18:00": {
+      "date": "2026-12-18",
+      "slot": "18:00",
+      "label": "Juma, 18.12 · 18:00 · 🟢 Multilevel kanal · Fikrni kuçaytiriş (bazada 383 ta qoldi)",
+      "meta": {
+        "multilevel_index": 31,
+        "post_id": "ml_032",
+        "photo": "AgACAgIAAxkDAAIDTWskB19YkI26fhLtpRJHYQQ4-hw-AALTJWsbnoYhSQyrlDtMb3JRAQADAgADdwADPQQ",
+        "caption": "<b>Fikrni kuçaytiriş</b>\n\nFikr + sabab + misol. Speaking'ning oxirgi qismida eng köp ball beradigan formula 💪\n\n1. Fikr: <b>I believe</b> online learning <b>is useful</b>\n2. Sabab: <b>because</b> it saves time\n3. Misol: <b>For instance</b>, my brother studies while travelling\n💡 Faqat fikr aytiş yetmaydi, <b>nega</b> ekanini körsating\n\nQaysi biri siz uçun yangi böldi? Izohda yozing 👇"
+      },
+      "status": "pending",
+      "created_at": "2026-12-17T16:01:36.104Z",
+      "buttons_message_id": 846
+    },
+    "2026-12-18 07:31 12-18-tgn-a": {
+      "date": "2026-12-18",
+      "slot": "07:31 12-18-tgn-a",
+      "label": "Juma, 18.12 · 07:31 12-18-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-18-tgn-a",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "\"One the one hand\" should be \"On the one hand\". I found it in a student’s essay, and it is very easy to miss.\n\nFixed phrases go wrong because we write them from memory, and the eye skips them when we check: on the one hand, in my view, as a result.\n\nBefore you submit, read just your linking phrases once more, slowly. It takes ten seconds and saves you one silly mistake.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-17T16:01:36.663Z",
+      "buttons_message_id": 849
+    },
+    "2026-12-18 13:52 12-18-tgn-b": {
+      "date": "2026-12-18",
+      "slot": "13:52 12-18-tgn-b",
+      "label": "Juma, 18.12 · 13:52 12-18-tgn-b · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-18-tgn-b",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Tired yoki tiring? Köp adaştiriladigan juftlik.\n\nBir essayda şunday gap bor edi: \"long and tired lessons\". Töğrisi: \"long and tiring lessons\".\n\n-ing narsa qanday ekanini aytadi: dars çarçatadi, demak tiring. -ed odam nima his qilişini aytadi: \"I was tired after the lesson.\"\n\nBoring va bored ham xuddi şunday. Sinab köring: \"The film was so ___ that I fell asleep.\" Boring mi, bored mi?",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-17T16:01:37.158Z",
+      "buttons_message_id": 852
     }
   },
   "imported": [
