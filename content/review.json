@@ -1444,10 +1444,11 @@
           "url": "https://ielts.dilshodustoz.uz/"
         }
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-16T16:01:58.132Z",
       "buttons_message_id": 827,
-      "decided_at": "2026-12-16T16:08:49.967Z"
+      "decided_at": "2026-12-16T16:08:49.967Z",
+      "published_at": "2026-12-17T10:00:06.508Z"
     },
     "2026-12-17 18:30 2026-12-17-story-1": {
       "date": "2026-12-17",
