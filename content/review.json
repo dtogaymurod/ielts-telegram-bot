@@ -1423,10 +1423,11 @@
         "photo": "AgACAgIAAxkDAAIDN2sitfUXzITHd-qej6122Kbbjtr1AAJrKWsbtC0YSVMJt1hzhgurAQADAgADdwADPQQ",
         "caption": "<b>Ta'lim mavzusi</b>\n\nŞu sözlar bilan izohda özingiz haqingizda bitta gap yozing 👇\n\n📚 <b>tuition fees</b> = öqiş tölovi\n🎓 <b>higher education</b> = oliy ta'lim\n💻 <b>distance learning</b> = masofaviy ta'lim\n📝 <b>to graduate from</b> = ... ni tamomlamoq\n\nIzohlarda öz misolingizni yozing, tekşirib beraman 👇"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-16T16:01:57.531Z",
       "buttons_message_id": 824,
-      "decided_at": "2026-12-16T16:08:35.117Z"
+      "decided_at": "2026-12-16T16:08:35.117Z",
+      "published_at": "2026-12-17T13:00:30.110Z"
     },
     "2026-12-17 15:00 2026-12-17-tg-2": {
       "date": "2026-12-17",
@@ -1748,7 +1749,7 @@
     }
   ],
   "multilevel": {
-    "next": 30
+    "next": 31
   },
   "ask": {
     "message_id": 755,
