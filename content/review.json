@@ -1390,10 +1390,11 @@
         "caption": "\"One the one hand\" should be \"On the one hand\". I found it in a student’s essay, and it is very easy to miss.\n\nFixed phrases go wrong because we write them from memory, and the eye skips them when we check: on the one hand, in my view, as a result.\n\nBefore you submit, read just your linking phrases once more, slowly. It takes ten seconds and saves you one silly mistake.",
         "photos": []
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-17T16:01:36.663Z",
       "buttons_message_id": 849,
-      "decided_at": "2026-12-17T16:02:03.414Z"
+      "decided_at": "2026-12-17T16:02:03.414Z",
+      "published_at": "2026-12-18T02:31:05.759Z"
     },
     "2026-12-18 13:52 12-18-tgn-b": {
       "date": "2026-12-18",
