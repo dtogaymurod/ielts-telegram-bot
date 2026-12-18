@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953192,
+  "last_update_id": 111953193,
   "drafts": {
     "2026-12-09 09:00 2026-12-09-ig-reel-1": {
       "date": "2026-12-09",
@@ -1440,9 +1440,10 @@
         "photo": "AgACAgIAAxkDAAIDWmslWN4DUM-yEdCoodteXKn8XCO5AALBIWsbnoYpST8Kw5El0o_VAQADAgADdwADPQQ",
         "caption": "<b>Xat uçun söz soni</b>\n\nBir qatorda taxminan neçta söz yozasiz? Şuni bilsangiz, imtihonda sanaş şart bölmaydi 📏\n\n⚠️ Kam yozsangiz, savollarga <b>töliq javob bera olmaysiz</b>\n⚠️ Juda köp yozsangiz, <b>xato</b> köpayadi va <b>vaqt</b> yetmaydi\n✅ Topşiriqda berilgan söz sonini <b>aniq kuzating</b>\n💡 Maşqda sözlarni sanab, öz hajmingizni his qiling\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-18T16:01:34.595Z",
-      "buttons_message_id": 859
+      "buttons_message_id": 859,
+      "decided_at": "2026-12-18T16:05:25.941Z"
     },
     "2026-12-19 08:44 12-19-tgn-a": {
       "date": "2026-12-19",
