@@ -2,25 +2,6 @@
   "_note": "Posts written by the SMM agents (repo dilshodustoz/smm-agents), already checked by the Muharrir agent. Shown at the 21:00 review with ✅ / ❌ / ✏️ (src/agent-posts.js). channel: tg_english | tg_multilevel | ig_ustoz. Telegram posts are published by the listener at their time; approved ig_ustoz posts are handed by the listener to the mock site's Instagram queue (pictures: JPEG files in content/agent-media/).",
   "posts": [
     {
-      "id": "wp-2-zinapoya",
-      "date": "2026-12-10",
-      "time": "21:41",
-      "channel": "tg_english",
-      "format": "wallpaper",
-      "caption": "Wallpaper #2.\n\nNobody jumps from 5.5 to 8.0. You go half a band at a time, and each half band is a lot of small, unexciting work.\n\nFull quality files are under this post.",
-      "images": [
-        "content/wallpapers/dilshod-ustoz-2-zinapoya-phone.jpg",
-        "content/wallpapers/dilshod-ustoz-2-zinapoya-laptop.jpg"
-      ],
-      "files": [
-        "content/wallpapers/dilshod-ustoz-2-zinapoya-phone.jpg",
-        "content/wallpapers/dilshod-ustoz-2-zinapoya-laptop.jpg"
-      ],
-      "files_caption": "Full quality files: phone + laptop. Tap to download.",
-      "rev": 1,
-      "source": "wallpaper set, Dilshod 2026-12-04: twice a week, keep until posted"
-    },
-    {
       "id": "wp-3-takror",
       "date": "2026-12-14",
       "time": "21:17",
@@ -135,32 +116,6 @@
       "source": "wallpaper set, Dilshod 2026-12-04: twice a week, keep until posted"
     },
     {
-      "id": "2026-12-10-ig-reel-1",
-      "date": "2026-12-10",
-      "time": "09:00",
-      "channel": "ig_ustoz",
-      "format": "reels",
-      "camera": true,
-      "hook": "4 kişidan 3 tasi şu xatoni qiladi.",
-      "script": "4 kişidan 3 tasi şu xatoni qiladi.\nMockimda Writing yozganlarning taxminan törtdan uçida artikl yoki köplik xatosi bor.\nMana haqiqiy misollar.\n\"may be useful tool\". Töğrisi: \"may be a useful tool\".\n\"their homeworks\". Töğrisi: \"their homework\". Homework sanalmaydi, -s olmaydi.\n\"the average number of hour\". Töğrisi: \"number of hours\".\nQoida oddiy: sanaladigan birlik ot oldida a yoki an turadi.\n\"number of\" dan keyin ot köplikda keladi.\nOxirgi essay'ingizni oçing. Şulardan bittasini topdingizmi?",
-      "caption": "About 3 in 4 people who wrote Writing in my mock made an article or plural mistake.\n\n\"may be useful tool\" → \"may be a useful tool\"\n\"their homeworks\" → \"their homework\"\n\"the average number of hour\" → \"the average number of hours\"\n\nA singular countable noun needs a or an. Homework is uncountable. After \"number of\", use a plural noun.\n\nOpen your last essay. Did you find one?\n\n#IELTS #IELTSWriting #grammar #ingliztili",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "2026-12-11-ig-reel-1",
-      "date": "2026-12-11",
-      "time": "09:00",
-      "channel": "ig_ustoz",
-      "format": "reels",
-      "camera": true,
-      "hook": "Writing'ni böş qoldirmang.",
-      "script": "Writing'ni böş qoldirmang.\nYaqindagi mockda tugatganlarning taxminan 10 tadan 6 tasi Writing'ga umuman yozmadi.\nTuşunaman: vaqt kam, qörqinçli, \"baribir yaxşi çiqmaydi\" deysiz.\nLekin Writing overall band'ning törtdan biri.\nBöş qolsa, qolgan uç bölim qançalik yaxşi bölmasin, umumiy ball tuşadi.\nYarim essay ham böş varaqdan yaxşi.\nŞu yakşanba, 13-dekabr, bepul Full mock bor.\nBu safar törttala bölimni ham yozing.\nJoyni saytda, kabinetingizdan band qiling: ielts.dilshodustoz.uz, havola profilda.",
-      "caption": "Don't leave Writing blank.\n\nIn my last mock, about 6 in 10 people who finished didn't write anything in the Writing section. Writing is a quarter of your overall band. Even half an essay is better than an empty page.\n\nYakşanba, 13-dekabr: bepul Full mock, haqiqiy CD formatda. Bu safar törttala bölimni ham yozing. 3 mln sömlik imtihondan oldin sinab köring.\nJoyni kabinetdan band qiling: ielts.dilshodustoz.uz (havola profilda)\n\n#IELTS #IELTSWriting #IELTSmock #ingliztili",
-      "images": [],
-      "rev": 2
-    },
-    {
       "id": "2026-12-13-ig-reel-1",
       "date": "2026-12-13",
       "time": "09:00",
@@ -170,82 +125,6 @@
       "hook": "Task 1 da overview qayerga yoziladi?",
       "script": "Task 1 da overview qayerga yoziladi?\nJavob oddiy.\nOverview kirişdan keyin keladi: ikkinçi abzas yoki kirişning oxiri.\nIkki gap yetadi.\nUnda raqam yöq. Faqat eng katta trend va eng katta farq.\nMasalan: \"Overall, car use rose steadily, while bus use fell.\"\nOverview bölmasa, Task Achievement'da 5 dan yuqori ball oliş qiyin.\nRaqamlar keyingi abzaslarga qoladi.\nOxirgi Task 1 ingizni oçing: overview bormi?",
       "caption": "Where does the overview go in Task 1?\n\nRight after the introduction: as your second paragraph or the end of the introduction. Two sentences, no numbers, just the main trend and the biggest difference.\n\n\"Overall, car use rose steadily, while bus use fell.\"\n\nWithout a clear overview, it's hard to get above 5 for Task Achievement. Keep the numbers for the body paragraphs.\n\nCheck your last Task 1. Is there an overview?\n\n#IELTS #IELTSWriting #WritingTask1 #ingliztili",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-10-tgn-a",
-      "date": "2026-12-10",
-      "time": "13:46",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "Mockimda Writing yozganlarning taxminan 10 tadan 3 tasida ega bilan fe'l mos kelmagan. Task 1 dan bir misol:\n\n\"the population in the countryside are decreasing\" → \"the population in the countryside is decreasing\"\n\n\"Population\" bitta söz va birlikda turadi, içida millionlab odam bölsa ham. Şuning uçun fe'l ham birlikda: is, was, has. \"Farming\" ham şunday: \"Farming are very important\" emas, \"Farming is very important\".\n\nTekşiriş usuli oddiy: fe'lni toping va söreng, kim yoki nima? \"The countryside\" emas, \"the population\". Keyingi Task 1 ingizda sinab köring.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "2026-12-10-tgml-2",
-      "date": "2026-12-10",
-      "time": "14:30",
-      "channel": "tg_multilevel",
-      "format": "tg_post",
-      "caption": "Mocklarimdagi Multilevel xatlarining taxminan 4 tadan 3 tasida rasmiy xat notöğri boşlangan yoki tugagan. Mocklardan misollar:\n\n<i>Dear sir!</i> → <i>Dear Sir or Madam,</i>\n<i>Your sincerely</i> → <i>Yours sincerely,</i>\n<i>Thanks before.</i> → <i>Thank you in advance.</i>\n\nUndov belgisi emas, vergul. \"Your\" emas, \"Yours\". \"Thanks before\" esa inglizçada yöq ibora, \"oldindan rahmat\"ning söz-ma-söz tarjimasi.\n\nYakunni boşlaniş belgilaydi. Ismini bilsangiz (<i>Dear Mr Brown,</i>), <i>Yours sincerely,</i> bilan tugating. Bilmasangiz (<i>Dear Sir or Madam,</i>), <i>Yours faithfully,</i> bilan.\n\nXatni tugatgaç, birinçi va oxirgi qatorni alohida tekşiring.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "2026-12-10-tg-2",
-      "date": "2026-12-10",
-      "time": "15:00",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "In one of my recent free mocks, about 6 in 10 people who finished it left the Writing section completely blank.\n\nA blank Writing section is not a skipped section. It is still one of the four scores in your overall band, and it pulls the other three down. Half an essay is worth more than an empty page.\n\nThis Sunday, 13 December, there is a free Full mock in real CD format, 06:00–21:00. This time, do all four parts, Writing included, before you sit an exam that costs about 3 million soums.\n\nBook your seat in your cabinet, button below.",
-      "images": [],
-      "rev": 1,
-      "button": {
-        "text": "👤 Kabinetni oçiş",
-        "url": "https://ielts.dilshodustoz.uz/"
-      }
-    },
-    {
-      "id": "2026-12-10-story-1",
-      "date": "2026-12-10",
-      "time": "18:30",
-      "channel": "ig_story",
-      "format": "story",
-      "caption": "Sörovnoma stikeri (örtadagi böş joyga): \"Mockda Writing'ni yozasizmi?\" Ha / Vaqt yetmaydi. Havola stikeri: ielts.dilshodustoz.uz, matni \"Joy band qiliş\". Joy sonini yozmang.",
-      "images": [
-        "content/agent-media/2026-12-10-2026-12-10-story-1.jpg"
-      ],
-      "rev": 1
-    },
-    {
-      "id": "12-10-tgn-b",
-      "date": "2026-12-10",
-      "time": "22:19",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "Checking Writing answers from my last mock, I stopped at this phrase: \"like improve their life\".\n\nThe idea is clear, but the grammar isn't. It should be \"such as improving their lives\". After \"such as\", and after \"like\" when it means \"for example\", use a noun or an -ing form, not the base form of a verb. And \"their\" is about many people, so \"lives\", not \"life\".\n\nThe same rule works after \"instead of\": \"Instead of building a reading room, the town opened a café.\"\n\nLook through your last essay for \"such as\" and \"instead of\". What comes right after them?",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-11-tgn-a",
-      "date": "2026-12-11",
-      "time": "08:41",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "CD IELTS Listening'da qayd yozsa böladimi? Menga eng köp beriladigan savollardan biri.\n\nHa, böladi. Imtihonda qoğoz va qalam beriladi, xohlagan narsangizni yozib olasiz. Lekin javobni kompyuterdagi katakka kiritasiz, qoğozdagi yozuv tekşirilmaydi.\n\nPaper-based IELTS'dan farqi şu: oxirida javoblarni köçiriş uçun 10 daqiqa yöq, faqat tekşirib çiqiş uçun 2 daqiqa beriladi. Şuning uçun \"keyin köçiraman\" deb kutmang, eşitgan zahoti kiriting.\n\nSiz Listening'da avval qoğozga yozasizmi yoki darhol ekranga?",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-11-tgn-b",
-      "date": "2026-12-11",
-      "time": "21:27",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "About 3 in 4 students who wrote Writing in my last mock had at least one slip with articles, plurals or commas. Here is one I saw:\n\n\"...old.However watching TV...\"\n\nTwo sentences got glued together. It should be \"... old. However, watching TV...\": full stop, one space, capital H, and a comma after \"However\".\n\nThe same comma goes after \"Moreover\", \"In addition\" and \"On the other hand\" when they start a sentence.\n\nRead your last paragraph out loud. Wherever you pause, check the punctuation.",
       "images": [],
       "rev": 1
     },
@@ -471,6 +350,38 @@
       "format": "tg_post",
       "caption": "Tired yoki tiring? Köp adaştiriladigan juftlik.\n\nBir essayda şunday gap bor edi: \"long and tired lessons\". Töğrisi: \"long and tiring lessons\".\n\n-ing narsa qanday ekanini aytadi: dars çarçatadi, demak tiring. -ed odam nima his qilişini aytadi: \"I was tired after the lesson.\"\n\nBoring va bored ham xuddi şunday. Sinab köring: \"The film was so ___ that I fell asleep.\" Boring mi, bored mi?",
       "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-19-tgn-a",
+      "date": "2026-12-19",
+      "time": "08:44",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "If Task 1 gives you two visuals, name both in your first sentence.\n\nI keep seeing \"The given pie chart illustrates...\" when the task has a pie chart and a table. Then the examiner is left wondering: what about the table?\n\nBetter: \"The pie chart and the table illustrate...\" Two visuals, plural verb. A small change, but it shows you read the whole task.",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-19-tgn-b",
+      "date": "2026-12-19",
+      "time": "21:26",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "Writing yozgan öquvçilarimning deyarli hammasida kamida bitta imlo xatosi bor.\n\nErtaga mock kuni. Essayni yozib bölgaç, oxirgi 2–3 daqiqani faqat imloga qoldiring: har bir sözni sekin, birma-bir öqib çiqing.\n\nXato köpinça qiyin sözlarda emas, oddiy sözlarda böladi: \"meneger\" → \"manager\", \"unhelth\" → \"unhealthy\".",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "2026-12-19-story-2",
+      "date": "2026-12-19",
+      "time": "18:30",
+      "channel": "ig_story",
+      "format": "story",
+      "caption": "Savol stikeri (sana va rasm orasidagi böş joyga): \"Writing'dan nimasi qörqitadi?\" Havola stikeri: ielts.dilshodustoz.uz, matni \"Joy band qiliş\". Joy sonini yozmang.",
+      "images": [
+        "content/agent-media/2026-12-19-2026-12-19-story-2.jpg"
+      ],
       "rev": 1
     }
   ]
