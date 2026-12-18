@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953193,
+  "last_update_id": 111953194,
   "drafts": {
     "2026-12-09 09:00 2026-12-09-ig-reel-1": {
       "date": "2026-12-09",
@@ -1458,9 +1458,10 @@
         "caption": "If Task 1 gives you two visuals, name both in your first sentence.\n\nI keep seeing \"The given pie chart illustrates...\" when the task has a pie chart and a table. Then the examiner is left wondering: what about the table?\n\nBetter: \"The pie chart and the table illustrate...\" Two visuals, plural verb. A small change, but it shows you read the whole task.",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-18T16:01:35.112Z",
-      "buttons_message_id": 862
+      "buttons_message_id": 862,
+      "decided_at": "2026-12-18T16:05:31.375Z"
     },
     "2026-12-19 18:30 2026-12-19-story-2": {
       "date": "2026-12-19",
