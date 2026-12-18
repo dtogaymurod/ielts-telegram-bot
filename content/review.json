@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953196,
+  "last_update_id": 111953197,
   "drafts": {
     "2026-12-09 09:00 2026-12-09-ig-reel-1": {
       "date": "2026-12-09",
@@ -1498,9 +1498,10 @@
         "caption": "Writing yozgan öquvçilarimning deyarli hammasida kamida bitta imlo xatosi bor.\n\nErtaga mock kuni. Essayni yozib bölgaç, oxirgi 2–3 daqiqani faqat imloga qoldiring: har bir sözni sekin, birma-bir öqib çiqing.\n\nXato köpinça qiyin sözlarda emas, oddiy sözlarda böladi: \"meneger\" → \"manager\", \"unhelth\" → \"unhealthy\".",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-18T16:01:36.612Z",
-      "buttons_message_id": 868
+      "buttons_message_id": 868,
+      "decided_at": "2026-12-18T16:06:22.392Z"
     }
   },
   "imported": [
