@@ -1373,10 +1373,11 @@
         "photo": "AgACAgIAAxkDAAIDTWskB19YkI26fhLtpRJHYQQ4-hw-AALTJWsbnoYhSQyrlDtMb3JRAQADAgADdwADPQQ",
         "caption": "<b>Fikrni kuçaytiriş</b>\n\nFikr + sabab + misol. Speaking'ning oxirgi qismida eng köp ball beradigan formula 💪\n\n1. Fikr: <b>I believe</b> online learning <b>is useful</b>\n2. Sabab: <b>because</b> it saves time\n3. Misol: <b>For instance</b>, my brother studies while travelling\n💡 Faqat fikr aytiş yetmaydi, <b>nega</b> ekanini körsating\n\nQaysi biri siz uçun yangi böldi? Izohda yozing 👇"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-17T16:01:36.104Z",
       "buttons_message_id": 846,
-      "decided_at": "2026-12-17T16:02:03.276Z"
+      "decided_at": "2026-12-17T16:02:03.276Z",
+      "published_at": "2026-12-18T13:00:50.227Z"
     },
     "2026-12-18 07:31 12-18-tgn-a": {
       "date": "2026-12-18",
@@ -1660,7 +1661,7 @@
     }
   ],
   "multilevel": {
-    "next": 31
+    "next": 32
   },
   "ask": {
     "message_id": 755,
