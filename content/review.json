@@ -1416,6 +1416,87 @@
       "buttons_message_id": 852,
       "decided_at": "2026-12-17T16:02:09.324Z",
       "published_at": "2026-12-18T08:52:43.117Z"
+    },
+    "2026-12-19 12:00": {
+      "date": "2026-12-19",
+      "slot": "12:00",
+      "label": "Shanba, 19.12 · 12:00 · To‘g‘ri yoki xato? #6",
+      "meta": {
+        "kind": "truefalse",
+        "index": 5
+      },
+      "status": "pending",
+      "created_at": "2026-12-18T16:01:33.478Z",
+      "buttons_message_id": 856
+    },
+    "2026-12-19 18:00": {
+      "date": "2026-12-19",
+      "slot": "18:00",
+      "label": "Shanba, 19.12 · 18:00 · 🟢 Multilevel kanal · Xat uçun söz soni (bazada 382 ta qoldi)",
+      "meta": {
+        "multilevel_index": 32,
+        "post_id": "ml_033",
+        "photo": "AgACAgIAAxkDAAIDWmslWN4DUM-yEdCoodteXKn8XCO5AALBIWsbnoYpST8Kw5El0o_VAQADAgADdwADPQQ",
+        "caption": "<b>Xat uçun söz soni</b>\n\nBir qatorda taxminan neçta söz yozasiz? Şuni bilsangiz, imtihonda sanaş şart bölmaydi 📏\n\n⚠️ Kam yozsangiz, savollarga <b>töliq javob bera olmaysiz</b>\n⚠️ Juda köp yozsangiz, <b>xato</b> köpayadi va <b>vaqt</b> yetmaydi\n✅ Topşiriqda berilgan söz sonini <b>aniq kuzating</b>\n💡 Maşqda sözlarni sanab, öz hajmingizni his qiling\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
+      },
+      "status": "pending",
+      "created_at": "2026-12-18T16:01:34.595Z",
+      "buttons_message_id": 859
+    },
+    "2026-12-19 08:44 12-19-tgn-a": {
+      "date": "2026-12-19",
+      "slot": "08:44 12-19-tgn-a",
+      "label": "Shanba, 19.12 · 08:44 12-19-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-19-tgn-a",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "If Task 1 gives you two visuals, name both in your first sentence.\n\nI keep seeing \"The given pie chart illustrates...\" when the task has a pie chart and a table. Then the examiner is left wondering: what about the table?\n\nBetter: \"The pie chart and the table illustrate...\" Two visuals, plural verb. A small change, but it shows you read the whole task.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-18T16:01:35.112Z",
+      "buttons_message_id": 862
+    },
+    "2026-12-19 18:30 2026-12-19-story-2": {
+      "date": "2026-12-19",
+      "slot": "18:30 2026-12-19-story-2",
+      "label": "Shanba, 19.12 · 18:30 2026-12-19-story-2 · 📱 Agent · Instagram story (tayyor fayl sizga keladi) · story",
+      "meta": {
+        "agent_id": "2026-12-19-story-2",
+        "channel": "ig_story",
+        "format": "story",
+        "rev": 1,
+        "images": [
+          "content/agent-media/2026-12-19-2026-12-19-story-2.jpg"
+        ],
+        "caption": "Savol stikeri (sana va rasm orasidagi böş joyga): \"Writing'dan nimasi qörqitadi?\" Havola stikeri: ielts.dilshodustoz.uz, matni \"Joy band qiliş\". Joy sonini yozmang.",
+        "photos": [
+          "AgACAgIAAxkDAAIDYGslWN8d4HGGadjNoq6_Xd6ZyYAIAALCIWsbnoYpSd8ajjeJqPW2AQADAgADdwADPQQ"
+        ]
+      },
+      "status": "pending",
+      "created_at": "2026-12-18T16:01:36.137Z",
+      "buttons_message_id": 865
+    },
+    "2026-12-19 21:26 12-19-tgn-b": {
+      "date": "2026-12-19",
+      "slot": "21:26 12-19-tgn-b",
+      "label": "Shanba, 19.12 · 21:26 12-19-tgn-b · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-19-tgn-b",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Writing yozgan öquvçilarimning deyarli hammasida kamida bitta imlo xatosi bor.\n\nErtaga mock kuni. Essayni yozib bölgaç, oxirgi 2–3 daqiqani faqat imloga qoldiring: har bir sözni sekin, birma-bir öqib çiqing.\n\nXato köpinça qiyin sözlarda emas, oddiy sözlarda böladi: \"meneger\" → \"manager\", \"unhelth\" → \"unhealthy\".",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-18T16:01:36.612Z",
+      "buttons_message_id": 868
     }
   },
   "imported": [
