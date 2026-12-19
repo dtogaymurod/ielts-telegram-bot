@@ -129,48 +129,6 @@
       "rev": 1
     },
     {
-      "id": "12-12-tgn-a",
-      "date": "2026-12-12",
-      "time": "13:09",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "Almost 2 in 3 students who wrote Writing in my mocks had an article problem somewhere. In Task 1 it often hides in trend words.\n\n\"represented a significant growth\" should be \"showed significant growth\". Growth is usually uncountable, so no \"a\". But increase, rise and drop are countable: \"a significant increase\", \"a sharp drop\".\n\nThe opposite slip happens too: \"experienced extremely similar pattern\" needs \"an\". Pattern is countable.\n\nWhen you describe a trend, look at the noun first. Then decide on the article.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-12-tgn-b",
-      "date": "2026-12-12",
-      "time": "22:47",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "Task 1 da yoş guruhlari bilan grafik kelsa, mocklarimda şu ikki ibora tez-tez xato çiqyapti.\n\n\"individual aged from 16 to 24\" → \"individuals aged 16 to 24\"\n\nOdamlar köp, demak \"individuals\" yoki oddiyroq \"people\". \"aged\" dan keyin \"from\" şart emas: \"aged 16 to 24\" yoki \"aged between 16 and 24\".\n\n\"while that of for playing sport\" → \"while the figures for playing sport\"\n\n\"that of\" dan keyin \"for\" qöyilmaydi. Ikkilansangiz, otni qaytadan yozing: \"the figure for\", \"the percentage of\".\n\nOxirgi Task 1 javobingizda \"that of\" bormi?",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "2026-12-12-story-2",
-      "date": "2026-12-12",
-      "time": "18:30",
-      "channel": "ig_story",
-      "format": "story",
-      "caption": "Savol stikeri (matn va rasm orasidagi böş joyga): \"Mock haqida savolingiz?\". Havola stikeri: ielts.dilshodustoz.uz, matni \"Joy band qiliş\". Joy sonini yozmang.",
-      "images": [
-        "content/agent-media/2026-12-12-2026-12-12-story-2.jpg"
-      ],
-      "rev": 1
-    },
-    {
-      "id": "2026-12-12-tgml-3",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "channel": "tg_multilevel",
-      "format": "tg_post",
-      "caption": "Mocklarimdagi Multilevel Writing javoblarining taxminan 10 tadan 6 tasida söz şakli xatosi bor. Şu uç gapdagi xatoni toping:\n\n1. <i>...very useful and creativity.</i>\n2. <i>...our school necessary new computers.</i>\n3. <i>...technology causes us more alone.</i>\n\nAvval javobingizni izohda yozing, keyin pastga tuşing.\n\n.\n.\n.\n\nJavoblar:\n1. <i>very useful and creative</i>: \"and\" ikki sifatni boğlaydi.\n2. <i>our school needs new computers</i>: \"necessary\" sifat, gapga fe'l kerak.\n3. <i>technology makes us feel lonely</i>: \"cause\" bu ma'noda işlamaydi.",
-      "images": [],
-      "rev": 1
-    },
-    {
       "id": "2026-12-16-ig-reel-1",
       "date": "2026-12-16",
       "time": "09:00",
@@ -382,6 +340,26 @@
       "images": [
         "content/agent-media/2026-12-19-2026-12-19-story-2.jpg"
       ],
+      "rev": 1
+    },
+    {
+      "id": "12-20-tgn-a",
+      "date": "2026-12-20",
+      "time": "07:58",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "Writing bahosining taxminan uçdan ikki qismi Task 2 dan keladi. Şuning uçun \"qaysi biridan boşlay?\" degan savolga javobim: Task 2 dan.\n\nUnga 40 daqiqa, keyin Task 1 ga 20 daqiqa. Soatga qarab turing, Task 2 ni çözib yubormang.\n\nLekin tartibdan muhimroq narsa bor: ikkalasini ham yozing. Böş qolgan task har qanday tartib xatosidan qimmatroq tuşadi.",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-20-tgn-b",
+      "date": "2026-12-20",
+      "time": "21:47",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "\"The half of the respondents\" should be \"half of the respondents\". I saw this in a Task 1 answer, and it's a very common slip.\n\nBefore \"half of\", there's usually no \"the\": half of the students, half of the time.\n\nYou need \"the\" only when you mean a specific half: the first half of the year, the second half of the century.\n\nIf you wrote Task 1 today, think back: did you write \"the half of\"?",
+      "images": [],
       "rev": 1
     }
   ]
