@@ -1425,10 +1425,11 @@
         "kind": "truefalse",
         "index": 5
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-18T16:01:33.478Z",
       "buttons_message_id": 856,
-      "decided_at": "2026-12-18T16:05:06.780Z"
+      "decided_at": "2026-12-18T16:05:06.780Z",
+      "published_at": "2026-12-19T07:01:36.565Z"
     },
     "2026-12-19 18:00": {
       "date": "2026-12-19",
