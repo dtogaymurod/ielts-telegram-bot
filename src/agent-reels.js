@@ -84,6 +84,21 @@ export async function sendVideo(chatId, path, caption = '', markup = null) {
   return data.result;
 }
 
+/** Send an audio file from the repo (Listening clip). Returns the Telegram message. */
+export async function sendAudio(chatId, path, caption = '', markup = null, title = '') {
+  const form = new FormData();
+  form.append('chat_id', String(chatId));
+  form.append('audio', new Blob([readFileSync(path)], { type: 'audio/mpeg' }), path.split('/').pop());
+  if (title) form.append('title', String(title).slice(0, 64));
+  form.append('performer', 'Dilshod Ustoz');
+  if (caption) { form.append('caption', caption); form.append('parse_mode', 'HTML'); }
+  if (markup) form.append('reply_markup', JSON.stringify(markup));
+  const response = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendAudio`, { method: 'POST', body: form });
+  const data = await response.json();
+  if (!data.ok) throw new Error(`Telegram API error [${data.error_code}]: ${data.description}`);
+  return data.result;
+}
+
 const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 /** Preview: the silent reel, then the script to read. Returns the id of the script message. */

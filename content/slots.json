@@ -1,4 +1,15 @@
 {
-  "_note": "Botning özi yozadigan kanal postlari. false = o'çiq: preview ham, post ham çiqmaydi. 19:30 (Lone Wolf + skill rasmli post) ustoz 2026-11-29 qarori bilan öçirildi: 19:30 da endi agentlarning tabiiy matnli posti çiqadi (smm-agents strategy.md 6).",
-  "daily_1930": false
+  "_note": "Botning özi yozadigan kanal postlari. false = o'çiq: preview ham, post ham çiqmaydi. 19:30 (Lone Wolf + skill rasmli post) ustoz 2026-11-29 qarori bilan öçirildi: 19:30 da endi agentlarning tabiiy matnli posti çiqadi (smm-agents strategy.md 6). 2026-12-16 ustoz: har kanalda kuniga 1 ta post, navbat bilan, hech narsa yöqolmaydi. rotate: kanal uçun turlar ketma-ketligi; har kuni keyingi tur (navbatda bori) çiqadi. agent = agentlar navbatidagi eng eski çiqmagan post (sanasidan qat'i nazar), genz = 12:00 quiz, video = dumaloq video, bank = Multilevel 18:00 dars posti.",
+  "daily_1930": false,
+  "rotate": {
+    "tg_english": [
+      "agent",
+      "genz",
+      "video"
+    ],
+    "tg_multilevel": [
+      "bank",
+      "agent"
+    ]
+  }
 }
