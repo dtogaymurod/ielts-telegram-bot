@@ -1501,10 +1501,11 @@
         "caption": "Writing yozgan öquvçilarimning deyarli hammasida kamida bitta imlo xatosi bor.\n\nErtaga mock kuni. Essayni yozib bölgaç, oxirgi 2–3 daqiqani faqat imloga qoldiring: har bir sözni sekin, birma-bir öqib çiqing.\n\nXato köpinça qiyin sözlarda emas, oddiy sözlarda böladi: \"meneger\" → \"manager\", \"unhelth\" → \"unhealthy\".",
         "photos": []
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-18T16:01:36.612Z",
       "buttons_message_id": 868,
-      "decided_at": "2026-12-18T16:06:22.392Z"
+      "decided_at": "2026-12-18T16:06:22.392Z",
+      "published_at": "2026-12-19T16:26:32.076Z"
     },
     "2026-12-20 12:00": {
       "date": "2026-12-20",
