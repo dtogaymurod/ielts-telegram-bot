@@ -1505,6 +1505,66 @@
       "created_at": "2026-12-18T16:01:36.612Z",
       "buttons_message_id": 868,
       "decided_at": "2026-12-18T16:06:22.392Z"
+    },
+    "2026-12-20 12:00": {
+      "date": "2026-12-20",
+      "slot": "12:00",
+      "label": "Yakshanba, 20.12 · 12:00 · Hafta testi",
+      "meta": {
+        "kind": "weekly",
+        "index": 4
+      },
+      "status": "pending",
+      "created_at": "2026-12-19T16:01:48.127Z",
+      "buttons_message_id": 876
+    },
+    "2026-12-20 18:00": {
+      "date": "2026-12-20",
+      "slot": "18:00",
+      "label": "Yakshanba, 20.12 · 18:00 · 🟢 Multilevel kanal · Şart gaplar: if (bazada 381 ta qoldi)",
+      "meta": {
+        "multilevel_index": 33,
+        "post_id": "ml_034",
+        "photo": "AgACAgIAAxkDAAIDbmsmqmyMqb6BLZC7YYURbEAzseNsAAIiKmsb2yg4SR2b1270vlcZAQADAgADdwADPQQ",
+        "caption": "<b>Şart gaplar: if</b>\n\nIzohda yozing: If I had a million dollars, I would ... 👇\n\n1. <b>Real</b>: If it <b>rains</b>, I <b>will</b> stay at home.\n2. <b>Xayoliy</b>: If I <b>had</b> money, I <b>would</b> travel.\n❌ If I <b>will</b> have time ... deb aytmang\n💡 Speaking'da \"what would you do if ...\" savollari juda köp\n\nDöstingizga yuboring, u ham Multilevel topşiryaptimi? 👀"
+      },
+      "status": "pending",
+      "created_at": "2026-12-19T16:01:49.177Z",
+      "buttons_message_id": 879
+    },
+    "2026-12-20 07:58 12-20-tgn-a": {
+      "date": "2026-12-20",
+      "slot": "07:58 12-20-tgn-a",
+      "label": "Yakshanba, 20.12 · 07:58 12-20-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-20-tgn-a",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Writing bahosining taxminan uçdan ikki qismi Task 2 dan keladi. Şuning uçun \"qaysi biridan boşlay?\" degan savolga javobim: Task 2 dan.\n\nUnga 40 daqiqa, keyin Task 1 ga 20 daqiqa. Soatga qarab turing, Task 2 ni çözib yubormang.\n\nLekin tartibdan muhimroq narsa bor: ikkalasini ham yozing. Böş qolgan task har qanday tartib xatosidan qimmatroq tuşadi.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-19T16:01:49.537Z",
+      "buttons_message_id": 882
+    },
+    "2026-12-20 21:47 12-20-tgn-b": {
+      "date": "2026-12-20",
+      "slot": "21:47 12-20-tgn-b",
+      "label": "Yakshanba, 20.12 · 21:47 12-20-tgn-b · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-20-tgn-b",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "\"The half of the respondents\" should be \"half of the respondents\". I saw this in a Task 1 answer, and it's a very common slip.\n\nBefore \"half of\", there's usually no \"the\": half of the students, half of the time.\n\nYou need \"the\" only when you mean a specific half: the first half of the year, the second half of the century.\n\nIf you wrote Task 1 today, think back: did you write \"the half of\"?",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-19T16:01:49.991Z",
+      "buttons_message_id": 885
     }
   },
   "imported": [
