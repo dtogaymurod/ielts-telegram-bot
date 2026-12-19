@@ -40,7 +40,7 @@ import { join, dirname, isAbsolute } from 'path';
 import { fileURLToPath } from 'url';
 import { callApi, sendLocalPhoto, sendDocument, sendDocumentGroup, setTargetChat } from './telegram.js';
 import { MULTILEVEL_CHANNEL_ID } from './multilevel.js';
-import { isReelPost, isReelDraft, showReel, showCameraReel, attachVoice, attachCamera, sendVideo } from './agent-reels.js';
+import { isReelPost, isReelDraft, showReel, showCameraReel, attachVoice, attachCamera, sendVideo, sendAudio } from './agent-reels.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -143,6 +143,12 @@ async function render(chatId, post) {
   const images = post.images || [];
   const shortCaption = caption.length <= CAPTION_LIMIT;
   const markup = linkButton(post.button);
+  if (post.audio) {
+    // Listening clip (mp3 in the repo): audio message with the caption under it
+    const sent = await sendAudio(chatId, localPath(post.audio), shortCaption ? caption : '', markup, post.audio_title);
+    if (!shortCaption) await callApi('sendMessage', { chat_id: chatId, text: caption, parse_mode: 'HTML', disable_web_page_preview: true });
+    return { photos: [], audio_id: sent.audio?.file_id };
+  }
   if (post.video) {
     const sent = await sendVideo(chatId, localPath(post.video), shortCaption ? caption : '', markup);
     if (!shortCaption) await callApi('sendMessage', { chat_id: chatId, text: caption, parse_mode: 'HTML', disable_web_page_preview: true });
@@ -212,6 +218,7 @@ export function prepareAgentDrafts(date, adminId, only = '') {
           meta.photos = shown.photos;
           if (shown.files?.length) { meta.file_ids = shown.files; meta.files_caption = post.files_caption || ''; }
           if (shown.video_id) meta.video_id = shown.video_id;
+          if (shown.audio_id) meta.audio_id = shown.audio_id;
           if (post.button) meta.button = post.button;
         },
       };
@@ -280,6 +287,11 @@ async function publishAgentBody(draft) {
   const photos = (draft.meta.photos || []).filter(Boolean);
   const shortCaption = caption.length <= CAPTION_LIMIT;
   const markup = linkButton(draft.meta.button);
+  if (draft.meta.audio_id) {
+    await callApi('sendAudio', { chat_id: chatId, audio: draft.meta.audio_id, caption: shortCaption ? caption : '', parse_mode: 'HTML', ...(markup ? { reply_markup: markup } : {}) });
+    if (!shortCaption) await callApi('sendMessage', { chat_id: chatId, text: caption, parse_mode: 'HTML', disable_web_page_preview: true });
+    return;
+  }
   if (!draft.meta.video_id && draft.meta.video) {
     // approved without a preview upload (approved by the teacher in the project thread): send the file itself
     await sendVideo(chatId, localPath(draft.meta.video), shortCaption ? caption : '', markup);
