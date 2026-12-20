@@ -1548,10 +1548,11 @@
         "caption": "Writing bahosining taxminan uçdan ikki qismi Task 2 dan keladi. Şuning uçun \"qaysi biridan boşlay?\" degan savolga javobim: Task 2 dan.\n\nUnga 40 daqiqa, keyin Task 1 ga 20 daqiqa. Soatga qarab turing, Task 2 ni çözib yubormang.\n\nLekin tartibdan muhimroq narsa bor: ikkalasini ham yozing. Böş qolgan task har qanday tartib xatosidan qimmatroq tuşadi.",
         "photos": []
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-19T16:01:49.537Z",
       "buttons_message_id": 882,
-      "decided_at": "2026-12-19T16:30:20.514Z"
+      "decided_at": "2026-12-19T16:30:20.514Z",
+      "published_at": "2026-12-20T02:58:40.727Z"
     },
     "2026-12-20 21:47 12-20-tgn-b": {
       "date": "2026-12-20",
