@@ -1518,10 +1518,11 @@
         "kind": "weekly",
         "index": 4
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-19T16:01:48.127Z",
       "buttons_message_id": 876,
-      "decided_at": "2026-12-19T16:29:57.370Z"
+      "decided_at": "2026-12-19T16:29:57.370Z",
+      "published_at": "2026-12-20T07:01:45.954Z"
     },
     "2026-12-20 18:00": {
       "date": "2026-12-20",
