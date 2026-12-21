@@ -1555,6 +1555,32 @@
       "buttons_message_id": 898,
       "decided_at": "2026-12-20T16:02:17.745Z",
       "published_at": "2026-12-21T13:00:32.169Z"
+    },
+    "2026-12-22 12:00": {
+      "date": "2026-12-22",
+      "slot": "12:00",
+      "label": "Seshanba, 22.12 · 12:00 · Oddiy vs Band 9 #6",
+      "meta": {
+        "kind": "upgrade",
+        "index": 5
+      },
+      "status": "pending",
+      "created_at": "2026-12-21T16:01:39.639Z",
+      "buttons_message_id": 902
+    },
+    "2026-12-22 18:00": {
+      "date": "2026-12-22",
+      "slot": "18:00",
+      "label": "Seshanba, 22.12 · 18:00 · 🟢 Multilevel kanal · Xatolar daftari (bazada 379 ta qoldi)",
+      "meta": {
+        "multilevel_index": 35,
+        "post_id": "ml_036",
+        "photo": "AgACAgIAAxkDAAIDiGspTWQHgaEx9xxCTQcZHQtIR8PAAAInJmsbAAGrSEmfgr29TQT_ygEAAwIAA3cAAz0E",
+        "caption": "<b>Xatolar daftari</b>\n\nBu oddiy odat ballingizni boşqa har qanday kitobdan tezroq kötaradi 📈\n\n📒 Har maşqdan keyin xatolaringizni <b>daftarga</b> yozing\n✍️ Yonida <b>töğri variantni</b> yozing\n🔁 Har hafta oxirida daftarni <b>qayta öqing</b>\n💡 Eng köp takrorlanadigan xato = eng birinçi örganiladigan mavzu\n\nQaysi biri siz uçun yangi böldi? Izohda yozing 👇"
+      },
+      "status": "pending",
+      "created_at": "2026-12-21T16:01:40.976Z",
+      "buttons_message_id": 905
     }
   },
   "imported": [
@@ -1807,7 +1833,7 @@
     "sent_at": "2026-12-20T04:01:30.993Z"
   },
   "rotation": {
-    "tg_english": "agent",
+    "tg_english": "genz",
     "tg_multilevel": "bank"
   }
 }
