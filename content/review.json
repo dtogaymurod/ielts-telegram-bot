@@ -1550,10 +1550,11 @@
         "photo": "AgACAgIAAxkDAAIDgWsn--Q0OoQ-f7DVMv4bPjVeGllaAAKAJmsbAAGrQEnNbdqVdu1aXwEAAwIAA3cAAz0E",
         "caption": "<b>Imlo muhim!</b>\n\nBitta harf xato bölsa ham javob xato hisoblanadi 😬\n\nIngliz alifbosini tez aytiş maşqini qiling 🔤\n\n⚠️ Ismlar harflab aytiladi: <b>B-R-O-W-N</b>\n⚠️ <b>double L</b> = LL\n✅ Köp uçraydigan sözlar: <b>accommodation</b>, <b>library</b>, <b>Wednesday</b>\n💡 Javobni yozgaç, <b>imlosini tekşiring</b>\n\nIzohlarda öz misolingizni yozing, tekşirib beraman 👇"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-20T16:01:41.031Z",
       "buttons_message_id": 898,
-      "decided_at": "2026-12-20T16:02:17.745Z"
+      "decided_at": "2026-12-20T16:02:17.745Z",
+      "published_at": "2026-12-21T13:00:32.169Z"
     }
   },
   "imported": [
@@ -1799,7 +1800,7 @@
     }
   ],
   "multilevel": {
-    "next": 34
+    "next": 35
   },
   "ask": {
     "message_id": 887,
