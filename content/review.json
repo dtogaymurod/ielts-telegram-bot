@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953204,
+  "last_update_id": 111953205,
   "drafts": {
     "2026-12-09 09:00 2026-12-09-ig-reel-1": {
       "date": "2026-12-09",
@@ -1579,9 +1579,10 @@
         "photo": "AgACAgIAAxkDAAIDiGspTWQHgaEx9xxCTQcZHQtIR8PAAAInJmsbAAGrSEmfgr29TQT_ygEAAwIAA3cAAz0E",
         "caption": "<b>Xatolar daftari</b>\n\nBu oddiy odat ballingizni boşqa har qanday kitobdan tezroq kötaradi 📈\n\n📒 Har maşqdan keyin xatolaringizni <b>daftarga</b> yozing\n✍️ Yonida <b>töğri variantni</b> yozing\n🔁 Har hafta oxirida daftarni <b>qayta öqing</b>\n💡 Eng köp takrorlanadigan xato = eng birinçi örganiladigan mavzu\n\nQaysi biri siz uçun yangi böldi? Izohda yozing 👇"
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-21T16:01:40.976Z",
-      "buttons_message_id": 905
+      "buttons_message_id": 905,
+      "decided_at": "2026-12-21T16:05:23.251Z"
     }
   },
   "imported": [
