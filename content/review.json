@@ -1398,6 +1398,48 @@
       "buttons_message_id": 911,
       "decided_at": "2026-12-22T16:13:24.971Z",
       "published_at": "2026-12-23T13:00:37.083Z"
+    },
+    "2026-12-24 21:52 wp-6-osish": {
+      "date": "2026-12-24",
+      "slot": "21:52 wp-6-osish",
+      "label": "Payshanba, 24.12 · 21:52 wp-6-osish · 🤖 Agent · @dilshod_english · wallpaper",
+      "meta": {
+        "agent_id": "wp-6-osish",
+        "channel": "tg_english",
+        "format": "wallpaper",
+        "rev": 1,
+        "images": [
+          "content/wallpapers/dilshod-ustoz-6-osish-phone.jpg",
+          "content/wallpapers/dilshod-ustoz-6-osish-laptop.jpg"
+        ],
+        "caption": "Your score is basically a picture of your routine.\n\nChange the routine and the graph changes with it. Not in a day, but it does.\n\nNew wallpaper, files below.",
+        "photos": [
+          "AgACAgIAAxkDAAIDkmsr8F5iwg7hMGZCiLp2x9tG5dDDAAIsKmsbvIxhSTm8ht1bwXaqAQADAgADdwADPQQ",
+          "AgACAgIAAxkDAAIDk2sr8F9WE-YwtMkmwCryO-8Eu6ofAAItKmsbvIxhSWErbFJiPr-dAQADAgADdwADPQQ"
+        ],
+        "file_ids": [
+          "BQACAgIAAxUHayvwYNgINoPXE862t3CZ8kBIiHgAAiO_AAK8jGFJw9ZDoCBA4is9BA",
+          "BQACAgIAAxUHayvwYBOHI11LPNa8CxGoX-yh9OMAAiS_AAK8jGFJfVtndhfhBqo9BA"
+        ],
+        "files_caption": "Full quality files: phone + laptop. Tap to download."
+      },
+      "status": "pending",
+      "created_at": "2026-12-23T16:01:36.858Z",
+      "buttons_message_id": 920
+    },
+    "2026-12-24 18:00": {
+      "date": "2026-12-24",
+      "slot": "18:00",
+      "label": "Payshanba, 24.12 · 18:00 · 🟢 Multilevel kanal · Texnologiya mavzusi (bazada 377 ta qoldi)",
+      "meta": {
+        "multilevel_index": 37,
+        "post_id": "ml_038",
+        "photo": "AgACAgIAAxkDAAIDmmsr8GH_uskt-VG-bLDapHWyT7NuAAIuKmsbvIxhSTc98jeZIPyEAQADAgADdwADPQQ",
+        "caption": "<b>Texnologiya mavzusi</b>\n\nKuniga qança screen time'ingiz bor? Izohda yozing 👇\n\n📱 <b>addicted to</b> = ... ga qaram\n🌐 <b>social media</b> = ijtimoiy tarmoqlar\n🤖 <b>artificial intelligence</b> = sun'iy intellekt\n⏳ <b>screen time</b> = ekranda ötkazilgan vaqt\n\nDöstingizga yuboring, u ham Multilevel topşiryaptimi? 👀"
+      },
+      "status": "pending",
+      "created_at": "2026-12-23T16:01:38.080Z",
+      "buttons_message_id": 923
     }
   },
   "imported": [
@@ -1643,7 +1685,7 @@
     "sent_at": "2026-12-20T04:01:30.993Z"
   },
   "rotation": {
-    "tg_english": "video",
+    "tg_english": "agent",
     "tg_multilevel": "bank"
   }
 }
