@@ -7,6 +7,7 @@
  * Instagram posts (ig_ustoz) go to the mock site's Instagram queue.
  * Only posts the teacher approved in the project thread ("approved_in") go out.
  */
+import { readFileSync } from 'fs';
 import { loadQueue, postNow, replacePhoto, editText, publishInstagramDraft } from '../src/agent-posts.js';
 
 const [id, messageId] = process.argv.slice(2);
@@ -15,7 +16,20 @@ if (!post) {
   console.error(`No post with id "${id}" in content/agent-queue.json`);
   process.exit(1);
 }
-if (messageId && !post.images?.length) {
+if (post.format === 'video_note') {
+  // a round video made in the project thread: uploaded from the repo file as a Telegram video note
+  if (!post.approved_in) throw new Error(`Post ${id} has no "approved_in": approve it first`);
+  const chatId = post.channel === 'tg_english' ? process.env.TELEGRAM_CHANNEL_ID : null;
+  if (!chatId) throw new Error(`Round videos only for tg_english, not ${post.channel}`);
+  const form = new FormData();
+  form.append('chat_id', chatId);
+  form.append('length', '640');
+  form.append('video_note', new Blob([readFileSync(post.video)], { type: 'video/mp4' }), 'video.mp4');
+  const response = await fetch(`https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}/sendVideoNote`, { method: 'POST', body: form });
+  const result = await response.json();
+  if (!result.ok) throw new Error(`sendVideoNote failed: ${result.description}`);
+  console.log(`✅ Round video ${id} posted (message ${result.result.message_id})`);
+} else if (messageId && !post.images?.length) {
   await editText(post, messageId);
   console.log(`✅ Text of message ${messageId} replaced with ${id} rev ${post.rev || 1}`);
 } else if (messageId) {
