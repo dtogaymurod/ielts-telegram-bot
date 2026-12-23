@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953208,
+  "last_update_id": 111953209,
   "drafts": {
     "2026-12-09 09:00 2026-12-09-ig-reel-1": {
       "date": "2026-12-09",
@@ -1438,9 +1438,10 @@
         "photo": "AgACAgIAAxkDAAIDmmsr8GH_uskt-VG-bLDapHWyT7NuAAIuKmsbvIxhSTc98jeZIPyEAQADAgADdwADPQQ",
         "caption": "<b>Texnologiya mavzusi</b>\n\nKuniga qança screen time'ingiz bor? Izohda yozing 👇\n\n📱 <b>addicted to</b> = ... ga qaram\n🌐 <b>social media</b> = ijtimoiy tarmoqlar\n🤖 <b>artificial intelligence</b> = sun'iy intellekt\n⏳ <b>screen time</b> = ekranda ötkazilgan vaqt\n\nDöstingizga yuboring, u ham Multilevel topşiryaptimi? 👀"
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-23T16:01:38.080Z",
-      "buttons_message_id": 923
+      "buttons_message_id": 923,
+      "decided_at": "2026-12-23T16:03:51.872Z"
     }
   },
   "imported": [
