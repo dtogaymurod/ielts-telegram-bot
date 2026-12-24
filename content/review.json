@@ -1350,6 +1350,32 @@
       "buttons_message_id": 923,
       "decided_at": "2026-12-23T16:03:51.872Z",
       "published_at": "2026-12-24T13:00:46.561Z"
+    },
+    "2026-12-25 12:00": {
+      "date": "2026-12-25",
+      "slot": "12:00",
+      "label": "Juma, 25.12 · 12:00 · Emoji topishmoq #7",
+      "meta": {
+        "kind": "emoji",
+        "index": 6
+      },
+      "status": "pending",
+      "created_at": "2026-12-24T16:02:00.405Z",
+      "buttons_message_id": 928
+    },
+    "2026-12-25 18:00": {
+      "date": "2026-12-25",
+      "slot": "18:00",
+      "label": "Juma, 25.12 · 18:00 · 🟢 Multilevel kanal · Hikoya uçun ötgan zamon (bazada 376 ta qoldi)",
+      "meta": {
+        "multilevel_index": 38,
+        "post_id": "ml_039",
+        "photo": "AgACAgIAAxkDAAIDomstQfuf2rIMdr2V5xoUUWRY9zQoAAJ8KmsbvIxpSRash6n_86J9AQADAgADdwADPQQ",
+        "caption": "<b>Hikoya uçun ötgan zamon</b>\n\nÖtgan zamonni notöğri işlatiş Speaking'dagi grammatika ballini tuşiradi 📉\n\nIzohda ötgan hafta nima qilganingizni 2 gapda yozing 👇\n\n✅ Last summer I <b>went</b> to Samarkand.\n✅ While we <b>were walking</b>, it <b>started</b> to rain.\n❌ Yesterday I <b>go</b> to the park.\n💡 Gapirayotganda <b>zamonga e'tibor bering</b>\n\nIzohlarda öz misolingizni yozing, tekşirib beraman 👇"
+      },
+      "status": "pending",
+      "created_at": "2026-12-24T16:02:03.930Z",
+      "buttons_message_id": 931
     }
   },
   "imported": [
@@ -1595,7 +1621,7 @@
     "sent_at": "2026-12-20T04:01:30.993Z"
   },
   "rotation": {
-    "tg_english": "agent",
+    "tg_english": "genz",
     "tg_multilevel": "bank"
   }
 }
