@@ -1172,10 +1172,11 @@
         "photo": "AgACAgIAAxkDAAIDomstQfuf2rIMdr2V5xoUUWRY9zQoAAJ8KmsbvIxpSRash6n_86J9AQADAgADdwADPQQ",
         "caption": "<b>Hikoya uçun ötgan zamon</b>\n\nÖtgan zamonni notöğri işlatiş Speaking'dagi grammatika ballini tuşiradi 📉\n\nIzohda ötgan hafta nima qilganingizni 2 gapda yozing 👇\n\n✅ Last summer I <b>went</b> to Samarkand.\n✅ While we <b>were walking</b>, it <b>started</b> to rain.\n❌ Yesterday I <b>go</b> to the park.\n💡 Gapirayotganda <b>zamonga e'tibor bering</b>\n\nIzohlarda öz misolingizni yozing, tekşirib beraman 👇"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-24T16:02:03.930Z",
       "buttons_message_id": 931,
-      "decided_at": "2026-12-24T16:03:05.301Z"
+      "decided_at": "2026-12-24T16:03:05.301Z",
+      "published_at": "2026-12-25T13:00:38.823Z"
     }
   },
   "imported": [
@@ -1414,7 +1415,7 @@
     }
   ],
   "multilevel": {
-    "next": 38
+    "next": 39
   },
   "ask": {
     "message_id": 887,
