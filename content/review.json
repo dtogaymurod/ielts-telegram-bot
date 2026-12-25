@@ -1177,6 +1177,31 @@
       "buttons_message_id": 931,
       "decided_at": "2026-12-24T16:03:05.301Z",
       "published_at": "2026-12-25T13:00:38.823Z"
+    },
+    "2026-12-26 17:00": {
+      "date": "2026-12-26",
+      "slot": "17:00",
+      "label": "Shanba, 26.12 · 17:00 · 🎥 Dumaloq video (navbatda 27 ta)",
+      "meta": {
+        "video_id": "d-1RQRe9sOYG1PR_8jZJYC9KhSewAi6rqL8"
+      },
+      "status": "pending",
+      "created_at": "2026-12-25T16:01:36.424Z",
+      "buttons_message_id": 934
+    },
+    "2026-12-26 18:00": {
+      "date": "2026-12-26",
+      "slot": "18:00",
+      "label": "Shanba, 26.12 · 18:00 · 🟢 Multilevel kanal · Böş joyni töldiriş (bazada 375 ta qoldi)",
+      "meta": {
+        "multilevel_index": 39,
+        "post_id": "ml_040",
+        "photo": "AgACAgIAAxkDAAIDqGsuk2GZEjzg6_GCsveOv-4eWk7cAAJ9JmsbvtdwSR2eKSsYzWnbAQADAgADdwADPQQ",
+        "caption": "<b>Böş joyni töldiriş</b>\n\nGrammatikani biliş Reading'da ham ball beradi 🎯\n\n1. Böş joydan oldin <b>a/an</b> bölsa, keyin <b>ot</b> keladi\n2. Böş joydan oldin <b>to</b> bölsa, köpinça <b>fe'l</b> keladi\n3. Gapni töliq öqing, <b>ma'no</b> mos kelsin\n💡 Javobni qöygaç, gapni <b>qayta öqib</b> tekşiring\n\nQaysi biri siz uçun yangi böldi? Izohda yozing 👇"
+      },
+      "status": "pending",
+      "created_at": "2026-12-25T16:01:37.903Z",
+      "buttons_message_id": 937
     }
   },
   "imported": [
@@ -1422,7 +1447,7 @@
     "sent_at": "2026-12-20T04:01:30.993Z"
   },
   "rotation": {
-    "tg_english": "genz",
+    "tg_english": "video",
     "tg_multilevel": "bank"
   }
 }
