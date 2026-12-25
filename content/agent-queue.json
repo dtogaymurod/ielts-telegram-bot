@@ -2,44 +2,6 @@
   "_note": "Posts written by the SMM agents (repo dilshodustoz/smm-agents), already checked by the Muharrir agent. Shown at the 21:00 review with ✅ / ❌ / ✏️ (src/agent-posts.js). channel: tg_english | tg_multilevel | ig_ustoz. Telegram posts are published by the listener at their time; approved ig_ustoz posts are handed by the listener to the mock site's Instagram queue (pictures: JPEG files in content/agent-media/).",
   "posts": [
     {
-      "id": "wp-3-takror",
-      "date": "2026-12-14",
-      "time": "21:17",
-      "channel": "tg_english",
-      "format": "wallpaper",
-      "caption": "Listen. Read. Write. Speak. Then do it again tomorrow.\n\nThat's honestly the whole method. New wallpaper for your phone and laptop 👇",
-      "images": [
-        "content/wallpapers/dilshod-ustoz-3-takror-phone.jpg",
-        "content/wallpapers/dilshod-ustoz-3-takror-laptop.jpg"
-      ],
-      "files": [
-        "content/wallpapers/dilshod-ustoz-3-takror-phone.jpg",
-        "content/wallpapers/dilshod-ustoz-3-takror-laptop.jpg"
-      ],
-      "files_caption": "Full quality files: phone + laptop. Tap to download.",
-      "rev": 1,
-      "source": "wallpaper set, Dilshod 2026-12-04: twice a week, keep until posted"
-    },
-    {
-      "id": "wp-4-taymer",
-      "date": "2026-12-17",
-      "time": "22:06",
-      "channel": "tg_english",
-      "format": "wallpaper",
-      "caption": "If you practise with your phone next to you and no timer, the real exam will feel twice as hard.\n\n60 minutes, no pauses, no checking answers halfway. Practise like it's the real thing.\n\nThis week's wallpaper is below.",
-      "images": [
-        "content/wallpapers/dilshod-ustoz-4-taymer-phone.jpg",
-        "content/wallpapers/dilshod-ustoz-4-taymer-laptop.jpg"
-      ],
-      "files": [
-        "content/wallpapers/dilshod-ustoz-4-taymer-phone.jpg",
-        "content/wallpapers/dilshod-ustoz-4-taymer-laptop.jpg"
-      ],
-      "files_caption": "Full quality files: phone + laptop. Tap to download.",
-      "rev": 1,
-      "source": "wallpaper set, Dilshod 2026-12-04: twice a week, keep until posted"
-    },
-    {
       "id": "wp-5-xatolar",
       "date": "2026-12-21",
       "time": "21:33",
@@ -116,32 +78,6 @@
       "source": "wallpaper set, Dilshod 2026-12-04: twice a week, keep until posted"
     },
     {
-      "id": "2026-12-13-ig-reel-1",
-      "date": "2026-12-13",
-      "time": "09:00",
-      "channel": "ig_ustoz",
-      "format": "reels",
-      "camera": true,
-      "hook": "Task 1 da overview qayerga yoziladi?",
-      "script": "Task 1 da overview qayerga yoziladi?\nJavob oddiy.\nOverview kirişdan keyin keladi: ikkinçi abzas yoki kirişning oxiri.\nIkki gap yetadi.\nUnda raqam yöq. Faqat eng katta trend va eng katta farq.\nMasalan: \"Overall, car use rose steadily, while bus use fell.\"\nOverview bölmasa, Task Achievement'da 5 dan yuqori ball oliş qiyin.\nRaqamlar keyingi abzaslarga qoladi.\nOxirgi Task 1 ingizni oçing: overview bormi?",
-      "caption": "Where does the overview go in Task 1?\n\nRight after the introduction: as your second paragraph or the end of the introduction. Two sentences, no numbers, just the main trend and the biggest difference.\n\n\"Overall, car use rose steadily, while bus use fell.\"\n\nWithout a clear overview, it's hard to get above 5 for Task Achievement. Keep the numbers for the body paragraphs.\n\nCheck your last Task 1. Is there an overview?\n\n#IELTS #IELTSWriting #WritingTask1 #ingliztili",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "2026-12-16-ig-reel-1",
-      "date": "2026-12-16",
-      "time": "09:00",
-      "channel": "ig_ustoz",
-      "format": "reels",
-      "camera": true,
-      "hook": "Mockni faqat yakşanba topşirsa böladimi?",
-      "script": "Mockni faqat yakşanba topşirsa böladimi?\nYaqinda botimga şu savolni yozişdi.\nYöq, faqat yakşanba emas.\nKabinetingizda har hafta bitta bepul mock turadi.\nListening, Reading va Writing.\nIstalgan kuni, özingizga qulay vaqtda işlaysiz.\nHar dushanba yangisi oçiladi.\nYakşanba esa alohida, Mock kuni.\nBu haftaniki hali kabinetingizda.\nHavola profilda.",
-      "caption": "\"Can I take the mock on a day other than Sunday?\"\n\nYes. There is one free mock in your cabinet every week: Listening, Reading and Writing. Take it on any day, at any time. A new one opens every Monday.\n\nHar hafta kabinetingizda bitta bepul mock bor, istalgan kuni işlang. ielts.dilshodustoz.uz (havola profilda)\n\n#IELTS #IELTSmock #CDIELTS #ingliztili",
-      "images": [],
-      "rev": 1
-    },
-    {
       "id": "2026-12-20-ig-reel-2",
       "date": "2026-12-20",
       "time": "09:00",
@@ -151,162 +87,6 @@
       "hook": "Task 1 da köp raqam = yuqori ball?",
       "script": "Task 1 da qança köp raqam yozsangiz, şunça yaxşi. Afsona.\nÖtgan mockda Task 1 yozganlarning taxminan 3 tadan 2 tasida raqam yoki ma'lumot grafikka mos kelmadi.\nBoşqa son, boşqa yil yoki boşqa birlik.\nExaminer raqamlaringizni sanamaydi.\nU raqam töğrimi va eng muhimini tanladingizmi, şunga qaraydi.\nHamma raqamni köçirmang.\nEng kattasi, eng kiçigi va eng katta özgariş. Şu yetadi.\nYozib bölgaç, har bir raqamni grafik bilan bir marta solişitiring.\nSiz Task 1 da neçta raqam yozasiz?",
       "caption": "Myth: the more numbers you put in Task 1, the higher your score.\n\nIn my last mock, about 2 in 3 Task 1 answers had a number or detail that did not match the chart.\n\nYou don't need every number. Pick the key ones: the highest, the lowest and the biggest change. Then check each one against the chart before you finish.\n\nMultilevel'ga tayyorlanyapsizmi? Telegram: @dilshod_multilevel\n\n#IELTS #IELTSWriting #WritingTask1 #ingliztili",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-13-tgn-a",
-      "date": "2026-12-13",
-      "time": "07:53",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "Mockni qayta topşirsam böladimi? Botga şunday savol kelgan edi. Bugun yakşanba, Mock kuni, şuning uçun javobini hozir yozay.\n\nBir marta işlagan mockingizni qayta yozsangiz, ball baribir yaxşi çiqadi: savollar esingizda, javoblar tanış. Lekin bu ball darajangizni emas, xotirangizni körsatadi.\n\nYangi mock foydaliroq. Har duşanba kabinetda haftaning yangi bepul mocki oçiladi, yakşanba Mock kuni ham har hafta bor.\n\nBugungi natijani bir joyga yozib qöying. Keyingi haftadagi yangi mock bilan soliştirsangiz, haqiqiy ösişni körasiz.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-13-tgn-b",
-      "date": "2026-12-13",
-      "time": "21:16",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "If you wrote the mock today, here is what I'd do when your results come in: don't start with the overall band.\n\nThe overall band is an average, and averages hide things. The same band can sit on top of a strong Reading and a weak Writing, and those two need very different weeks.\n\nSo find your lowest section first. Then look inside it: which task, which question type, what kind of mistake keeps coming back. That is where next week's practice goes.\n\nAnd if you left Writing empty today, you already know which section it is.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-14-tgn-a",
-      "date": "2026-12-14",
-      "time": "08:23",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "6-dekabrdagi mockimda Writing yozganlarning taxminan 10 tadan 8 tasida vergul yoki böşliq xatosi bor edi. Imlodan keyin eng köp çiqqan xatolardan biri.\n\nIkki misol:\n\"5%.However\" → \"5%. However,\"\n\"students,accounting\" → \"students, accounting\"\n\nQoida oddiy: nuqta va verguldan keyin bitta böşliq, oldidan böşliq yöq. Gap boşidagi However'dan keyin esa vergul.\n\nMenimça, sababi telefon. Telefonda klaviatura böşliqni köpinça özi qöyadi, kompyuterda esa heç kim qöymaydi. CD IELTS'da javobni kompyuterda yozasiz, şuning uçun bu odatni hozirdan kompyuterda maşq qiling.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-15-tgn-a",
-      "date": "2026-12-15",
-      "time": "07:46",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "10 ta Writing'dan 8 tasida bir xil turdagi xato bor edi: artikl yoki birlik/köplik. Bu 6-dekabrdagi mockim.\n\nMocklarimdan ikki misol, ikkalasi teskari:\n\"the average number of hour\" → \"the average number of hours\"\n\"confidence and courages\" → \"confidence and courage\"\n\nBirinçisida -s yetişmayapti, ikkinçisida ortiqça. Courage sanalmaydigan ot, unga -s qöşilmaydi.\n\nYozib bölgaç, har bir otda bir soniya töxtang va özingizdan sörang: bitta mi, köp mi, umuman sanaladimi? Şu bitta savol ikkala xatoni ham uşlaydi.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-15-tgn-b",
-      "date": "2026-12-15",
-      "time": "22:08",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "Stuff or staff? One letter, and the meaning changes completely.\n\nIn my last mock someone wrote \"helpfulness of stuff\". I'm fairly sure they meant people, not things.\n\nStaff = the people who work somewhere: teachers, nurses, librarians.\nStuff = things, and it's informal: \"Put your stuff on the desk.\"\n\nSo in an essay you'll almost never need \"stuff\" at all. If you mean the people, it's staff.\n\nWhich pair of words do you always mix up? Tell me, and I'll write about it.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "2026-12-15-tg-1",
-      "date": "2026-12-15",
-      "time": "15:00",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "On the computer-delivered test you don't have to count your words. The word count is on the screen, and it changes as you type.\n\nUse it. A Task 2 essay under 250 words loses marks in Task Response, and a Task 1 answer under 150 loses them in Task Achievement. There is no spell-check, though, so the counter is the only help the screen gives you.\n\nMy rule: look at it twice. Once after your second body paragraph, and once before you move on. At 230? Add one more example, not a longer introduction.\n\nWhat surprised you most the first time you saw the computer screen?",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "2026-12-15-tgml-1",
-      "date": "2026-12-15",
-      "time": "14:30",
-      "channel": "tg_multilevel",
-      "format": "tg_post",
-      "caption": "Speaking'da savolni eşitdingiz, kallangiz esa böm-böş. Jim qolsangiz, examiner faqat sukutni eşitadi.\n\n2–3 soniya yutiş uçun iboralar bor. Ular javob emas, faqat öylayotganingizni körsatadi:\n\n<i>That's an interesting question.</i> Deyarli har savolga mos.\n<i>Let me think about it for a second.</i> Qiyin yoki kutilmagan savolda.\n<i>I've never really thought about it, but...</i> Mavzu notaniş bölsa, \"but\" dan keyin darhol fikr ayting.\n\nBitta qoida: bitta javobda bittasi, bir marta. Har savolni şunday boşlasangiz, yodlangan ibora darrov seziladi.\n\nSpeaking'dan qörqadigan dösingizga yuboring.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-16-tgn-a",
-      "date": "2026-12-16",
-      "time": "08:12",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "A small word went missing in one of the essays from my last mock: \"simply listening a teacher\".\n\nIt should be \"simply listening to a teacher\". Listen needs \"to\" before the person or thing: listen to music, listen to your partner, listen to the recording. Hear doesn't: \"I heard a noise.\" \"Can you hear me?\"\n\nWith no object, there's no \"to\" either: \"Just sit and listen.\"\n\nTry this for a week: learn \"listen to\" as one chunk, never just \"listen\" plus a noun.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-16-tgn-b",
-      "date": "2026-12-16",
-      "time": "21:34",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "6-dekabrdagi mockimda Writing yozganlarning taxminan 3 tadan 2 tasida Task 1 dagi kamida bitta raqam yoki ma'lumot grafikdagidan farq qilgan.\n\nBa'zan raqam töğri, lekin ibora uni boşqa ma'noga burib yuboradi. Mockdan bir misol:\n\"make up for 8%\" → \"make up 8%\"\n\n\"Make up\" = taşkil qilmoq: \"Students make up 8% of the total.\" \"Make up for\" esa örnini töldirmoq: \"Nothing can make up for lost time.\"\n\nOdat: Task 1 ni yozib bölgaç, har bir raqamni grafik bilan bittalab solişitiring. Bir daqiqa oladi.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-16-tgn-c",
-      "date": "2026-12-16",
-      "time": "13:41",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "Is \"In my point of view\" correct? Not quite, and it came up again in an essay from my last mock.\n\nIt mixes two phrases that are fine on their own: \"In my view\" and \"From my point of view\". View goes with \"in\", point of view goes with \"from\". \"In my opinion\" is also correct.\n\nOne more thing: use one of them once in Task 2, in the introduction or the conclusion. In every paragraph it starts to sound repetitive.\n\nWhich one do you usually write?",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "2026-12-16-tgml-2",
-      "date": "2026-12-16",
-      "time": "14:30",
-      "channel": "tg_multilevel",
-      "format": "tg_post",
-      "caption": "Multilevel mockimdagi xatlardan birida şu gap bor edi: <i>I'm happy from this.</i>\n\nÖzbekçada \"bundan xursandman\" deymiz, şuning uçun beixtiyor \"from\" yozilib qoladi. Inglizçada esa <i>happy about this</i> yoki <i>happy with this</i>.\n\nYana bir misol: <i>Thank you for asking our suggestions</i> → <i>Thank you for asking for our suggestions</i>. \"Ask someone\" = kimdandir söramoq, \"ask for something\" = nimanidir söramoq.\n\nBunday sifat va fe'llarni predlogi bilan birga yodlang: happy about, interested in, ask for, depend on.\n\nSiz qaysi predlogda köp adaşasiz?",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "2026-12-17-tg-2",
-      "date": "2026-12-17",
-      "time": "15:00",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "Three 7s and a blank Writing give you 5.5 overall.\n\nIn my free mocks, about half of the people who finish leave Writing empty.\n\nThis Sunday, 20 December, 06:00–21:00: free Mock day in real CD format. Write the essay this time, even a short one. Better here than in an exam that costs about 3 million soums.\n\nBook your seat in your cabinet, button below.",
-      "button": {
-        "text": "👤 Kabinetni oçiş",
-        "url": "https://ielts.dilshodustoz.uz/"
-      },
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "2026-12-17-story-1",
-      "date": "2026-12-17",
-      "time": "18:30",
-      "channel": "ig_story",
-      "format": "story",
-      "caption": "Sörovnoma stikeri (sana va rasm orasidagi böş joyga): \"Writing'ni yozasizmi?\" Ha / Hali qörqaman. Havola stikeri: ielts.dilshodustoz.uz, matni \"Joy band qiliş\". Joy sonini yozmang.",
-      "images": [
-        "content/agent-media/2026-12-17-2026-12-17-story-1.jpg"
-      ],
-      "rev": 1
-    },
-    {
-      "id": "12-18-tgn-a",
-      "date": "2026-12-18",
-      "time": "07:31",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "\"One the one hand\" should be \"On the one hand\". I found it in a student’s essay, and it is very easy to miss.\n\nFixed phrases go wrong because we write them from memory, and the eye skips them when we check: on the one hand, in my view, as a result.\n\nBefore you submit, read just your linking phrases once more, slowly. It takes ten seconds and saves you one silly mistake.",
-      "images": [],
-      "rev": 1
-    },
-    {
-      "id": "12-18-tgn-b",
-      "date": "2026-12-18",
-      "time": "13:52",
-      "channel": "tg_english",
-      "format": "tg_post",
-      "caption": "Tired yoki tiring? Köp adaştiriladigan juftlik.\n\nBir essayda şunday gap bor edi: \"long and tired lessons\". Töğrisi: \"long and tiring lessons\".\n\n-ing narsa qanday ekanini aytadi: dars çarçatadi, demak tiring. -ed odam nima his qilişini aytadi: \"I was tired after the lesson.\"\n\nBoring va bored ham xuddi şunday. Sinab köring: \"The film was so ___ that I fell asleep.\" Boring mi, bored mi?",
       "images": [],
       "rev": 1
     },
@@ -359,6 +139,16 @@
       "channel": "tg_english",
       "format": "tg_post",
       "caption": "\"The half of the respondents\" should be \"half of the respondents\". I saw this in a Task 1 answer, and it's a very common slip.\n\nBefore \"half of\", there's usually no \"the\": half of the students, half of the time.\n\nYou need \"the\" only when you mean a specific half: the first half of the year, the second half of the century.\n\nIf you wrote Task 1 today, think back: did you write \"the half of\"?",
+      "images": [],
+      "rev": 1
+    },
+    {
+      "id": "12-26-tgn-a",
+      "date": "2026-12-26",
+      "time": "21:38",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "Reading'da Matching sentence endings savollarining taxminan 3 tadan 2 tasi xato bölyapti, köpi umuman böş qoldirilgan.\n\nVariantlarga qaramasdan oldin gap boşini öqing va davomi qaysi söz turi bilan boşlanişini taxmin qiling: noun mi, verb mi? Grammatikasi mos kelmagan variantni darhol çizib taşlang.",
       "images": [],
       "rev": 1
     }
