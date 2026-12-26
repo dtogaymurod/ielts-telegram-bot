@@ -1090,10 +1090,11 @@
       "meta": {
         "video_id": "d-1RQRe9sOYG1PR_8jZJYC9KhSewAi6rqL8"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-25T16:01:36.424Z",
       "buttons_message_id": 934,
-      "decided_at": "2026-12-25T16:02:20.924Z"
+      "decided_at": "2026-12-25T16:02:20.924Z",
+      "published_at": "2026-12-26T12:00:48.955Z"
     },
     "2026-12-26 18:00": {
       "date": "2026-12-26",
@@ -1156,13 +1157,6 @@
     "1Pl77KvQg9L2-brFOsyrEG7UlBQ1VaJ8-"
   ],
   "videos": [
-    {
-      "id": "d-1RQRe9sOYG1PR_8jZJYC9KhSewAi6rqL8",
-      "name": "sf5_part2_savolni_oqing",
-      "file_id": "DQACAgIAAxkDAANyavIQVCB42WZ7bDUvSGEGXy9XYb8AAiG5AAJwA5FLa-c3oiP2Tvk9BA",
-      "duration": 46,
-      "added_at": "2026-11-09T18:26:29.160Z"
-    },
     {
       "id": "d-1_LdS4B-gdaGqODwHykmL-AyUka0rbHpe",
       "name": "double_question_3_oson",
