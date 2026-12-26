@@ -194,6 +194,9 @@ export function prepareAgentDrafts(date, adminId, only = '') {
     .filter((post) => post.date === date && validPost(post))
     // approved in the project thread: sent by post-now.yml, not previewed again (no double post)
     .filter((post) => !post.approved_in)
+    // camera reels (2026-12-13): their script and caption are agreed with the teacher in the
+    // Claude project thread and published from there via post-now.yml, never sent by the bot
+    .filter((post) => post.camera !== true)
     .filter((post) => !only || only === agentSlot(post))
     .sort((a, b) => a.time.localeCompare(b.time))
     .map((post) => {
