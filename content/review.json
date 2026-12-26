@@ -1106,10 +1106,11 @@
         "photo": "AgACAgIAAxkDAAIDqGsuk2GZEjzg6_GCsveOv-4eWk7cAAJ9JmsbvtdwSR2eKSsYzWnbAQADAgADdwADPQQ",
         "caption": "<b>Böş joyni töldiriş</b>\n\nGrammatikani biliş Reading'da ham ball beradi 🎯\n\n1. Böş joydan oldin <b>a/an</b> bölsa, keyin <b>ot</b> keladi\n2. Böş joydan oldin <b>to</b> bölsa, köpinça <b>fe'l</b> keladi\n3. Gapni töliq öqing, <b>ma'no</b> mos kelsin\n💡 Javobni qöygaç, gapni <b>qayta öqib</b> tekşiring\n\nQaysi biri siz uçun yangi böldi? Izohda yozing 👇"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-25T16:01:37.903Z",
       "buttons_message_id": 937,
-      "decided_at": "2026-12-25T16:02:23.860Z"
+      "decided_at": "2026-12-25T16:02:23.860Z",
+      "published_at": "2026-12-26T13:00:34.991Z"
     }
   },
   "imported": [
@@ -1341,7 +1342,7 @@
     }
   ],
   "multilevel": {
-    "next": 39
+    "next": 40
   },
   "ask": {
     "message_id": 887,
