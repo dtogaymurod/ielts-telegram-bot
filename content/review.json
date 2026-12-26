@@ -1111,6 +1111,37 @@
       "buttons_message_id": 937,
       "decided_at": "2026-12-25T16:02:23.860Z",
       "published_at": "2026-12-26T13:00:34.991Z"
+    },
+    "2026-12-27 21:38 12-26-tgn-a": {
+      "date": "2026-12-27",
+      "slot": "21:38 12-26-tgn-a",
+      "label": "Yakshanba, 27.12 · 21:38 12-26-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-26-tgn-a",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Reading'da Matching sentence endings savollarining taxminan 3 tadan 2 tasi xato bölyapti, köpi umuman böş qoldirilgan.\n\nVariantlarga qaramasdan oldin gap boşini öqing va davomi qaysi söz turi bilan boşlanişini taxmin qiling: noun mi, verb mi? Grammatikasi mos kelmagan variantni darhol çizib taşlang.",
+        "photos": []
+      },
+      "status": "pending",
+      "created_at": "2026-12-26T16:01:44.322Z",
+      "buttons_message_id": 941
+    },
+    "2026-12-27 18:00": {
+      "date": "2026-12-27",
+      "slot": "18:00",
+      "label": "Yakshanba, 27.12 · 18:00 · 🟢 Multilevel kanal · Majhul nisbat (bazada 374 ta qoldi)",
+      "meta": {
+        "multilevel_index": 40,
+        "post_id": "ml_041",
+        "photo": "AgACAgIAAxkDAAIDr2sv5OvoPr1okGT0ITot2EzTqAoMAAKzJWsbgNiBSbPQ5LAC3mKIAQADAgADdwADPQQ",
+        "caption": "<b>Majhul nisbat</b>\n\nEssede passive gaplar yozuvingizni rasmiyroq qiladi ✍️\n\n✅ The bridge <b>was built</b> in 1990.\n✅ English <b>is spoken</b> all over the world.\n🔧 Formula: <b>be</b> + <b>3-şakl</b> (V3)\n💡 Rasmiy xat va essede juda foydali\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
+      },
+      "status": "pending",
+      "created_at": "2026-12-26T16:01:47.568Z",
+      "buttons_message_id": 944
     }
   },
   "imported": [
@@ -1349,7 +1380,7 @@
     "sent_at": "2026-12-20T04:01:30.993Z"
   },
   "rotation": {
-    "tg_english": "video",
+    "tg_english": "agent",
     "tg_multilevel": "bank"
   }
 }
