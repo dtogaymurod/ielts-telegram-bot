@@ -64,11 +64,13 @@ jobs:
       - name: Install poster dependencies
         run: |
           pip install -r poster/requirements.txt
+          # reel cover picker (scripts/reel_cover.py); optional, the bot falls back without it
+          pip install -q mediapipe opencv-python-headless || echo "mediapipe not installed: reel covers use the audio fallback"
           # apt mirrors sometimes fail to resolve on the runner; retry instead of
           # hanging for an hour and losing the run
           APT="sudo apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20"
           for attempt in 1 2 3 4; do
-            $APT update -qq && $APT install -y -qq fonts-noto-color-emoji ffmpeg && break
+            $APT update -qq && $APT install -y -qq fonts-noto-color-emoji ffmpeg libegl1 libgles2 && break
             if [ "$attempt" = 4 ]; then echo "apt install failed after 4 attempts"; exit 1; fi
             sleep 20
           done
