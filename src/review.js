@@ -880,6 +880,19 @@ async function preview(state, only) {
  */
 export async function previewRotation(state, date, channel, types) {
   state.rotation = state.rotation || {};
+  // a dated agent post ("fixed": true, e.g. Thursday 15:00 mock hook) takes this day's one slot;
+  // the rotation is not moved, so the queued posts simply wait one more day (nothing is dropped)
+  const fixed = fixedAgentDraft(state, date, channel);
+  if (fixed) {
+    try {
+      await submitDraft(state, { date, ...fixed });
+      console.log(`📌 ${channel} ${date}: fixed agent post (${fixed.slot})`);
+    } catch (error) {
+      console.error(`⚠️ Fixed post preview failed (${channel}): ${error.message}`);
+      await sendAdmin(`⚠️ Ertangi postni ko‘rsatib bo‘lmadi (${fixed.slot}): ${error.message}`);
+    }
+    return;
+  }
   const last = types.indexOf(state.rotation[channel]);
   for (let i = 1; i <= types.length; i += 1) {
     const kind = types[(last + i) % types.length];
@@ -907,15 +920,29 @@ export async function previewRotation(state, date, channel, types) {
   console.log(`ℹ️ ${channel} ${date}: nothing waiting`);
 }
 
-/** The oldest agent post of `channel` still waiting: never shown (or skipped) and dated today or earlier. */
-function agentBacklogDraft(state, date, channel) {
-  // shown before = taken (a preview left without a tap is not offered again); only "skipped" comes back
-  const done = new Set(Object.values(state.drafts)
+/** Agent ids already shown (a preview left without a tap is not offered again); only "skipped" comes back. */
+function shownAgentIds(state) {
+  return new Set(Object.values(state.drafts)
     .filter((d) => d.meta?.agent_id && d.status !== 'skipped')
     .map((d) => d.meta.agent_id));
+}
+
+/** A "fixed": true agent post of `channel` dated exactly `date`, not shown yet. */
+function fixedAgentDraft(state, date, channel) {
+  const done = shownAgentIds(state);
+  const post = loadQueue()
+    .filter((p) => p.fixed === true && p.channel === channel && p.date === date && validPost(p) && !p.approved_in && !done.has(p.id))
+    .sort((a, b) => a.time.localeCompare(b.time))[0];
+  return post ? (prepareAgentDrafts(post.date, ADMIN_ID, agentSlot(post))[0] || null) : null;
+}
+
+/** The oldest agent post of `channel` still waiting: never shown (or skipped) and dated today or earlier. */
+function agentBacklogDraft(state, date, channel) {
+  const done = shownAgentIds(state);
   const waiting = loadQueue()
-    // a post's date is the earliest day it may go out, never earlier
-    .filter((p) => p.channel === channel && p.date <= date && validPost(p) && !p.approved_in && !done.has(p.id))
+    // a post's date is the earliest day it may go out, never earlier;
+    // a fixed post goes out only on its own day (previewRotation), never late
+    .filter((p) => p.channel === channel && p.date <= date && p.fixed !== true && validPost(p) && !p.approved_in && !done.has(p.id))
     .sort((a, b) => `${a.date} ${a.time}`.localeCompare(`${b.date} ${b.time}`));
   if (!waiting.length) return null;
   const post = waiting[0];

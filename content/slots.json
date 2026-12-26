@@ -11,5 +11,6 @@
       "bank",
       "agent"
     ]
-  }
+  },
+  "_note_fixed": "\"fixed\": true agent posti (vaqtga bağliq, masalan payşanba 15:00 mock ilmoği) faqat öz sanasida çiqadi va o'şa kuni kanalning yagona posti bölib navbatdagi turning öğrini oladi; navbat siljimaydi, qolgan postlar bir kun kutadi, hech narsa öçmaydi. Öz kunida çiqmasa, keyin çiqmaydi."
 }
