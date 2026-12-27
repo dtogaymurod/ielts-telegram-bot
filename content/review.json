@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953213,
+  "last_update_id": 111953214,
   "drafts": {
     "2026-12-13 09:00 2026-12-13-ig-reel-1": {
       "date": "2026-12-13",
@@ -1015,9 +1015,10 @@
         "caption": "Reading'da Matching sentence endings savollarining taxminan 3 tadan 2 tasi xato bölyapti, köpi umuman böş qoldirilgan.\n\nVariantlarga qaramasdan oldin gap boşini öqing va davomi qaysi söz turi bilan boşlanişini taxmin qiling: noun mi, verb mi? Grammatikasi mos kelmagan variantni darhol çizib taşlang.",
         "photos": []
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-26T16:01:44.322Z",
-      "buttons_message_id": 941
+      "buttons_message_id": 941,
+      "decided_at": "2026-12-27T02:47:52.876Z"
     },
     "2026-12-27 18:00": {
       "date": "2026-12-27",
