@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953214,
+  "last_update_id": 111953215,
   "drafts": {
     "2026-12-13 09:00 2026-12-13-ig-reel-1": {
       "date": "2026-12-13",
@@ -1030,9 +1030,10 @@
         "photo": "AgACAgIAAxkDAAIDr2sv5OvoPr1okGT0ITot2EzTqAoMAAKzJWsbgNiBSbPQ5LAC3mKIAQADAgADdwADPQQ",
         "caption": "<b>Majhul nisbat</b>\n\nEssede passive gaplar yozuvingizni rasmiyroq qiladi ✍️\n\n✅ The bridge <b>was built</b> in 1990.\n✅ English <b>is spoken</b> all over the world.\n🔧 Formula: <b>be</b> + <b>3-şakl</b> (V3)\n💡 Rasmiy xat va essede juda foydali\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-26T16:01:47.568Z",
-      "buttons_message_id": 944
+      "buttons_message_id": 944,
+      "decided_at": "2026-12-27T02:47:57.917Z"
     }
   },
   "imported": [
