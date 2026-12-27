@@ -1035,6 +1035,32 @@
       "buttons_message_id": 944,
       "decided_at": "2026-12-27T02:47:57.917Z",
       "published_at": "2026-12-27T13:00:48.147Z"
+    },
+    "2026-12-28 12:00": {
+      "date": "2026-12-28",
+      "slot": "12:00",
+      "label": "Dushanba, 28.12 · 12:00 · Red flag / Green flag #4",
+      "meta": {
+        "kind": "redflag",
+        "index": 3
+      },
+      "status": "pending",
+      "created_at": "2026-12-27T16:01:37.465Z",
+      "buttons_message_id": 949
+    },
+    "2026-12-28 18:00": {
+      "date": "2026-12-28",
+      "slot": "18:00",
+      "label": "Dushanba, 28.12 · 18:00 · 🟢 Multilevel kanal · Sevimli narsa haqida (bazada 373 ta qoldi)",
+      "meta": {
+        "multilevel_index": 41,
+        "post_id": "ml_042",
+        "photo": "AgACAgIAAxkDAAIDt2sxNmMlCrtnXCRRgMY_XFjjAdv6AAIMJGsbgNiRSeiuEYae0EdrAQADAgADdwADPQQ",
+        "caption": "<b>Sevimli narsa haqida</b>\n\nSevimli taomingiz qaysi? Şu 3 ta ibora bilan izohda javob bering 👇\n\n1. <b>My favourite</b> ... <b>is</b> ...\n2. <b>I've liked it since</b> I was a child.\n3. <b>What I love most about it is</b> ...\n💡 Javobga <b>şaxsiy tajriba</b> qöşing\n\nDöstingizga yuboring, u ham Multilevel topşiryaptimi? 👀"
+      },
+      "status": "pending",
+      "created_at": "2026-12-27T16:01:39.571Z",
+      "buttons_message_id": 952
     }
   },
   "imported": [
@@ -1273,7 +1299,7 @@
     "sent_at": "2026-12-27T04:01:47.942Z"
   },
   "rotation": {
-    "tg_english": "agent",
+    "tg_english": "genz",
     "tg_multilevel": "bank"
   }
 }
