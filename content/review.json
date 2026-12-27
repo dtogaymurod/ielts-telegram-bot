@@ -1030,10 +1030,11 @@
         "photo": "AgACAgIAAxkDAAIDr2sv5OvoPr1okGT0ITot2EzTqAoMAAKzJWsbgNiBSbPQ5LAC3mKIAQADAgADdwADPQQ",
         "caption": "<b>Majhul nisbat</b>\n\nEssede passive gaplar yozuvingizni rasmiyroq qiladi ✍️\n\n✅ The bridge <b>was built</b> in 1990.\n✅ English <b>is spoken</b> all over the world.\n🔧 Formula: <b>be</b> + <b>3-şakl</b> (V3)\n💡 Rasmiy xat va essede juda foydali\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-26T16:01:47.568Z",
       "buttons_message_id": 944,
-      "decided_at": "2026-12-27T02:47:57.917Z"
+      "decided_at": "2026-12-27T02:47:57.917Z",
+      "published_at": "2026-12-27T13:00:48.147Z"
     }
   },
   "imported": [
@@ -1265,7 +1266,7 @@
     }
   ],
   "multilevel": {
-    "next": 40
+    "next": 41
   },
   "ask": {
     "message_id": 945,
