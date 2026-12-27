@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953216,
+  "last_update_id": 111953217,
   "drafts": {
     "2026-12-13 09:00 2026-12-13-ig-reel-1": {
       "date": "2026-12-13",
@@ -1059,9 +1059,10 @@
         "photo": "AgACAgIAAxkDAAIDt2sxNmMlCrtnXCRRgMY_XFjjAdv6AAIMJGsbgNiRSeiuEYae0EdrAQADAgADdwADPQQ",
         "caption": "<b>Sevimli narsa haqida</b>\n\nSevimli taomingiz qaysi? Şu 3 ta ibora bilan izohda javob bering 👇\n\n1. <b>My favourite</b> ... <b>is</b> ...\n2. <b>I've liked it since</b> I was a child.\n3. <b>What I love most about it is</b> ...\n💡 Javobga <b>şaxsiy tajriba</b> qöşing\n\nDöstingizga yuboring, u ham Multilevel topşiryaptimi? 👀"
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-27T16:01:39.571Z",
-      "buttons_message_id": 952
+      "buttons_message_id": 952,
+      "decided_at": "2026-12-27T16:08:43.487Z"
     }
   },
   "imported": [
