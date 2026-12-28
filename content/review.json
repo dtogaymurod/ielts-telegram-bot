@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953218,
+  "last_update_id": 111953219,
   "drafts": {
     "2026-12-16 09:00 2026-12-16-ig-reel-1": {
       "date": "2026-12-16",
@@ -996,9 +996,10 @@
         "photo": "AgACAgIAAxkDAAIDvWsyh-dkpkLC9I-Gp7u4TqzlDwABVwACVCFrG55tmEl-x-EsvKYLuAEAAwIAA3kAAz0E",
         "caption": "<b>Çalğituvçi javoblar</b>\n\n\"but\" sözidan keyin javob köpinça özgaradi 🎧\n\n⚠️ Audio'da köpinça <b>barça variantlar</b> tilga olinadi\n✅ Qaysi biri <b>rad etilganini</b> kuzating\n✅ <b>but</b>, <b>however</b>, <b>unfortunately</b> sözlariga diqqat\n💡 Birinçi eşitganingizni darrov belgilamang\n\nIzohlarda öz misolingizni yozing, tekşirib beraman 👇"
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-28T16:01:43.486Z",
-      "buttons_message_id": 958
+      "buttons_message_id": 958,
+      "decided_at": "2026-12-28T16:22:59.124Z"
     }
   },
   "imported": [
