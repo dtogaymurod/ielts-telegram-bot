@@ -973,6 +973,31 @@
       "buttons_message_id": 952,
       "decided_at": "2026-12-27T16:08:43.487Z",
       "published_at": "2026-12-28T13:00:22.955Z"
+    },
+    "2026-12-29 17:00": {
+      "date": "2026-12-29",
+      "slot": "17:00",
+      "label": "Seshanba, 29.12 · 17:00 · 🎥 Dumaloq video (navbatda 26 ta)",
+      "meta": {
+        "video_id": "d-1_LdS4B-gdaGqODwHykmL-AyUka0rbHpe"
+      },
+      "status": "pending",
+      "created_at": "2026-12-28T16:01:42.274Z",
+      "buttons_message_id": 955
+    },
+    "2026-12-29 18:00": {
+      "date": "2026-12-29",
+      "slot": "18:00",
+      "label": "Seshanba, 29.12 · 18:00 · 🟢 Multilevel kanal · Çalğituvçi javoblar (bazada 372 ta qoldi)",
+      "meta": {
+        "multilevel_index": 42,
+        "post_id": "ml_043",
+        "photo": "AgACAgIAAxkDAAIDvWsyh-dkpkLC9I-Gp7u4TqzlDwABVwACVCFrG55tmEl-x-EsvKYLuAEAAwIAA3kAAz0E",
+        "caption": "<b>Çalğituvçi javoblar</b>\n\n\"but\" sözidan keyin javob köpinça özgaradi 🎧\n\n⚠️ Audio'da köpinça <b>barça variantlar</b> tilga olinadi\n✅ Qaysi biri <b>rad etilganini</b> kuzating\n✅ <b>but</b>, <b>however</b>, <b>unfortunately</b> sözlariga diqqat\n💡 Birinçi eşitganingizni darrov belgilamang\n\nIzohlarda öz misolingizni yozing, tekşirib beraman 👇"
+      },
+      "status": "pending",
+      "created_at": "2026-12-28T16:01:43.486Z",
+      "buttons_message_id": 958
     }
   },
   "imported": [
@@ -1211,7 +1236,7 @@
     "sent_at": "2026-12-27T04:01:47.942Z"
   },
   "rotation": {
-    "tg_english": "genz",
+    "tg_english": "video",
     "tg_multilevel": "bank"
   }
 }
