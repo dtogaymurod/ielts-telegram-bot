@@ -1,5 +1,5 @@
 {
-  "last_update_id": 111953217,
+  "last_update_id": 111953218,
   "drafts": {
     "2026-12-16 09:00 2026-12-16-ig-reel-1": {
       "date": "2026-12-16",
@@ -981,9 +981,10 @@
       "meta": {
         "video_id": "d-1_LdS4B-gdaGqODwHykmL-AyUka0rbHpe"
       },
-      "status": "pending",
+      "status": "approved",
       "created_at": "2026-12-28T16:01:42.274Z",
-      "buttons_message_id": 955
+      "buttons_message_id": 955,
+      "decided_at": "2026-12-28T16:22:48.820Z"
     },
     "2026-12-29 18:00": {
       "date": "2026-12-29",
