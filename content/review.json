@@ -952,10 +952,11 @@
         "kind": "redflag",
         "index": 3
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-27T16:01:37.465Z",
       "buttons_message_id": 949,
-      "decided_at": "2026-12-27T16:08:38.315Z"
+      "decided_at": "2026-12-27T16:08:38.315Z",
+      "published_at": "2026-12-28T07:01:47.140Z"
     },
     "2026-12-28 18:00": {
       "date": "2026-12-28",
