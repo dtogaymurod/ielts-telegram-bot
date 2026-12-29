@@ -53,6 +53,11 @@ function slotsConfig() {
   }
 }
 
+/** content/slots.json "paused": true (ustoz 2026-12-29) = no automatic Telegram channel post goes out, no previews. */
+export function paused() {
+  return slotsConfig().paused === true;
+}
+
 const REVIEW_FILE = join(__dirname, '..', 'content', 'review.json');
 const CHANNEL_ID = process.env.TELEGRAM_CHANNEL_ID;
 const KEEP_DAYS = 14;
@@ -442,6 +447,7 @@ export function prepareVideoDraft(state, date = tashkentDate(1), anyDay = false)
 
 /** From VIDEO_TIME on: post today's approved video once. Returns true if the state changed. */
 async function publishDueVideo(state) {
+  if (paused()) return false;
   const d = new Date(Date.now() + 5 * 60 * 60 * 1000);
   if (d.getUTCHours() * 60 + d.getUTCMinutes() < VIDEO_MINUTES) return false;
   const key = `${tashkentDate()} ${VIDEO_TIME}`;
@@ -468,6 +474,7 @@ async function publishDueVideo(state) {
 
 /** From MULTILEVEL_TIME on: post today's approved Multilevel post once. Returns true if the state changed. */
 async function publishDueMultilevel(state) {
+  if (paused()) return false;
   const d = new Date(Date.now() + 5 * 60 * 60 * 1000);
   if (d.getUTCHours() * 60 + d.getUTCMinutes() < MULTILEVEL_MINUTES) return false;
   const key = `${tashkentDate()} ${MULTILEVEL_TIME}`;
@@ -508,6 +515,7 @@ async function publishDueAgentPosts(state) {
   for (const key of dueAgentKeys(state, tashkentDate(), now)) {
     const draft = state.drafts[key];
     if (!['pending', 'approved', 'edit_requested'].includes(draft.status)) continue;
+    if (paused() && !isInstagramDraft(draft)) continue;      // Telegram posts wait while paused
     // Not approved yet: it stays open for the rest of the day and goes out as soon as
     // the admin taps ✅ (a "post it now" reel is previewed after its time has passed).
     if (draft.status !== 'approved') continue;
@@ -650,6 +658,10 @@ export async function submitDraft(state, { date, slot, label, meta, send }) {
  * marking it skipped and telling the admin. `publish(draft)` must send it.
  */
 export async function approvedDraft(state, slot) {
+  if (paused()) {
+    console.log(`ℹ️ Channel posts are paused (content/slots.json). ${slot} not published.`);
+    return null;
+  }
   const key = draftKey(tashkentDate(), slot);
   const draft = state.drafts[key];
   if (draft?.status === 'approved') return draft;
@@ -679,7 +691,7 @@ export async function markPublished(state, slot) {
 /** 09:00: remind about today's posts that still wait for an answer. */
 async function remind(state) {
   const today = tashkentDate();
-  const waiting = Object.entries(state.drafts).filter(([key, d]) => key.startsWith(today) && d.status === 'pending');
+  const waiting = paused() ? [] : Object.entries(state.drafts).filter(([key, d]) => key.startsWith(today) && d.status === 'pending');
   for (const [key, draft] of waiting) {
     const message = await sendAdmin(`⏰ <b>Eslatma:</b> bugungi ${draft.slot} posti hali tasdiqlanmagan.\nTasdiqlamasangiz, kanalga chiqmaydi.`, {
       reply_to_message_id: draft.buttons_message_id,
@@ -841,6 +853,10 @@ async function saveWeeklyAnswer(state, message) {
 
 /** Tomorrow's posts to the admin. `only` (e.g. "19:30") resends just that slot. */
 async function preview(state, only) {
+  if (paused()) {
+    console.log('ℹ️ Channel posts are paused (content/slots.json): no preview.');
+    return;
+  }
   // REVIEW_DATE (YYYY-MM-DD) catches up a missed evening preview, e.g. today's posts after midnight
   const date = /^\d{4}-\d{2}-\d{2}$/.test(process.env.REVIEW_DATE || '') ? process.env.REVIEW_DATE : tashkentDate(1);
   const rotate = only ? {} : (slotsConfig().rotate || {});      // a one-slot resend works as before
