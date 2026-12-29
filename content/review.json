@@ -1,209 +1,6 @@
 {
-  "last_update_id": 111953213,
+  "last_update_id": 111953219,
   "drafts": {
-    "2026-12-13 09:00 2026-12-13-ig-reel-1": {
-      "date": "2026-12-13",
-      "slot": "09:00 2026-12-13-ig-reel-1",
-      "label": "Yakshanba, 13.12 · 09:00 2026-12-13-ig-reel-1 · 📸 Agent · Instagram @dilshod.ustoz · reels",
-      "meta": {
-        "agent_id": "2026-12-13-ig-reel-1",
-        "channel": "ig_ustoz",
-        "format": "reels",
-        "rev": 1,
-        "images": [],
-        "video": "",
-        "script": "Task 1 da overview qayerga yoziladi?\nJavob oddiy.\nOverview kirişdan keyin keladi: ikkinçi abzas yoki kirişning oxiri.\nIkki gap yetadi.\nUnda raqam yöq. Faqat eng katta trend va eng katta farq.\nMasalan: \"Overall, car use rose steadily, while bus use fell.\"\nOverview bölmasa, Task Achievement'da 5 dan yuqori ball oliş qiyin.\nRaqamlar keyingi abzaslarga qoladi.\nOxirgi Task 1 ingizni oçing: overview bormi?",
-        "camera": true,
-        "hook": "Task 1 da overview qayerga yoziladi?",
-        "segments": [],
-        "caption": "Where does the overview go in Task 1?\n\nRight after the introduction: as your second paragraph or the end of the introduction. Two sentences, no numbers, just the main trend and the biggest difference.\n\n\"Overall, car use rose steadily, while bus use fell.\"\n\nWithout a clear overview, it's hard to get above 5 for Task Achievement. Keep the numbers for the body paragraphs.\n\nCheck your last Task 1. Is there an overview?\n\n#IELTS #IELTSWriting #WritingTask1 #ingliztili",
-        "voice_prompt_id": 574
-      },
-      "status": "pending",
-      "created_at": "2026-12-06T11:04:06.746Z",
-      "buttons_message_id": 575,
-      "extra_button_ids": [
-        745
-      ]
-    },
-    "2026-12-12 12:00": {
-      "date": "2026-12-12",
-      "slot": "12:00",
-      "label": "Shanba, 12.12 · 12:00 · To‘g‘ri yoki xato? #5",
-      "meta": {
-        "kind": "truefalse",
-        "index": 4
-      },
-      "status": "published",
-      "created_at": "2026-12-11T16:01:49.908Z",
-      "buttons_message_id": 711,
-      "decided_at": "2026-12-12T02:46:43.516Z",
-      "published_at": "2026-12-12T07:01:20.332Z"
-    },
-    "2026-12-12 18:00": {
-      "date": "2026-12-12",
-      "slot": "18:00",
-      "label": "Shanba, 12.12 · 18:00 · 🟢 Multilevel kanal · Asosiy paragraf formulasi (bazada 388 ta qoldi)",
-      "meta": {
-        "multilevel_index": 26,
-        "post_id": "ml_027",
-        "photo": "AgACAgIAAxkDAAICyWscHm9xllxNohW99_5n8387eLn_AALuJWsbD0jgSDEMPalkCtxwAQADAgADdwADPQQ",
-        "caption": "<b>Asosiy paragraf formulasi</b>\n\nFikr + tuşuntiriş + misol. Şu formula essedagi har qanday paragrafga işlaydi ✍️\n\n1. <b>Asosiy gap</b>: Firstly, ... (bu paragraf nima haqida)\n2. <b>Tuşuntiriş</b>: This is because ...\n3. <b>Misol</b>: For example, ...\n💡 Bitta paragrafda faqat <b>bitta fikr</b>\n\nIzohlarda öz misolingizni yozing, tekşirib beraman 👇"
-      },
-      "status": "published",
-      "created_at": "2026-12-11T16:01:51.540Z",
-      "buttons_message_id": 714,
-      "decided_at": "2026-12-12T02:46:48.349Z",
-      "published_at": "2026-12-12T13:00:14.436Z"
-    },
-    "2026-12-12 13:09 12-12-tgn-a": {
-      "date": "2026-12-12",
-      "slot": "13:09 12-12-tgn-a",
-      "label": "Shanba, 12.12 · 13:09 12-12-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
-      "meta": {
-        "agent_id": "12-12-tgn-a",
-        "channel": "tg_english",
-        "format": "tg_post",
-        "rev": 1,
-        "images": [],
-        "caption": "Almost 2 in 3 students who wrote Writing in my mocks had an article problem somewhere. In Task 1 it often hides in trend words.\n\n\"represented a significant growth\" should be \"showed significant growth\". Growth is usually uncountable, so no \"a\". But increase, rise and drop are countable: \"a significant increase\", \"a sharp drop\".\n\nThe opposite slip happens too: \"experienced extremely similar pattern\" needs \"an\". Pattern is countable.\n\nWhen you describe a trend, look at the noun first. Then decide on the article.",
-        "photos": []
-      },
-      "status": "published",
-      "created_at": "2026-12-11T16:01:52.107Z",
-      "buttons_message_id": 717,
-      "decided_at": "2026-12-12T02:47:19.477Z",
-      "published_at": "2026-12-12T08:09:31.889Z"
-    },
-    "2026-12-12 15:00 2026-12-12-tgml-3": {
-      "date": "2026-12-12",
-      "slot": "15:00 2026-12-12-tgml-3",
-      "label": "Shanba, 12.12 · 15:00 2026-12-12-tgml-3 · 🤖 Agent · @dilshod_multilevel · tg_post",
-      "meta": {
-        "agent_id": "2026-12-12-tgml-3",
-        "channel": "tg_multilevel",
-        "format": "tg_post",
-        "rev": 1,
-        "images": [],
-        "caption": "Mocklarimdagi Multilevel Writing javoblarining taxminan 10 tadan 6 tasida söz şakli xatosi bor. Şu uç gapdagi xatoni toping:\n\n1. <i>...very useful and creativity.</i>\n2. <i>...our school necessary new computers.</i>\n3. <i>...technology causes us more alone.</i>\n\nAvval javobingizni izohda yozing, keyin pastga tuşing.\n\n.\n.\n.\n\nJavoblar:\n1. <i>very useful and creative</i>: \"and\" ikki sifatni boğlaydi.\n2. <i>our school needs new computers</i>: \"necessary\" sifat, gapga fe'l kerak.\n3. <i>technology makes us feel lonely</i>: \"cause\" bu ma'noda işlamaydi.",
-        "photos": []
-      },
-      "status": "published",
-      "created_at": "2026-12-11T16:01:52.679Z",
-      "buttons_message_id": 720,
-      "decided_at": "2026-12-12T02:47:39.697Z",
-      "published_at": "2026-12-12T10:00:33.819Z"
-    },
-    "2026-12-12 18:30 2026-12-12-story-2": {
-      "date": "2026-12-12",
-      "slot": "18:30 2026-12-12-story-2",
-      "label": "Shanba, 12.12 · 18:30 2026-12-12-story-2 · 📱 Agent · Instagram story (tayyor fayl sizga keladi) · story",
-      "meta": {
-        "agent_id": "2026-12-12-story-2",
-        "channel": "ig_story",
-        "format": "story",
-        "rev": 1,
-        "images": [
-          "content/agent-media/2026-12-12-2026-12-12-story-2.jpg"
-        ],
-        "caption": "Savol stikeri (matn va rasm orasidagi böş joyga): \"Mock haqida savolingiz?\". Havola stikeri: ielts.dilshodustoz.uz, matni \"Joy band qiliş\". Joy sonini yozmang.",
-        "photos": [
-          "AgACAgIAAxkDAAIC0mscHnEGZTj670iRBeTIfcGUBgH3AALvJWsbD0jgSGAzwcM7Sp87AQADAgADdwADPQQ"
-        ]
-      },
-      "status": "published",
-      "created_at": "2026-12-11T16:01:53.874Z",
-      "buttons_message_id": 723,
-      "decided_at": "2026-12-12T02:47:49.249Z",
-      "published_at": "2026-12-12T13:30:28.789Z"
-    },
-    "2026-12-12 22:47 12-12-tgn-b": {
-      "date": "2026-12-12",
-      "slot": "22:47 12-12-tgn-b",
-      "label": "Shanba, 12.12 · 22:47 12-12-tgn-b · 🤖 Agent · @dilshod_english · tg_post",
-      "meta": {
-        "agent_id": "12-12-tgn-b",
-        "channel": "tg_english",
-        "format": "tg_post",
-        "rev": 1,
-        "images": [],
-        "caption": "Task 1 da yoş guruhlari bilan grafik kelsa, mocklarimda şu ikki ibora tez-tez xato çiqyapti.\n\n\"individual aged from 16 to 24\" → \"individuals aged 16 to 24\"\n\nOdamlar köp, demak \"individuals\" yoki oddiyroq \"people\". \"aged\" dan keyin \"from\" şart emas: \"aged 16 to 24\" yoki \"aged between 16 and 24\".\n\n\"while that of for playing sport\" → \"while the figures for playing sport\"\n\n\"that of\" dan keyin \"for\" qöyilmaydi. Ikkilansangiz, otni qaytadan yozing: \"the figure for\", \"the percentage of\".\n\nOxirgi Task 1 javobingizda \"that of\" bormi?",
-        "photos": []
-      },
-      "status": "published",
-      "created_at": "2026-12-11T16:01:54.535Z",
-      "buttons_message_id": 726,
-      "decided_at": "2026-12-12T02:48:04.298Z",
-      "published_at": "2026-12-12T17:47:32.785Z"
-    },
-    "2026-12-13 12:00": {
-      "date": "2026-12-13",
-      "slot": "12:00",
-      "label": "Yakshanba, 13.12 · 12:00 · Hafta testi",
-      "meta": {
-        "kind": "weekly",
-        "index": 3
-      },
-      "status": "published",
-      "created_at": "2026-12-12T16:01:35.388Z",
-      "buttons_message_id": 735,
-      "decided_at": "2026-12-12T16:08:53.098Z",
-      "published_at": "2026-12-13T07:01:24.010Z"
-    },
-    "2026-12-13 18:00": {
-      "date": "2026-12-13",
-      "slot": "18:00",
-      "label": "Yakshanba, 13.12 · 18:00 · 🟢 Multilevel kanal · used to (bazada 387 ta qoldi)",
-      "meta": {
-        "multilevel_index": 27,
-        "post_id": "ml_028",
-        "photo": "AgACAgIAAxkDAAIC4Wsdb-Cg4w5HRjP5PT6SfcFumw1fAAKxI2sbD0joSO0MKKlNqp2sAQADAgADdwADPQQ",
-        "caption": "<b>used to</b>\n\nIzohda used to bilan bolaligingiz haqida bitta gap yozing 👇\n\n✅ I <b>used to</b> play football every day. (endi öynamayman)\n❓ <b>Did you use to</b> live in a village?\n❌ I <b>didn't use to</b> like vegetables.\n💡 Speaking'da bolaligingiz haqida söraşsa, juda qöl keladi\n\nQaysi biri siz uçun yangi böldi? Izohda yozing 👇"
-      },
-      "status": "published",
-      "created_at": "2026-12-12T16:01:36.966Z",
-      "buttons_message_id": 738,
-      "decided_at": "2026-12-12T16:08:59.545Z",
-      "published_at": "2026-12-13T13:00:24.033Z"
-    },
-    "2026-12-13 07:53 12-13-tgn-a": {
-      "date": "2026-12-13",
-      "slot": "07:53 12-13-tgn-a",
-      "label": "Yakshanba, 13.12 · 07:53 12-13-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
-      "meta": {
-        "agent_id": "12-13-tgn-a",
-        "channel": "tg_english",
-        "format": "tg_post",
-        "rev": 1,
-        "images": [],
-        "caption": "Mockni qayta topşirsam böladimi? Botga şunday savol kelgan edi. Bugun yakşanba, Mock kuni, şuning uçun javobini hozir yozay.\n\nBir marta işlagan mockingizni qayta yozsangiz, ball baribir yaxşi çiqadi: savollar esingizda, javoblar tanış. Lekin bu ball darajangizni emas, xotirangizni körsatadi.\n\nYangi mock foydaliroq. Har duşanba kabinetda haftaning yangi bepul mocki oçiladi, yakşanba Mock kuni ham har hafta bor.\n\nBugungi natijani bir joyga yozib qöying. Keyingi haftadagi yangi mock bilan soliştirsangiz, haqiqiy ösişni körasiz.",
-        "photos": []
-      },
-      "status": "published",
-      "created_at": "2026-12-12T16:01:37.534Z",
-      "buttons_message_id": 741,
-      "decided_at": "2026-12-12T16:09:35.392Z",
-      "published_at": "2026-12-13T02:53:30.427Z"
-    },
-    "2026-12-13 21:16 12-13-tgn-b": {
-      "date": "2026-12-13",
-      "slot": "21:16 12-13-tgn-b",
-      "label": "Yakshanba, 13.12 · 21:16 12-13-tgn-b · 🤖 Agent · @dilshod_english · tg_post",
-      "meta": {
-        "agent_id": "12-13-tgn-b",
-        "channel": "tg_english",
-        "format": "tg_post",
-        "rev": 1,
-        "images": [],
-        "caption": "If you wrote the mock today, here is what I'd do when your results come in: don't start with the overall band.\n\nThe overall band is an average, and averages hide things. The same band can sit on top of a strong Reading and a weak Writing, and those two need very different weeks.\n\nSo find your lowest section first. Then look inside it: which task, which question type, what kind of mistake keeps coming back. That is where next week's practice goes.\n\nAnd if you left Writing empty today, you already know which section it is.",
-        "photos": []
-      },
-      "status": "published",
-      "created_at": "2026-12-12T16:01:38.067Z",
-      "buttons_message_id": 744,
-      "decided_at": "2026-12-12T16:09:56.867Z",
-      "published_at": "2026-12-13T16:16:32.598Z"
-    },
     "2026-12-16 09:00 2026-12-16-ig-reel-1": {
       "date": "2026-12-16",
       "slot": "09:00 2026-12-16-ig-reel-1",
@@ -253,97 +50,6 @@
       "extra_button_ids": [
         886
       ]
-    },
-    "2026-12-14 12:00": {
-      "date": "2026-12-14",
-      "slot": "12:00",
-      "label": "Dushanba, 14.12 · 12:00 · Red flag / Green flag #3",
-      "meta": {
-        "kind": "redflag",
-        "index": 2
-      },
-      "status": "published",
-      "created_at": "2026-12-13T16:01:37.973Z",
-      "buttons_message_id": 758,
-      "decided_at": "2026-12-13T16:03:11.878Z",
-      "published_at": "2026-12-14T07:01:22.070Z"
-    },
-    "2026-12-14 17:00": {
-      "date": "2026-12-14",
-      "slot": "17:00",
-      "label": "Dushanba, 14.12 · 17:00 · 🎥 Dumaloq video (navbatda 30 ta)",
-      "meta": {
-        "video_id": "d-17H6KS7ujybIxT0qQQ3iQBM6zfKLAMGpX"
-      },
-      "status": "published",
-      "created_at": "2026-12-13T16:01:38.596Z",
-      "buttons_message_id": 761,
-      "decided_at": "2026-12-13T16:03:14.223Z",
-      "published_at": "2026-12-14T12:00:12.155Z"
-    },
-    "2026-12-14 18:00": {
-      "date": "2026-12-14",
-      "slot": "18:00",
-      "label": "Dushanba, 14.12 · 18:00 · 🟢 Multilevel kanal · Vaqt yutiş iboralari (bazada 386 ta qoldi)",
-      "meta": {
-        "multilevel_index": 28,
-        "post_id": "ml_029",
-        "photo": "AgACAgIAAxkDAAIC-2sewWOORuc9_Ri_8fpkA5IKkmHAAAJWJGsb-6XxSCP9R2Vp_WeUAQADAgADeQADPQQ",
-        "caption": "<b>Vaqt yutiş iboralari</b>\n\nJim turişdan köra şu iboralardan birini aytiş yaxşiroq. Lekin har savolda emas 😉\n\n💬 <b>That's an interesting question.</b>\n💬 <b>Let me think for a second.</b>\n💬 <b>I've never really thought about it, but</b> ...\n❌ Uzoq <b>jim turiş</b> yoki <b>eee...</b> deyiş\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
-      },
-      "status": "rejected",
-      "created_at": "2026-12-13T16:01:39.910Z",
-      "buttons_message_id": 764,
-      "decided_at": "2026-12-13T16:03:27.311Z"
-    },
-    "2026-12-14 08:23 12-14-tgn-a": {
-      "date": "2026-12-14",
-      "slot": "08:23 12-14-tgn-a",
-      "label": "Dushanba, 14.12 · 08:23 12-14-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
-      "meta": {
-        "agent_id": "12-14-tgn-a",
-        "channel": "tg_english",
-        "format": "tg_post",
-        "rev": 1,
-        "images": [],
-        "caption": "6-dekabrdagi mockimda Writing yozganlarning taxminan 10 tadan 8 tasida vergul yoki böşliq xatosi bor edi. Imlodan keyin eng köp çiqqan xatolardan biri.\n\nIkki misol:\n\"5%.However\" → \"5%. However,\"\n\"students,accounting\" → \"students, accounting\"\n\nQoida oddiy: nuqta va verguldan keyin bitta böşliq, oldidan böşliq yöq. Gap boşidagi However'dan keyin esa vergul.\n\nMenimça, sababi telefon. Telefonda klaviatura böşliqni köpinça özi qöyadi, kompyuterda esa heç kim qöymaydi. CD IELTS'da javobni kompyuterda yozasiz, şuning uçun bu odatni hozirdan kompyuterda maşq qiling.",
-        "photos": []
-      },
-      "status": "published",
-      "created_at": "2026-12-13T16:01:40.364Z",
-      "buttons_message_id": 767,
-      "decided_at": "2026-12-13T16:03:40.673Z",
-      "published_at": "2026-12-14T03:23:46.510Z"
-    },
-    "2026-12-14 21:17 wp-3-takror": {
-      "date": "2026-12-14",
-      "slot": "21:17 wp-3-takror",
-      "label": "Dushanba, 14.12 · 21:17 wp-3-takror · 🤖 Agent · @dilshod_english · wallpaper",
-      "meta": {
-        "agent_id": "wp-3-takror",
-        "channel": "tg_english",
-        "format": "wallpaper",
-        "rev": 1,
-        "images": [
-          "content/wallpapers/dilshod-ustoz-3-takror-phone.jpg",
-          "content/wallpapers/dilshod-ustoz-3-takror-laptop.jpg"
-        ],
-        "caption": "Listen. Read. Write. Speak. Then do it again tomorrow.\n\nThat's honestly the whole method. New wallpaper for your phone and laptop 👇",
-        "photos": [
-          "AgACAgIAAxkDAAIDAWsewWUaLRkqQSs_ybl-99Mo1ptPAAJXJGsb-6XxSP_5-JNKJLh0AQADAgADdwADPQQ",
-          "AgACAgIAAxkDAAIDAmsewWY88GVLTVFdfNxJpLRm92qiAAJYJGsb-6XxSHmz5GiaBssYAQADAgADdwADPQQ"
-        ],
-        "file_ids": [
-          "BQACAgIAAxUHax7BZg9XjX0XXlESZgREyrOjfVwAApKnAAL7pfFIJczhr6gUTVg9BA",
-          "BQACAgIAAxUHax7BZt-qP1VpncTbDS4Cw_AHA6QAApGnAAL7pfFI37z1Rm49oFg9BA"
-        ],
-        "files_caption": "Full quality files: phone + laptop. Tap to download."
-      },
-      "status": "published",
-      "created_at": "2026-12-13T16:01:43.005Z",
-      "buttons_message_id": 775,
-      "decided_at": "2026-12-13T16:03:54.614Z",
-      "published_at": "2026-12-14T16:17:46.978Z"
     },
     "2026-12-15 12:00": {
       "date": "2026-12-15",
@@ -1090,10 +796,11 @@
       "meta": {
         "video_id": "d-1RQRe9sOYG1PR_8jZJYC9KhSewAi6rqL8"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-25T16:01:36.424Z",
       "buttons_message_id": 934,
-      "decided_at": "2026-12-25T16:02:20.924Z"
+      "decided_at": "2026-12-25T16:02:20.924Z",
+      "published_at": "2026-12-26T12:00:48.955Z"
     },
     "2026-12-26 18:00": {
       "date": "2026-12-26",
@@ -1105,10 +812,103 @@
         "photo": "AgACAgIAAxkDAAIDqGsuk2GZEjzg6_GCsveOv-4eWk7cAAJ9JmsbvtdwSR2eKSsYzWnbAQADAgADdwADPQQ",
         "caption": "<b>Böş joyni töldiriş</b>\n\nGrammatikani biliş Reading'da ham ball beradi 🎯\n\n1. Böş joydan oldin <b>a/an</b> bölsa, keyin <b>ot</b> keladi\n2. Böş joydan oldin <b>to</b> bölsa, köpinça <b>fe'l</b> keladi\n3. Gapni töliq öqing, <b>ma'no</b> mos kelsin\n💡 Javobni qöygaç, gapni <b>qayta öqib</b> tekşiring\n\nQaysi biri siz uçun yangi böldi? Izohda yozing 👇"
       },
-      "status": "approved",
+      "status": "published",
       "created_at": "2026-12-25T16:01:37.903Z",
       "buttons_message_id": 937,
-      "decided_at": "2026-12-25T16:02:23.860Z"
+      "decided_at": "2026-12-25T16:02:23.860Z",
+      "published_at": "2026-12-26T13:00:34.991Z"
+    },
+    "2026-12-27 21:38 12-26-tgn-a": {
+      "date": "2026-12-27",
+      "slot": "21:38 12-26-tgn-a",
+      "label": "Yakshanba, 27.12 · 21:38 12-26-tgn-a · 🤖 Agent · @dilshod_english · tg_post",
+      "meta": {
+        "agent_id": "12-26-tgn-a",
+        "channel": "tg_english",
+        "format": "tg_post",
+        "rev": 1,
+        "images": [],
+        "caption": "Reading'da Matching sentence endings savollarining taxminan 3 tadan 2 tasi xato bölyapti, köpi umuman böş qoldirilgan.\n\nVariantlarga qaramasdan oldin gap boşini öqing va davomi qaysi söz turi bilan boşlanişini taxmin qiling: noun mi, verb mi? Grammatikasi mos kelmagan variantni darhol çizib taşlang.",
+        "photos": []
+      },
+      "status": "published",
+      "created_at": "2026-12-26T16:01:44.322Z",
+      "buttons_message_id": 941,
+      "decided_at": "2026-12-27T02:47:52.876Z",
+      "published_at": "2026-12-27T16:38:12.592Z"
+    },
+    "2026-12-27 18:00": {
+      "date": "2026-12-27",
+      "slot": "18:00",
+      "label": "Yakshanba, 27.12 · 18:00 · 🟢 Multilevel kanal · Majhul nisbat (bazada 374 ta qoldi)",
+      "meta": {
+        "multilevel_index": 40,
+        "post_id": "ml_041",
+        "photo": "AgACAgIAAxkDAAIDr2sv5OvoPr1okGT0ITot2EzTqAoMAAKzJWsbgNiBSbPQ5LAC3mKIAQADAgADdwADPQQ",
+        "caption": "<b>Majhul nisbat</b>\n\nEssede passive gaplar yozuvingizni rasmiyroq qiladi ✍️\n\n✅ The bridge <b>was built</b> in 1990.\n✅ English <b>is spoken</b> all over the world.\n🔧 Formula: <b>be</b> + <b>3-şakl</b> (V3)\n💡 Rasmiy xat va essede juda foydali\n\nSaqlab qöying, imtihondan oldin kerak böladi 📌"
+      },
+      "status": "published",
+      "created_at": "2026-12-26T16:01:47.568Z",
+      "buttons_message_id": 944,
+      "decided_at": "2026-12-27T02:47:57.917Z",
+      "published_at": "2026-12-27T13:00:48.147Z"
+    },
+    "2026-12-28 12:00": {
+      "date": "2026-12-28",
+      "slot": "12:00",
+      "label": "Dushanba, 28.12 · 12:00 · Red flag / Green flag #4",
+      "meta": {
+        "kind": "redflag",
+        "index": 3
+      },
+      "status": "published",
+      "created_at": "2026-12-27T16:01:37.465Z",
+      "buttons_message_id": 949,
+      "decided_at": "2026-12-27T16:08:38.315Z",
+      "published_at": "2026-12-28T07:01:47.140Z"
+    },
+    "2026-12-28 18:00": {
+      "date": "2026-12-28",
+      "slot": "18:00",
+      "label": "Dushanba, 28.12 · 18:00 · 🟢 Multilevel kanal · Sevimli narsa haqida (bazada 373 ta qoldi)",
+      "meta": {
+        "multilevel_index": 41,
+        "post_id": "ml_042",
+        "photo": "AgACAgIAAxkDAAIDt2sxNmMlCrtnXCRRgMY_XFjjAdv6AAIMJGsbgNiRSeiuEYae0EdrAQADAgADdwADPQQ",
+        "caption": "<b>Sevimli narsa haqida</b>\n\nSevimli taomingiz qaysi? Şu 3 ta ibora bilan izohda javob bering 👇\n\n1. <b>My favourite</b> ... <b>is</b> ...\n2. <b>I've liked it since</b> I was a child.\n3. <b>What I love most about it is</b> ...\n💡 Javobga <b>şaxsiy tajriba</b> qöşing\n\nDöstingizga yuboring, u ham Multilevel topşiryaptimi? 👀"
+      },
+      "status": "published",
+      "created_at": "2026-12-27T16:01:39.571Z",
+      "buttons_message_id": 952,
+      "decided_at": "2026-12-27T16:08:43.487Z",
+      "published_at": "2026-12-28T13:00:22.955Z"
+    },
+    "2026-12-29 17:00": {
+      "date": "2026-12-29",
+      "slot": "17:00",
+      "label": "Seshanba, 29.12 · 17:00 · 🎥 Dumaloq video (navbatda 26 ta)",
+      "meta": {
+        "video_id": "d-1_LdS4B-gdaGqODwHykmL-AyUka0rbHpe"
+      },
+      "status": "approved",
+      "created_at": "2026-12-28T16:01:42.274Z",
+      "buttons_message_id": 955,
+      "decided_at": "2026-12-28T16:22:48.820Z"
+    },
+    "2026-12-29 18:00": {
+      "date": "2026-12-29",
+      "slot": "18:00",
+      "label": "Seshanba, 29.12 · 18:00 · 🟢 Multilevel kanal · Çalğituvçi javoblar (bazada 372 ta qoldi)",
+      "meta": {
+        "multilevel_index": 42,
+        "post_id": "ml_043",
+        "photo": "AgACAgIAAxkDAAIDvWsyh-dkpkLC9I-Gp7u4TqzlDwABVwACVCFrG55tmEl-x-EsvKYLuAEAAwIAA3kAAz0E",
+        "caption": "<b>Çalğituvçi javoblar</b>\n\n\"but\" sözidan keyin javob köpinça özgaradi 🎧\n\n⚠️ Audio'da köpinça <b>barça variantlar</b> tilga olinadi\n✅ Qaysi biri <b>rad etilganini</b> kuzating\n✅ <b>but</b>, <b>however</b>, <b>unfortunately</b> sözlariga diqqat\n💡 Birinçi eşitganingizni darrov belgilamang\n\nIzohlarda öz misolingizni yozing, tekşirib beraman 👇"
+      },
+      "status": "approved",
+      "created_at": "2026-12-28T16:01:43.486Z",
+      "buttons_message_id": 958,
+      "decided_at": "2026-12-28T16:22:59.124Z"
     }
   },
   "imported": [
@@ -1156,13 +956,6 @@
     "1Pl77KvQg9L2-brFOsyrEG7UlBQ1VaJ8-"
   ],
   "videos": [
-    {
-      "id": "d-1RQRe9sOYG1PR_8jZJYC9KhSewAi6rqL8",
-      "name": "sf5_part2_savolni_oqing",
-      "file_id": "DQACAgIAAxkDAANyavIQVCB42WZ7bDUvSGEGXy9XYb8AAiG5AAJwA5FLa-c3oiP2Tvk9BA",
-      "duration": 46,
-      "added_at": "2026-11-09T18:26:29.160Z"
-    },
     {
       "id": "d-1_LdS4B-gdaGqODwHykmL-AyUka0rbHpe",
       "name": "double_question_3_oson",
@@ -1347,11 +1140,11 @@
     }
   ],
   "multilevel": {
-    "next": 39
+    "next": 42
   },
   "ask": {
-    "message_id": 887,
-    "sent_at": "2026-12-20T04:01:30.993Z"
+    "message_id": 945,
+    "sent_at": "2026-12-27T04:01:47.942Z"
   },
   "rotation": {
     "tg_english": "video",
