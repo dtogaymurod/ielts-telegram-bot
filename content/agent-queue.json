@@ -151,6 +151,25 @@
       "caption": "Reading'da Matching sentence endings savollarining taxminan 3 tadan 2 tasi xato bölyapti, köpi umuman böş qoldirilgan.\n\nVariantlarga qaramasdan oldin gap boşini öqing va davomi qaysi söz turi bilan boşlanişini taxmin qiling: noun mi, verb mi? Grammatikasi mos kelmagan variantni darhol çizib taşlang.",
       "images": [],
       "rev": 1
+    },
+    {
+      "id": "12-29-boys-girls",
+      "date": "2026-12-29",
+      "time": "14:35",
+      "channel": "tg_english",
+      "format": "tg_post",
+      "caption": "I looked at the official IELTS test taker data, and the answer isn't as simple as I expected.\n\nVote first. I'll show you the real numbers soon.",
+      "images": [],
+      "rev": 1,
+      "poll": {
+        "question": "Who do you think gets higher IELTS scores: boys or girls?",
+        "options": [
+          "Girls",
+          "Boys",
+          "No real difference"
+        ]
+      },
+      "approved_in": "project thread 2026-12-29 (Post boys vs girls IELTS poll)"
     }
   ]
 }
