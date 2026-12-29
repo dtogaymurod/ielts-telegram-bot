@@ -1,6 +1,7 @@
 {
   "_pause_note": "2026-12-29 ustoz: \"avtomatikka qo'yilgan hamma narsani to'xtatamiz\". paused: true = kanallarga (dilshod_english, dilshod_multilevel) hech qanday avtomatik post chiqmaydi va 21:00 preview yuborilmaydi. Navbatlar saqlanib qoladi; qayta yoqish uchun false qiling. Instagram reels va qo'lda post-now.yml bunga kirmaydi.",
   "paused": true,
+  "_multilevel_note": "2026-12-29 ustoz: Multilevel vaqtincha pauzada, @dilshod_multilevel kanaliga umuman hech narsa chiqmaydi (paused false qilinsa ham). Qaytarish: rotate.tg_multilevel = [\"bank\", \"agent\"].",
   "_note": "Botning özi yozadigan kanal postlari. false = o'çiq: preview ham, post ham çiqmaydi. 19:30 (Lone Wolf + skill rasmli post) ustoz 2026-11-29 qarori bilan öçirildi: 19:30 da endi agentlarning tabiiy matnli posti çiqadi (smm-agents strategy.md 6). 2026-12-16 ustoz: har kanalda kuniga 1 ta post, navbat bilan, hech narsa yöqolmaydi. rotate: kanal uçun turlar ketma-ketligi; har kuni keyingi tur (navbatda bori) çiqadi. agent = agentlar navbatidagi eng eski çiqmagan post (sanasidan qat'i nazar), genz = 12:00 quiz, video = dumaloq video, bank = Multilevel 18:00 dars posti.",
   "daily_1930": false,
   "rotate": {
@@ -9,9 +10,6 @@
       "genz",
       "video"
     ],
-    "tg_multilevel": [
-      "bank",
-      "agent"
-    ]
+    "tg_multilevel": []
   }
 }
