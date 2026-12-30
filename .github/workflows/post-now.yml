@@ -26,6 +26,8 @@ jobs:
         with:
           node-version: '20'
       - run: npm install
+      # ffprobe gives Telegram the real video size (without it a 9:16 video shows as a square)
+      - run: command -v ffprobe || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Post
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
