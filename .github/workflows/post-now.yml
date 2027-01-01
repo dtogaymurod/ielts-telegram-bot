@@ -26,6 +26,16 @@ jobs:
         with:
           node-version: '20'
       - run: npm install
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reel cover tools (optional)
+        # Instagram reels get a closed-mouth cover (src/reel-cover.js); a failed
+        # install only means the cover falls back, the post still goes out
+        run: |
+          APT="sudo apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20"
+          $APT update -qq && $APT install -y -qq ffmpeg libegl1 libgles2 || echo "apt install failed"
+          pip install -q mediapipe opencv-python-headless || echo "mediapipe not installed"
       - name: Post
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
